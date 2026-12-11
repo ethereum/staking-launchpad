@@ -94,22 +94,19 @@ const _SummaryPage = ({
 }: Props): JSX.Element => {
   const { formatMessage } = useIntl();
 
-  const accountType = +depositKeys[0].withdrawal_credentials.slice(0, 2);
+  // the upload step only accepts files where every key is Type 1 or every key is Type 2
+  const isCompounding = depositKeys.every(key =>
+    key.withdrawal_credentials.startsWith('02')
+  );
 
-  const [losePhrase, setLosePhrase] = useState(accountType > 0);
   const [softwareRisk, setSoftwareRisk] = useState(false);
   const [nonReverse, setNonReverse] = useState(false);
   const [noPhish, setNoPhish] = useState(false);
   const [duplicatesAcknowledged, setDuplicatesAcknowledged] = useState(false);
 
   const allChecked = React.useMemo(
-    () =>
-      losePhrase &&
-      softwareRisk &&
-      nonReverse &&
-      noPhish &&
-      duplicatesAcknowledged,
-    [losePhrase, softwareRisk, nonReverse, noPhish, duplicatesAcknowledged]
+    () => softwareRisk && nonReverse && noPhish && duplicatesAcknowledged,
+    [softwareRisk, nonReverse, noPhish, duplicatesAcknowledged]
   );
 
   const { account, chainId, connector }: web3ReactInterface = useWeb3React<
@@ -122,8 +119,7 @@ const _SummaryPage = ({
     }
   };
 
-  const maxEB =
-    accountType > 1 ? MAX_EFFECTIVE_BALANCE : MIN_ACTIVATION_BALANCE;
+  const maxEB = isCompounding ? MAX_EFFECTIVE_BALANCE : MIN_ACTIVATION_BALANCE;
 
   const readyForDeposit = depositKeys.filter(
     key => key.depositStatus !== DepositStatus.ALREADY_DEPOSITED
@@ -168,19 +164,6 @@ const _SummaryPage = ({
       <AcknowledgementSection
         title={formatMessage({ defaultMessage: 'Understand the risks' })}
       >
-        {accountType === 0 && (
-          <span className="mb20">
-            <CheckBox
-              onChange={e => setLosePhrase(e.target.checked)}
-              checked={losePhrase}
-              label={
-                <Text>
-                  <FormattedMessage defaultMessage="I understand that I will not be able to withdraw my funds if I lose my mnemonic phrase." />
-                </Text>
-              }
-            />
-          </span>
-        )}
         <span className="mb20">
           <CheckBox
             onChange={e => setSoftwareRisk(e.target.checked)}

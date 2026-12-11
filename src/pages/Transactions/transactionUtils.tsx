@@ -7,6 +7,7 @@ import { contractAbi } from '../../contractAbi';
 import { TransactionStatus } from '../../store/actions/depositFileActions';
 import { DEPOSIT_CONTRACT_ADDRESS } from '../../utils/envVars';
 import { DepositKeyInterface } from '../../store/reducers';
+import { isSupportedDepositCredentials } from '../../utils/withdrawalCredentials';
 
 const isUserRejectionError = (error: any) => {
   if (error.code === 4001) return true; // Metamask reject
@@ -89,6 +90,14 @@ export const handleMultipleTransactions = async (
     deposit_data_root,
     amount: amountInGwei,
   } = nextTransaction;
+
+  // last line of defense: never send a deposit that can't create a validator
+  // (e.g. 0x00 BLS credentials, see EIP-8365); upload validation should already block these
+  if (!isSupportedDepositCredentials(withdrawal_credentials)) {
+    updateTransactionStatus(pubkey, TransactionStatus.FAILED);
+    return;
+  }
+
   updateTransactionStatus(pubkey, TransactionStatus.PENDING);
 
   const transactionParameters: SendOptions = {

@@ -3167,12 +3167,6 @@
       "value": "Configure your execution client"
     }
   ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Setting a withdrawal address is considered best security practice. If this is not provided now, your deposited funds will remain locked on the Beacon Chain until an address is provided. Unlocking will require signing a message with your BLS withdrawal keys, generated from your mnemonic seed phrase (so keep it safe)."
-    }
-  ],
   "HXvZ2L": [
     {
       "type": 0,
@@ -6657,6 +6651,12 @@
     {
       "type": 0,
       "value": "To maximize security and efficiency of your node, use dedicated hardware to run your clients. This reduces risk of malware exposure and minimizes competition for computing resources, ensuring your node handles the network load and its validator responsibilities at all times."
+    }
+  ],
+  "ejGcTL": [
+    {
+      "type": 0,
+      "value": "A withdrawal address is required. Without one, the deposit tool generates Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
     }
   ],
   "eq0/34": [

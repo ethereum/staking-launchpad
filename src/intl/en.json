@@ -1185,9 +1185,6 @@
   "HMgrdg": {
     "message": "Configure your execution client"
   },
-  "HX93/h": {
-    "message": "Setting a withdrawal address is considered best security practice. If this is not provided now, your deposited funds will remain locked on the Beacon Chain until an address is provided. Unlocking will require signing a message with your BLS withdrawal keys, generated from your mnemonic seed phrase (so keep it safe)."
-  },
   "HXvZ2L": {
     "description": "{http} shows '-rpc-http-enabled' terminal command",
     "message": "Use {http} to connect your consensus node to the JSON RPC endpoint. This will enable the JSON RPC services on the default 8545 port."
@@ -2494,6 +2491,9 @@
   },
   "eaU/aL": {
     "message": "To maximize security and efficiency of your node, use dedicated hardware to run your clients. This reduces risk of malware exposure and minimizes competition for computing resources, ensuring your node handles the network load and its validator responsibilities at all times."
+  },
+  "ejGcTL": {
+    "message": "A withdrawal address is required. Without one, the deposit tool generates Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
   },
   "eq0/34": {
     "message": "The Merge"

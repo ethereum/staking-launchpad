@@ -184,7 +184,7 @@ export const BtecGuide = () => {
                     <Link
                       primary
                       inline
-                      to="https://github.com/ethstaker/ethstaker-deposit-cli/releases"
+                      to="https://github.com/ethstaker/ethstaker-deposit-cli/releases/latest"
                     >
                       <FormattedMessage defaultMessage="EthStaker Deposit CLI releases" />
                     </Link>

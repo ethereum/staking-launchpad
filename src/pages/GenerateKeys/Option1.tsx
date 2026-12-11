@@ -62,7 +62,7 @@ export const Option1 = ({
       </Text>
       <Link
         isTextLink={false}
-        to="https://github.com/ethstaker/ethstaker-deposit-cli/releases/"
+        to="https://github.com/ethstaker/ethstaker-deposit-cli/releases/latest"
         className="my40"
       >
         <Button

@@ -34,6 +34,7 @@ import {
 } from '../../utils/envVars';
 import { getBeaconchainV1ApiUrl } from '../../utils/getBeaconchainV1ApiUrl';
 import { hasValidatorExited } from '../../utils/validators';
+import { BlsCredentialsHint } from '../../components/BlsCredentialsNotice';
 import { fetchValidatorsByPubkeys } from './utils';
 
 const FakeLink = styled.span`
@@ -322,6 +323,7 @@ const _ActionsPage = () => {
               <Link primary inline to={depositsUrl}>
                 <FormattedMessage defaultMessage="Check recent deposits on explorer" />
               </Link>
+              <BlsCredentialsHint />
             </div>
           </div>
         </Alert>
@@ -343,6 +345,7 @@ const _ActionsPage = () => {
               ),
             }}
           />
+          <BlsCredentialsHint />
         </Alert>
       );
     }

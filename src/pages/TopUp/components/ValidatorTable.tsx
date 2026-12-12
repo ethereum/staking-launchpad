@@ -24,7 +24,9 @@ import {
   TICKER_NAME,
   ETHER_TO_GWEI,
 } from '../../../utils/envVars';
-import { getMaxEB } from '../../../utils/validators';
+import { getCredentialType, getMaxEB } from '../../../utils/validators';
+import { ValidatorType } from '../../Actions/types';
+import { BlsCredentialsNotice } from '../../../components/BlsCredentialsNotice';
 
 const FakeLink = styled.span`
   color: blue;
@@ -238,6 +240,11 @@ const ValidatorTable: React.FC<{
               >
                 {shortenAddress(validator.pubkey)}
               </Link>
+              {getCredentialType(validator) === ValidatorType.BLS && (
+                <Text size="small">
+                  <FormattedMessage defaultMessage="Type 0 (0x00)" />
+                </Text>
+              )}
             </TableCell>
             <TableCell scope="col" border="bottom">
               <Text>{validatorStatus(validator)}</Text>
@@ -282,47 +289,54 @@ const ValidatorTable: React.FC<{
     });
   }, [validators, setSelectedValidator, formatMessage]);
 
+  const blsCount = validators.filter(
+    v => getCredentialType(v) === ValidatorType.BLS
+  ).length;
+
   return validators.length > 0 ? (
-    <Paper style={{ marginTop: '3rem' }}>
-      <ReactTooltip />
-      <Table>
-        <TableHeader>
-          <TableRow>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="Public key" />
-              </Text>
-            </TableCell>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="Status" />
-              </Text>
-            </TableCell>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="Slashed?" />
-              </Text>
-            </TableCell>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="True balance" />
-              </Text>
-            </TableCell>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="Effective balance" />
-              </Text>
-            </TableCell>
-            <TableCell scope="col" border="bottom">
-              <Text>
-                <FormattedMessage defaultMessage="Max EB" />
-              </Text>
-            </TableCell>
-          </TableRow>
-        </TableHeader>
-        <TableBody>{validatorRows}</TableBody>
-      </Table>
-    </Paper>
+    <>
+      {blsCount > 0 && <BlsCredentialsNotice count={blsCount} />}
+      <Paper style={{ marginTop: '3rem' }}>
+        <ReactTooltip />
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="Public key" />
+                </Text>
+              </TableCell>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="Status" />
+                </Text>
+              </TableCell>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="Slashed?" />
+                </Text>
+              </TableCell>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="True balance" />
+                </Text>
+              </TableCell>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="Effective balance" />
+                </Text>
+              </TableCell>
+              <TableCell scope="col" border="bottom">
+                <Text>
+                  <FormattedMessage defaultMessage="Max EB" />
+                </Text>
+              </TableCell>
+            </TableRow>
+          </TableHeader>
+          <TableBody>{validatorRows}</TableBody>
+        </Table>
+      </Paper>
+    </>
   ) : (
     <Box align="center" justify="center" className="mt40">
       <Text weight={600}>

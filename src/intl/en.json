@@ -391,6 +391,9 @@
   "3aykgN": {
     "message": "Your validator will also receives unburnt gas fees when proposing blocks. Validators are chosen randomly by the protocol to propose blocks, and only one validator can propose a block for each 12-second slot. There are 7200 slots each day, so each validator has 7200 chances-per-day to propose a block. If there are 500,000 validators, each validator will {average} a block proposal every 70 days."
   },
+  "3dSuPW": {
+    "message": "Type 0 (0x00)"
+  },
   "3fRpn0": {
     "message": "Reth Audit Report"
   },
@@ -402,6 +405,9 @@
   },
   "3tR/V9": {
     "message": "Section 2 - During setup"
+  },
+  "3tUMGD": {
+    "message": "Add a withdrawal address with the BTEC guide"
   },
   "3zCA2i": {
     "description": "{code} values are terminal outputs and commands.",
@@ -703,6 +709,9 @@
   },
   "9DZdsc": {
     "message": "Is there any advantage to having more than {pricePerValidator} ETH at stake?"
+  },
+  "9EDeFt": {
+    "message": "Post-quantum readiness for stakers"
   },
   "9JktQX": {
     "message": "There is no easy answer to this question as there are many factors that go into this calculation."
@@ -2604,6 +2613,9 @@
   "gXVf9n": {
     "message": "Latest Reth Benchmarks"
   },
+  "ge+D0/": {
+    "message": "A proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed."
+  },
   "gfLdAQ": {
     "message": "More on the Beacon Chain"
   },
@@ -3386,6 +3398,9 @@
   "sXV95+": {
     "message": "CPU and RAM"
   },
+  "sY5vaO": {
+    "message": "{count, plural, one {# validator uses} other {# validators use}} Type 0 ({type0}) withdrawal credentials"
+  },
   "sZK38z": {
     "message": "Instead of a new transaction type being used for stakers to manually request withdrawals, accounts are automatically checked for eligible excess balance every few days. All validators are checked on an endless loop, and any available rewards or exited funds are automatically “pushed” into a provided withdrawal account."
   },
@@ -3445,6 +3460,9 @@
   },
   "tjEnDp": {
     "message": "How long the cycle takes to check every account depends on:"
+  },
+  "tjOaAK": {
+    "message": "Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under {eip8483}, planned for the Hegotá upgrade, which only accepts Type 2 ({type2}) validators. Converting is recommended."
   },
   "tkFTZw": {
     "message": "Balance after topping up"
@@ -3509,6 +3527,9 @@
   },
   "udj2WS": {
     "message": "More on upgrading a validator with Type 0 credentials."
+  },
+  "uf326e": {
+    "message": "Type 0 ({type0}) validators have no withdrawal address, so they can't be found here. {btecGuide} first."
   },
   "uhapiE": {
     "message": "Ensure your bandwidth can't be throttled and isn't capped so your node stays in sync and will be ready to validate when called."

@@ -1125,6 +1125,12 @@
       "value": " a block proposal every 70 days."
     }
   ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Type 0 (0x00)"
+    }
+  ],
   "3fRpn0": [
     {
       "type": 0,
@@ -1147,6 +1153,12 @@
     {
       "type": 0,
       "value": "Section 2 - During setup"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Add a withdrawal address with the BTEC guide"
     }
   ],
   "3zCA2i": [
@@ -1965,6 +1977,12 @@
     {
       "type": 0,
       "value": " ETH at stake?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Post-quantum readiness for stakers"
     }
   ],
   "9JktQX": [
@@ -6935,6 +6953,20 @@
       "value": "Latest Reth Benchmarks"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "A proposal to retire remaining Type 0 validators in a future upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") is under discussion. It has not been confirmed."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -9037,6 +9069,50 @@
       "value": "CPU and RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validator uses"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validators use"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " Type 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") withdrawal credentials"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
@@ -9229,6 +9305,28 @@
       "value": "How long the cycle takes to check every account depends on:"
     }
   ],
+  "tjOaAK": [
+    {
+      "type": 0,
+      "value": "Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", planned for the Hegotá upgrade, which only accepts Type 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") validators. Converting is recommended."
+    }
+  ],
   "tkFTZw": [
     {
       "type": 0,
@@ -9413,6 +9511,28 @@
     {
       "type": 0,
       "value": "More on upgrading a validator with Type 0 credentials."
+    }
+  ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Type 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") validators have no withdrawal address, so they can't be found here. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": " first."
     }
   ],
   "uhapiE": [

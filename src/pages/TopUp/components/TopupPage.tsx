@@ -3,7 +3,6 @@ import { useIntl, FormattedMessage } from 'react-intl';
 import { CheckBox } from 'grommet';
 // eslint-disable-next-line import/no-extraneous-dependencies
 import { SendOptions } from 'web3-eth-contract';
-import { ByteVectorType, ContainerType, NumberUintType } from '@chainsafe/ssz';
 import { useWeb3React } from '@web3-react/core';
 import { AbstractConnector } from '@web3-react/abstract-connector';
 import Web3 from 'web3';
@@ -13,8 +12,7 @@ import ReactTooltip from 'react-tooltip';
 import styled from 'styled-components';
 import { contractAbi } from '../../../contractAbi';
 import { BeaconChainValidator } from '../types';
-import { bufferHex } from '../../../utils/SSZ';
-import { buf2hex } from '../../../utils/buf2hex';
+import { buildTopUpDeposit } from '../../../utils/SSZ';
 import { Text } from '../../../components/Text';
 import { Button } from '../../../components/Button';
 import { Paper } from '../../../components/Paper';
@@ -46,23 +44,6 @@ interface Props {
   validator: BeaconChainValidator;
   backButton: React.ReactNode;
 }
-
-const depositDataContainer = new ContainerType({
-  fields: {
-    pubkey: new ByteVectorType({
-      length: 48,
-    }),
-    withdrawalCredentials: new ByteVectorType({
-      length: 32,
-    }),
-    amount: new NumberUintType({
-      byteLength: 8,
-    }),
-    signature: new ByteVectorType({
-      length: 96,
-    }),
-  },
-});
 
 const InputContainer = styled.div`
   margin: 30px auto 0;
@@ -135,32 +116,31 @@ const TopupPage: React.FC<Props> = ({ validator, backButton }) => {
       contractAbi,
       DEPOSIT_CONTRACT_ADDRESS
     );
-    const bnInput = new BigNumber(value);
-    const transactionAmount = bnInput.multipliedBy(1e18).toNumber();
-    const reconstructedRootAmount = bnInput.multipliedBy(1e9).toNumber();
+    let deposit;
+    let amountGwei;
+    try {
+      amountGwei = new BigNumber(value)
+        .multipliedBy(1e9)
+        .integerValue(BigNumber.ROUND_DOWN);
+      deposit = buildTopUpDeposit(validator, amountGwei.toNumber());
+    } catch (error) {
+      console.error(error);
+      setTransactionStatus('error');
+      return;
+    }
 
     const transactionParameters: SendOptions = {
       gasPrice: web3.utils.toHex(await web3.eth.getGasPrice()),
       from: account as string,
-      value: transactionAmount,
+      value: amountGwei.multipliedBy(1e9).toFixed(),
     };
-
-    const reconstructedKeyFile = {
-      pubkey: bufferHex(validator.pubkey.substring(2)),
-      withdrawalCredentials: Buffer.alloc(32),
-      amount: reconstructedRootAmount,
-      signature: Buffer.alloc(96),
-    };
-
-    const byteRoot = depositDataContainer.hashTreeRoot(reconstructedKeyFile);
-    const reconstructedDepositDataRoot = `0x${buf2hex(byteRoot)}`;
 
     contract.methods
       .deposit(
-        reconstructedKeyFile.pubkey,
-        reconstructedKeyFile.withdrawalCredentials,
-        reconstructedKeyFile.signature,
-        reconstructedDepositDataRoot
+        deposit.pubkey,
+        deposit.withdrawalCredentials,
+        deposit.signature,
+        deposit.depositDataRoot
       )
       .send(transactionParameters)
       .on('transactionHash', (hash: string): void => {

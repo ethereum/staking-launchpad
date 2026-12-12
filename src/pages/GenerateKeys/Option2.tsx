@@ -8,6 +8,7 @@ import { Link } from '../../components/Link';
 import { Alert } from '../../components/Alert';
 import { NETWORK_NAME } from '../../utils/envVars';
 import { Button } from '../../components/Button';
+import { Code } from '../../components/Code';
 import githubScreenshot from '../../static/github-wagyu-key-gen-screenshot.png';
 
 const AlertIcon = styled(p => <GrommetAlert {...p} />)`
@@ -20,7 +21,13 @@ const GithubScreenshot = styled.img.attrs({ src: githubScreenshot })`
   width: 100%;
 `;
 
-export const Option2 = ({ os }: { os: string }) => {
+export const Option2 = ({
+  os,
+  withdrawalAddress,
+}: {
+  os: string;
+  withdrawalAddress: string;
+}) => {
   const { formatMessage } = useIntl();
 
   return (
@@ -33,7 +40,7 @@ export const Option2 = ({ os }: { os: string }) => {
       </Text>
       <Link
         isTextLink={false}
-        to="https://github.com/stake-house/wagyu-key-gen/releases"
+        to="https://github.com/stake-house/wagyu-key-gen/releases/latest"
         className="my40"
       >
         <Button
@@ -120,6 +127,20 @@ export const Option2 = ({ os }: { os: string }) => {
               defaultMessage="Please make sure you select {NETWORK_NAME} when prompted for a network, otherwise the deposit will be invalid."
               values={{ NETWORK_NAME }}
             />
+          </Text>
+        </Alert>
+        <Alert variant="error" className="my10">
+          <Text>
+            {withdrawalAddress ? (
+              <FormattedMessage
+                defaultMessage="Enter {withdrawalAddress} as the withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
+                values={{
+                  withdrawalAddress: <Code>{withdrawalAddress}</Code>,
+                }}
+              />
+            ) : (
+              <FormattedMessage defaultMessage="Enter a withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept." />
+            )}
           </Text>
         </Alert>
         <li>

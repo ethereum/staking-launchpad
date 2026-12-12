@@ -30,9 +30,6 @@
   "+V+ZX+": {
     "message": "Validator uptime"
   },
-  "+e8bO+": {
-    "message": "I understand that I will not be able to withdraw my funds if I lose my mnemonic phrase."
-  },
   "+fnRDB": {
     "message": "I accept"
   },
@@ -44,9 +41,6 @@
   },
   "+ozGrs": {
     "message": "Polish"
-  },
-  "+u97jv": {
-    "message": "Funds locked on the beacon chain until execution withdrawal address is provided"
   },
   "+vHhHz": {
     "message": "Validator management"
@@ -92,6 +86,9 @@
   },
   "/X/iV+": {
     "message": "Make sure you have control over this address as this cannot be changed. Providing an account from a centralized exchange is not recommended. Cold storage is strongly recommended."
+  },
+  "/XYweg": {
+    "message": "{file} uses a withdrawal credential type that the Launchpad doesn't support. {generateKeysLink} with Type 1 ({type1}) or Type 2 ({type2}) withdrawal credentials."
   },
   "/Z2BBF": {
     "message": "You're joining a network that functions via software. As with any software, there is the potential for accidental bugs. While unlikely, potential bugs may result in slashing."
@@ -284,9 +281,6 @@
   "1v/5i7": {
     "message": "Migrate and exit validator"
   },
-  "1vVSD6": {
-    "message": "If a withdrawal address is not set at time of deposit, your funds will be locked until one is provided. Your default withdrawal keys can be generated from your mnemonic to authenticate a one-time change to add a withdrawal address. Remember to {boldWarning}."
-  },
   "2/VDay": {
     "message": "Max validators per withdrawals sweep: 16,384 (2{exp})"
   },
@@ -385,11 +379,17 @@
   "3SOKyg": {
     "message": "These terminology updates only change naming conventions; this does not alter Ethereum's goals or roadmap."
   },
+  "3USlOK": {
+    "message": "{eip8365}, scheduled for the Hegotá network upgrade, stops new Type 0 ({type0}) validators from being created. After the upgrade, the network skips any deposit that would create a new Type 0 validator, and the {TICKER_NAME} stays in the deposit contract with no refund. This includes deposits made before the upgrade that are still waiting in the deposit queue when it activates. The Launchpad already rejects deposit data with Type 0 credentials. If you have deposit data generated without a withdrawal address, for example by an older tool version, don't use it: generate new deposit data with a withdrawal address."
+  },
   "3a5wL8": {
     "message": "Active"
   },
   "3aykgN": {
     "message": "Your validator will also receives unburnt gas fees when proposing blocks. Validators are chosen randomly by the protocol to propose blocks, and only one validator can propose a block for each 12-second slot. There are 7200 slots each day, so each validator has 7200 chances-per-day to propose a block. If there are 500,000 validators, each validator will {average} a block proposal every 70 days."
+  },
+  "3dSuPW": {
+    "message": "Type 0 (0x00)"
   },
   "3fRpn0": {
     "message": "Reth Audit Report"
@@ -402,6 +402,9 @@
   },
   "3tR/V9": {
     "message": "Section 2 - During setup"
+  },
+  "3tUMGD": {
+    "message": "Add a withdrawal address with the BTEC guide"
   },
   "3zCA2i": {
     "description": "{code} values are terminal outputs and commands.",
@@ -433,9 +436,6 @@
   },
   "4QNsja": {
     "message": "Why a sliding scale? While we won’t get into the gory details here, the basic intution is that there needs to be a minimum number of validators (and hence a minimum amount of ETH staked) for the network to function properly. So, to incentivize more validators to join, it’s important that the interest rate remains high until this minimum number is reached."
-  },
-  "4Vgtcb": {
-    "message": "If you’re preparing to make a deposit to activate a new validator, you can (and should) provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file {depositData} which is submitted with your ETH deposit transaction."
   },
   "4hb+GK": {
     "message": "Withdrawal address"
@@ -494,6 +494,9 @@
   "5Vrs8S": {
     "message": "You need enough upload bandwidth too. As of {date} this is ~1.2-1.3 GB download and ~0.9-1 GB upload per hour, and is likely to increase."
   },
+  "5cHtH8": {
+    "message": "Type 0 is being phased out. After the Hegotá network upgrade, deposits that would create a new Type 0 validator are skipped and the {TICKER_NAME} is permanently lost ({eip8365}). Existing Type 0 validators keep working, but converting is recommended. A proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed."
+  },
   "5q9Lgv": {
     "message": "Download {master} branch:"
   },
@@ -538,8 +541,8 @@
   "6kX99Q": {
     "message": "Upgrade account to compounding to increase the effective balance to {MAX_EFFECTIVE_BALANCE} {TICKER_NAME}"
   },
-  "6vdHjj": {
-    "message": "{withdrawalCredentials} is a 32-byte field associated with every validator, initially set during deposit, for verifying the destination of valid withdrawals. Currently, there are two types of withdrawal credentials: BLS credentials (Type 0, or {type0}) and execution (Ethereum address) credentials (Type 1, or {type1})."
+  "6nkUkD": {
+    "message": "Enter {withdrawalAddress} as the withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "6z/+77": {
     "message": "Depositing to validator"
@@ -601,6 +604,9 @@
   },
   "7kWKe0": {
     "message": "The withdrawal queue is automatically filled and processed by block proposers, who automatically check for any available payouts via a sweeping mechanism."
+  },
+  "7mfwYD": {
+    "message": "BLS credentials: Older versions of the deposit CLI generated withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format when no withdrawal address was given. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
   },
   "7rnL9U": {
     "message": "Exit validator"
@@ -701,8 +707,14 @@
   "94dQms": {
     "message": "For security, we recommend you disconnect from the internet to complete this step."
   },
+  "9BCAly": {
+    "message": "Deposit data generated without a withdrawal address uses Type 0 ({type0}) credentials. After the Hegotá network upgrade, deposits that would create a new Type 0 validator are skipped and the {TICKER_NAME} is permanently lost, so the Launchpad doesn't accept these files. Remember to {boldWarning}."
+  },
   "9DZdsc": {
     "message": "Is there any advantage to having more than {pricePerValidator} ETH at stake?"
+  },
+  "9EDeFt": {
+    "message": "Post-quantum readiness for stakers"
   },
   "9JktQX": {
     "message": "There is no easy answer to this question as there are many factors that go into this calculation."
@@ -748,6 +760,9 @@
   },
   "9r8j5+": {
     "message": "Engine API"
+  },
+  "9rMNXF": {
+    "message": "Funds locked on the beacon chain until execution withdrawal address is provided. New Type 0 validators can't be created after the Hegotá upgrade."
   },
   "9uOFF3": {
     "message": "Overview"
@@ -803,9 +818,6 @@
   },
   "An37jY": {
     "message": "Specifically, when starting your lighthouse validator client, you can point it at the directory with your keystores and it will import your keystores and interactively ask for your password(s). If you do not supply a password, lighthouse will ask for it again every time it starts up."
-  },
-  "Andk3R": {
-    "message": "If you do not provide a withdrawal address prior to depositing, you will have to perform an additional step to update your keys and enable withdrawals. Funds will be locked in the meantime."
   },
   "Anqi3n": {
     "message": "Become a validator with Lighthouse"
@@ -870,6 +882,9 @@
   },
   "BswXIG": {
     "message": "How much {TICKER_NAME} would you like to withdraw?"
+  },
+  "BwhRIZ": {
+    "message": "Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "Bxe+HB": {
     "message": "Genesis validator root"
@@ -977,6 +992,9 @@
   },
   "DmKneH": {
     "message": "The clients support Prometheus and Grafana to help you visualize important real-time metrics about your validator."
+  },
+  "DpM63B": {
+    "message": "Generate new deposit data"
   },
   "DsJ/Mk": {
     "message": "Don’t just trust the contract address listed on this website."
@@ -1181,9 +1199,6 @@
   },
   "HMgrdg": {
     "message": "Configure your execution client"
-  },
-  "HX93/h": {
-    "message": "Setting a withdrawal address is considered best security practice. If this is not provided now, your deposited funds will remain locked on the Beacon Chain until an address is provided. Unlocking will require signing a message with your BLS withdrawal keys, generated from your mnemonic seed phrase (so keep it safe)."
   },
   "HXvZ2L": {
     "description": "{http} shows '-rpc-http-enabled' terminal command",
@@ -1585,6 +1600,9 @@
   "NZYRdf": {
     "message": "Mainnet"
   },
+  "NalgP+": {
+    "message": "{file} mixes withdrawal credential types. Upload a file where every validator uses the same type, as generated by a single run of the deposit tool."
+  },
   "NatYUJ": {
     "message": "Learn more about the roles and responsibilities of Ethereum validators."
   },
@@ -1609,11 +1627,17 @@
   "NwzcYT": {
     "message": "Teku needs to be pointed at files containing keystores and their associated passwords at startup. There are 3 methods for doing so."
   },
+  "NyNWNI": {
+    "message": "cannot"
+  },
   "O0SF0V": {
     "message": "All remaining funds will be {transferredToDestination} within a few days after exit epoch reached"
   },
   "O3qkOm": {
     "message": "Sharding"
+  },
+  "O4Gc28": {
+    "message": "Deposit data generated without a withdrawal address uses Type 0 ({type0}) credentials, which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, these deposits are skipped and the funds are permanently lost."
   },
   "O4kYrf": {
     "message": "Total number of validator accounts (index count, every validator account ever registered, up-only over time)"
@@ -1733,6 +1757,9 @@
   "Q6N+C6": {
     "message": "Ethereum had its genesis on July 30, 2015. It is growing in size over time, and the introduction of Danksharding will also increase storage, memory, and bandwidth requirements."
   },
+  "QArt35": {
+    "message": "{wagyuKeyGenGui}: Enter a withdrawal address during key generation. Current versions still let you leave it blank, which produces Type 0 deposit data. You may have to check “Advanced” during setup to see the field."
+  },
   "QKFeMq": {
     "message": "Internet"
   },
@@ -1805,9 +1832,6 @@
   },
   "Ra6IrH": {
     "message": "Target validator is not associated with your current wallet!"
-  },
-  "RhR6+a": {
-    "message": "We'll guide you through setting a withdrawal address for your validator. This is considered best-practice, and strongly recommended for safety and security reasons."
   },
   "RokPRM": {
     "message": "Regular withdrawals"
@@ -1905,6 +1929,9 @@
   },
   "TZtYuA": {
     "message": "The terms 'Eth1' and 'Eth2' have been deprecated with The Merge. Since successfully transitioning to proof-of-stake via The Merge, there are no longer two distinct Ethereum networks; there is only Ethereum."
+  },
+  "TdTXXf": {
+    "message": "Learn more"
   },
   "TfNuWP": {
     "message": "virtualenv would help you to create an isolated Python environment for deposit-cli tool."
@@ -2084,6 +2111,9 @@
   "XC3Z4Q": {
     "message": "\"Type 2\", \"compounding\""
   },
+  "XCURYW": {
+    "message": "Existing Type 0 validators keep working, and top-ups to them are still processed. Converting to Type 1 with a {btec} message is recommended. Post-quantum key registration ({eip8483}) only accepts Type 2 ({type2}) validators, and a proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed. See {pq} for more on post-quantum readiness."
+  },
   "XLXSsV": {
     "message": "Reth provides an active Telegram chat for technical discussion and troubleshooting."
   },
@@ -2106,6 +2136,9 @@
   },
   "XcItS7": {
     "message": "~25 minutes"
+  },
+  "Xg471L": {
+    "message": "What changes for Type 0 validators in the Hegotá upgrade?"
   },
   "XjMz3s": {
     "message": "No validators were discovered for the provided account."
@@ -2153,9 +2186,6 @@
   "YPsbIU": {
     "description": "{grafana} is 'Grafana' service, with link to its homepage (do not translate name)",
     "message": "I've set up my {grafana} service."
-  },
-  "YXrp+b": {
-    "message": "{wagyuKeyGenGui}: This software is being updated to require users to provide a withdrawal address during key generation. In the meantime, you may have to check “Advanced” during setup to enter a withdrawal address."
   },
   "YZtVDX": {
     "message": "Oops! Double check validator index number and try again."
@@ -2249,6 +2279,9 @@
   },
   "aEBE6s": {
     "message": "2. Prep nodes"
+  },
+  "aMJNgJ": {
+    "message": "If you’re preparing to make a deposit to activate a new validator, you must provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file {depositData} which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade, the network skips deposits that would create a new Type 0 validator and the ETH is permanently lost."
   },
   "aR50Oc": {
     "message": "To exit staking and fully withdrawal your entire remaining balance, you must do two things:"
@@ -2486,6 +2519,9 @@
   "eaU/aL": {
     "message": "To maximize security and efficiency of your node, use dedicated hardware to run your clients. This reduces risk of malware exposure and minimizes competition for computing resources, ensuring your node handles the network load and its validator responsibilities at all times."
   },
+  "ejGcTL": {
+    "message": "A withdrawal address is required. Without one, the deposit tool generates Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
+  },
   "eq0/34": {
     "message": "The Merge"
   },
@@ -2541,6 +2577,9 @@
   "fdGVBw": {
     "message": "{subject} can withdraw any portion of staked {TICKER_NAME} over {MIN_ACTIVATION_BALANCE}."
   },
+  "flkz7Y": {
+    "message": "For an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
+  },
   "fnMHGO": {
     "message": "Waiting for wallet confirmation"
   },
@@ -2594,6 +2633,9 @@
   },
   "gXVf9n": {
     "message": "Latest Reth Benchmarks"
+  },
+  "ge+D0/": {
+    "message": "A proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed."
   },
   "gfLdAQ": {
     "message": "More on the Beacon Chain"
@@ -2697,6 +2739,9 @@
   "iXbM1G": {
     "message": "If you do not have a testnet folder it is likely you have not built and run Nimbus correctly. Run the make command again."
   },
+  "iZRebl": {
+    "message": "{file} uses Type 0 (BLS) withdrawal credentials ({type0}), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the {TICKER_NAME} is permanently lost. This includes deposits still waiting in the queue when the upgrade activates. {generateKeysLink} with a withdrawal address to create a Type 1 or Type 2 account. {learnMore}"
+  },
   "iZuIgB": {
     "message": "Decompress the file you just downloaded"
   },
@@ -2734,9 +2779,6 @@
   "iv88b5": {
     "message": "Send all {totalTxCount} deposits"
   },
-  "j2f6y2": {
-    "message": "A withdrawal address has not been set for these validators. Staked funds and rewards will remain locked until withdrawal credentials are provided."
-  },
   "j3Os7+": {
     "message": "No eligible source accounts found. Source validators must be activated for at least 256 epochs (~27 hours) before eligible for consolidation."
   },
@@ -2745,6 +2787,12 @@
   },
   "jBr8vs": {
     "message": "The execution address for withdrawals"
+  },
+  "jFbF3g": {
+    "message": "I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later."
+  },
+  "jFyP/3": {
+    "message": "{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit. If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake. The extra will be automatically withdrawn to your withdrawal address after the account is activated."
   },
   "jM+e2M": {
     "message": "Maximum effective balance of {MAX_EFFECTIVE_BALANCE} {TICKER_NAME}"
@@ -3233,9 +3281,6 @@
   "q4Cz/L": {
     "message": "Stake additional funds"
   },
-  "q8Cxf5": {
-    "message": "BLS credentials: By default, the deposit CLI would generate withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals."
-  },
   "qA/iot": {
     "message": "Max fee"
   },
@@ -3335,11 +3380,11 @@
   "ri86XL": {
     "message": "You'll be asked to sign a message with your wallet. Processing of exits is not immediate, so account for up to several days before completion."
   },
-  "rk3ll8": {
-    "message": "I understand that not providing a withdrawal address with my initial deposit leaves my funds locked and the {onlyWay} to withdraw my funds requires my mnemonic."
-  },
   "rk9g0q": {
     "message": "Software risks"
+  },
+  "ro67qt": {
+    "message": "Enter a withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "rswUPu": {
     "message": "Launchpad summary"
@@ -3365,14 +3410,14 @@
   "sMHQRT": {
     "message": "A consensus client with a heavy focus on speed and security. Built by Sigma Prime, an information security and software engineering firm who have funded Lighthouse along with the Ethereum Foundation, Consensys, and private individuals."
   },
-  "sNUrEO": {
-    "message": "If not, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
-  },
   "sToVAS": {
     "message": "The block producer then checks the next validator in line, and once again determines if a withdrawal needs to be processed or not. This process is repeated until either 16 eligible withdrawals have been found, or until 16,384 validators have been checked, whichever comes first. At that point, the withdrawal queue is sent to the execution layer to be included at the end of the next block."
   },
   "sXV95+": {
     "message": "CPU and RAM"
+  },
+  "sY5vaO": {
+    "message": "{count, plural, one {# validator uses} other {# validators use}} Type 0 ({type0}) withdrawal credentials"
   },
   "sZK38z": {
     "message": "Instead of a new transaction type being used for stakers to manually request withdrawals, accounts are automatically checked for eligible excess balance every few days. All validators are checked on an endless loop, and any available rewards or exited funds are automatically “pushed” into a provided withdrawal account."
@@ -3434,6 +3479,9 @@
   "tjEnDp": {
     "message": "How long the cycle takes to check every account depends on:"
   },
+  "tjOaAK": {
+    "message": "Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under {eip8483}, planned for the Hegotá upgrade, which only accepts Type 2 ({type2}) validators. Converting is recommended."
+  },
   "tkFTZw": {
     "message": "Balance after topping up"
   },
@@ -3474,9 +3522,6 @@
   "uDMtC8": {
     "message": "As anyone who has already gone through the process of activating a validator knows, this process is not automatic, especially if there are a lot of other users trying to join at the same time. This is because the consensus layer uses an {activationQueue} to limit how quickly new validator accounts can {join} the network."
   },
-  "uEB8++": {
-    "message": "Execution credentials: If you want to withdraw to your execution wallet address you can set an “eth1 withdrawal address” using {ethAddressWithdraw} when running the deposit CLI. {boldWarning}"
-  },
   "uJzGSb": {
     "message": "Make sure you're aware of how to avoid phishing attacks. We've prepared a list of things to look out for."
   },
@@ -3498,6 +3543,9 @@
   "udj2WS": {
     "message": "More on upgrading a validator with Type 0 credentials."
   },
+  "uf326e": {
+    "message": "Type 0 ({type0}) validators have no withdrawal address, so they can't be found here. {btecGuide} first."
+  },
   "uhapiE": {
     "message": "Ensure your bandwidth can't be throttled and isn't capped so your node stays in sync and will be ready to validate when called."
   },
@@ -3506,6 +3554,9 @@
   },
   "ukfwum": {
     "message": "Become a validator with Nimbus"
+  },
+  "uu2qJp": {
+    "message": "Execution credentials: If you want to withdraw to your execution wallet address you can set an “eth1 withdrawal address” using {ethAddressWithdraw} when running the deposit CLI. This is required for new validators. {boldWarning}"
   },
   "v/nu/L": {
     "message": "The Nethermind Ethereum execution client, built on .NET, delivers industry-leading performance in syncing and tip-of-chain processing."
@@ -3581,6 +3632,9 @@
   "wdb1NC": {
     "message": "More on proof of stake"
   },
+  "wlo2bs": {
+    "message": "These deposits don't include a withdrawal address and can't be used. Go back and upload deposit data generated with a withdrawal address."
+  },
   "wm04oC": {
     "message": "Run the following command:"
   },
@@ -3618,6 +3672,9 @@
   "xGQ38+": {
     "message": "Has the validator completed the exiting process?"
   },
+  "xHlFcK": {
+    "message": "We'll guide you through setting a withdrawal address for your validator when you generate its keys. A withdrawal address is required: it receives your rewards and withdrawals, and can't be changed once set."
+  },
   "xMOzv2": {
     "message": "Anyone wishing to conclude their staking obligations can sign a “voluntary exit” message which is then broadcast to the Beacon Chain to start the process. This is a manual step."
   },
@@ -3650,6 +3707,9 @@
   },
   "xm3Ivd": {
     "message": "This JSON file isn't for the right network. Upload a file generated for your current network: {consensusLayerName}."
+  },
+  "xmadmI": {
+    "message": "{withdrawalCredentials} is a 32-byte field associated with every validator, initially set during deposit, for verifying the destination of valid withdrawals. There are three types of withdrawal credentials: BLS credentials (Type 0, or {type0}), execution (Ethereum address) credentials (Type 1, or {type1}), and compounding credentials (Type 2, or {type2})."
   },
   "xns5Uh": {
     "message": "Assume you have generated deposit in {eip2334} format and have BLS withdrawal credentials. If not, you can generate it by following {docs}."
@@ -3781,8 +3841,5 @@
   },
   "zpmjjy": {
     "message": "Communication between the execution layer and consensus layer occurs using the {engineApi}. This is a set of JSON RPC methods that can be used to communicate between the two client layers."
-  },
-  "zsu9e8": {
-    "message": "{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit. If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake. Assuming a withdrawal address was set, these funds will automatically be redistributed after the account is activated. If no withdrawal address was provided, funds will remain locked until a withdrawal address is provided."
   }
 }

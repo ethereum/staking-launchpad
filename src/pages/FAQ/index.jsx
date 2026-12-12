@@ -11,6 +11,7 @@ import {
   EJECTION_PRICE,
   MIN_ACTIVATION_BALANCE,
   MAX_EFFECTIVE_BALANCE,
+  TICKER_NAME,
 } from '../../utils/envVars';
 
 const FAQStyles = styled.div`
@@ -204,7 +205,7 @@ export const FAQ = () => {
                   <FormattedMessage defaultMessage="Distinguishing features" />
                 </em>
                 :{' '}
-                <FormattedMessage defaultMessage="Funds locked on the beacon chain until execution withdrawal address is provided" />
+                <FormattedMessage defaultMessage="Funds locked on the beacon chain until execution withdrawal address is provided. New Type 0 validators can't be created after the Hegotá upgrade." />
               </Text>
               <Text>
                 <em>
@@ -868,9 +869,9 @@ export const FAQ = () => {
             <Text className="mt10">
               <FormattedMessage
                 defaultMessage="{withdrawalCredentials} is a 32-byte field associated with every validator,
-                  initially set during deposit, for verifying the destination of valid withdrawals. Currently,
-                  there are two types of withdrawal credentials: BLS credentials (Type 0, or {type0}) and execution
-                  (Ethereum address) credentials (Type 1, or {type1})."
+                  initially set during deposit, for verifying the destination of valid withdrawals. There are three
+                  types of withdrawal credentials: BLS credentials (Type 0, or {type0}), execution (Ethereum address)
+                  credentials (Type 1, or {type1}), and compounding credentials (Type 2, or {type2})."
                 values={{
                   withdrawalCredentials: (
                     <Link
@@ -883,6 +884,7 @@ export const FAQ = () => {
                   ),
                   type0: <Code>0x00</Code>,
                   type1: <Code>0x01</Code>,
+                  type2: <Code>0x02</Code>,
                 }}
               />
             </Text>
@@ -890,9 +892,10 @@ export const FAQ = () => {
               <li>
                 <Text className="mt10">
                   <FormattedMessage
-                    defaultMessage="BLS credentials: By default, the deposit CLI would generate withdrawal credentials
-                    with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. This format is not compatible
-                    with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals."
+                    defaultMessage="BLS credentials: Older versions of the deposit CLI generated withdrawal credentials
+                    with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format when no withdrawal address was given.
+                    This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address
+                    credentials to enable withdrawals. New Type 0 validators can no longer be created."
                     values={{
                       boldWithdrawalKey: (
                         <strong>
@@ -919,12 +922,12 @@ export const FAQ = () => {
                   <FormattedMessage
                     defaultMessage="Execution credentials: If you want to withdraw to your execution
                       wallet address you can set an “eth1 withdrawal address” using {ethAddressWithdraw}
-                      when running the deposit CLI. {boldWarning}"
+                      when running the deposit CLI. This is required for new validators. {boldWarning}"
                     values={{
                       ethAddressWithdraw: (
                         <Code>
                           {' '}
-                          {`--eth1_withdrawal_address <`}
+                          {`--withdrawal_address <`}
                           <AllCaps>
                             <FormattedMessage defaultMessage="Your ETH address" />
                           </AllCaps>
@@ -958,6 +961,79 @@ export const FAQ = () => {
                       <em>
                         <FormattedMessage defaultMessage="BLS To Execution Change" />
                       </em>
+                    ),
+                  }}
+                />
+              </Text>
+            </section>
+            <section>
+              <Anchor to="#type-0-hegota" id="type-0-hegota">
+                <Heading level={3}>
+                  <FormattedMessage defaultMessage="What changes for Type 0 validators in the Hegotá upgrade?" />
+                </Heading>
+              </Anchor>
+              <Text className="mt10">
+                <FormattedMessage
+                  defaultMessage="{eip8365}, scheduled for the Hegotá network upgrade, stops new Type 0 ({type0}) validators from being created.
+                  After the upgrade, the network skips any deposit that would create a new Type 0 validator, and the {TICKER_NAME} stays
+                  in the deposit contract with no refund. This includes deposits made before the upgrade that are still waiting in the
+                  deposit queue when it activates. The Launchpad already rejects deposit data with Type 0 credentials. If you have deposit
+                  data generated without a withdrawal address, for example by an older tool version, don't use it: generate new deposit data
+                  with a withdrawal address."
+                  values={{
+                    type0: <Code>0x00</Code>,
+                    TICKER_NAME,
+                    eip8365: (
+                      <Link
+                        primary
+                        inline
+                        to="https://eips.ethereum.org/EIPS/eip-8365"
+                      >
+                        EIP-8365
+                      </Link>
+                    ),
+                  }}
+                />
+              </Text>
+              <Text className="mt10">
+                <FormattedMessage
+                  defaultMessage="Existing Type 0 validators keep working, and top-ups to them are still processed. Converting to Type 1 with a
+                  {btec} message is recommended. Post-quantum key registration ({eip8483}) only accepts Type 2 ({type2}) validators, and a
+                  proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed.
+                  See {pq} for more on post-quantum readiness."
+                  values={{
+                    type2: <Code>0x02</Code>,
+                    btec: (
+                      <Link primary inline to="/btec">
+                        <FormattedMessage defaultMessage="BLS To Execution Change" />
+                      </Link>
+                    ),
+                    eip8483: (
+                      <Link
+                        primary
+                        inline
+                        to="https://eips.ethereum.org/EIPS/eip-8483"
+                      >
+                        EIP-8483
+                      </Link>
+                    ),
+                    eip8433: (
+                      <Link
+                        primary
+                        inline
+                        to="https://eips.ethereum.org/EIPS/eip-8433"
+                      >
+                        EIP-8433
+                      </Link>
+                    ),
+                    pq: (
+                      <Link
+                        primary
+                        inline
+                        to="https://pq.ethereum.org/for-you/#stakers"
+                      >
+                        pq.ethereum.org
+                      </Link>
                     ),
                   }}
                 />

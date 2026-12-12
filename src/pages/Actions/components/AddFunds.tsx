@@ -1,5 +1,4 @@
 /* eslint-disable jsx-a11y/label-has-associated-control */
-import { ByteVectorType, ContainerType, NumberUintType } from '@chainsafe/ssz';
 import BigNumber from 'bignumber.js';
 import React, { useEffect, useState } from 'react';
 import { FormattedMessage } from 'react-intl';
@@ -38,9 +37,8 @@ import {
 } from './Shared';
 import { TransactionStatusInsert } from '../../../components/TransactionStatusModal/TransactionStatusInsert';
 
-import { buf2hex } from '../../../utils/buf2hex';
 import { getEtherBalance, getMaxEB } from '../../../utils/validators';
-import { bufferHex } from '../../../utils/SSZ';
+import { buildTopUpDeposit } from '../../../utils/SSZ';
 import { getSignTxStatus } from '../../../utils/txStatus';
 
 import { useExecutionBalance } from '../../../hooks/useExecutionBalance';
@@ -50,23 +48,6 @@ import { contractAbi } from '../../../contractAbi';
 import { Alert } from '../../../components/Alert';
 
 const GAS_LIMIT_ADD_FUNDS = 49122;
-
-const depositDataContainer = new ContainerType({
-  fields: {
-    pubkey: new ByteVectorType({
-      length: 48,
-    }),
-    withdrawalCredentials: new ByteVectorType({
-      length: 32,
-    }),
-    amount: new NumberUintType({
-      byteLength: 8,
-    }),
-    signature: new ByteVectorType({
-      length: 96,
-    }),
-  },
-});
 
 type AddFundsProps = {
   validator: BeaconChainValidator;
@@ -164,36 +145,31 @@ const AddFunds = ({ validator }: AddFundsProps) => {
       contractAbi,
       DEPOSIT_CONTRACT_ADDRESS
     );
-    const bnInput = new BigNumber(etherAmount);
-    const transactionAmount = bnInput
-      .multipliedBy(1e18)
-      .integerValue(BigNumber.ROUND_DOWN); // Convert to Wei and ensure it's an integer
-    const reconstructedRootAmount = bnInput
-      .multipliedBy(1e9)
-      .integerValue(BigNumber.ROUND_DOWN); // Convert to Gwei and ensure it's an integer
+    let deposit;
+    let amountGwei;
+    try {
+      amountGwei = new BigNumber(etherAmount)
+        .multipliedBy(1e9)
+        .integerValue(BigNumber.ROUND_DOWN);
+      deposit = buildTopUpDeposit(validator, amountGwei.toNumber());
+    } catch (error) {
+      console.error(error);
+      setTxStatus('error');
+      return;
+    }
 
     const transactionParameters: SendOptions = {
       gasPrice: web3.utils.toHex(await web3.eth.getGasPrice()),
       from: account as string,
-      value: transactionAmount.toFixed(),
+      value: amountGwei.multipliedBy(1e9).toFixed(),
     };
-
-    const reconstructedKeyFile = {
-      pubkey: bufferHex(validator.pubkey.substring(2)),
-      withdrawalCredentials: Buffer.alloc(32),
-      amount: reconstructedRootAmount,
-      signature: Buffer.alloc(96),
-    };
-
-    const byteRoot = depositDataContainer.hashTreeRoot(reconstructedKeyFile);
-    const reconstructedDepositDataRoot = `0x${buf2hex(byteRoot)}`;
 
     contract.methods
       .deposit(
-        reconstructedKeyFile.pubkey,
-        reconstructedKeyFile.withdrawalCredentials,
-        reconstructedKeyFile.signature,
-        reconstructedDepositDataRoot
+        deposit.pubkey,
+        deposit.withdrawalCredentials,
+        deposit.signature,
+        deposit.depositDataRoot
       )
       .send(transactionParameters)
       .on('transactionHash', (hash: string): void => {

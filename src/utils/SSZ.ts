@@ -110,3 +110,69 @@ export interface ForkData {
   currentVersion: ByteVector;
   genesisValidatorsRoot: ByteVector;
 }
+
+export interface TopUpDeposit {
+  pubkey: Buffer;
+  withdrawalCredentials: Buffer;
+  signature: Buffer;
+  depositDataRoot: string;
+}
+
+const strip0x = (x: string): string =>
+  x.startsWith('0x') || x.startsWith('0X') ? x.slice(2) : x;
+
+/**
+ * Builds deposit contract arguments for topping up an existing validator.
+ *
+ * The consensus layer ignores the withdrawal credentials and signature of a
+ * deposit for an already-registered pubkey, but this sends the validator's
+ * real withdrawal credentials rather than zero bytes. Zero bytes carry the
+ * 0x00 prefix, so the deposit would not depend on how future forks treat
+ * 0x00 deposits (EIP-8365 and follow-ups). The signature stays empty.
+ *
+ * Throws unless the validator is registered (has an index) and has
+ * well-formed 32-byte withdrawal credentials.
+ */
+export const buildTopUpDeposit = (
+  validator: {
+    pubkey: string;
+    withdrawalcredentials: string;
+    validatorindex: number;
+  },
+  amountGwei: number
+): TopUpDeposit => {
+  if (
+    !Number.isInteger(validator.validatorindex) ||
+    validator.validatorindex < 0
+  ) {
+    throw new Error('Top-ups require a registered validator with an index');
+  }
+  const credentials = strip0x(validator.withdrawalcredentials || '');
+  if (!/^[0-9a-fA-F]{64}$/.test(credentials)) {
+    throw new Error('Validator has malformed withdrawal credentials');
+  }
+  const pubkey = strip0x(validator.pubkey || '');
+  if (!/^[0-9a-fA-F]{96}$/.test(pubkey)) {
+    throw new Error('Validator has a malformed public key');
+  }
+  if (!Number.isSafeInteger(amountGwei) || amountGwei <= 0) {
+    throw new Error('Top-up amount must be a positive whole number of gwei');
+  }
+
+  const depositData: DepositData = {
+    pubkey: bufferHex(pubkey),
+    withdrawalCredentials: bufferHex(credentials),
+    amount: amountGwei,
+    signature: Buffer.alloc(96),
+  };
+  const root = Buffer.from(DepositData.hashTreeRoot(depositData)).toString(
+    'hex'
+  );
+
+  return {
+    pubkey: depositData.pubkey as Buffer,
+    withdrawalCredentials: depositData.withdrawalCredentials as Buffer,
+    signature: depositData.signature as Buffer,
+    depositDataRoot: `0x${root}`,
+  };
+};

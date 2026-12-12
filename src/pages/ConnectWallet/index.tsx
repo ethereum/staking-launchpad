@@ -445,8 +445,8 @@ const _ConnectWalletPage = ({
                         />
                       ) : (
                         <FormattedMessage
-                          defaultMessage="A withdrawal address has not been set for these validators.
-                        Staked funds and rewards will remain locked until withdrawal credentials are provided."
+                          defaultMessage="These deposits don't include a withdrawal address and can't be used.
+                        Go back and upload deposit data generated with a withdrawal address."
                         />
                       )}
                     </Alert>

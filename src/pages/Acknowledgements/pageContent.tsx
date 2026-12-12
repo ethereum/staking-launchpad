@@ -4,6 +4,7 @@ import styled from 'styled-components';
 import { AcknowledgementIdsEnum } from '../../store/reducers';
 import { Link } from '../../components/Link';
 import { Text } from '../../components/Text';
+import { Code } from '../../components/Code';
 import {
   NETWORK_NAME,
   MIN_ACTIVATION_BALANCE,
@@ -168,14 +169,16 @@ export const pageContent = {
     content: (
       <>
         <Text size="medium" className="mt10">
-          <FormattedMessage defaultMessage="We'll guide you through setting a withdrawal address for your validator. This is considered best-practice, and strongly recommended for safety and security reasons." />
+          <FormattedMessage defaultMessage="We'll guide you through setting a withdrawal address for your validator when you generate its keys. A withdrawal address is required: it receives your rewards and withdrawals, and can't be changed once set." />
         </Text>
         <Text size="medium" className="mt10">
           <FormattedMessage
-            defaultMessage="If a withdrawal address is not set at time of deposit, your funds will be locked until one is provided.
-              Your default withdrawal keys can be generated from your mnemonic to authenticate a one-time change to add a withdrawal address.
-              Remember to {boldWarning}."
+            defaultMessage="Deposit data generated without a withdrawal address uses Type 0 ({type0}) credentials.
+              After the Hegotá network upgrade, deposits that would create a new Type 0 validator are skipped and the {TICKER_NAME} is permanently lost,
+              so the Launchpad doesn't accept these files. Remember to {boldWarning}."
             values={{
+              type0: <Code>0x00</Code>,
+              TICKER_NAME,
               boldWarning: (
                 <strong>
                   <FormattedMessage defaultMessage="always store your mnemonic safely" />
@@ -191,11 +194,11 @@ export const pageContent = {
     ),
     acknowledgementText: (
       <FormattedMessage
-        defaultMessage="I understand that not providing a withdrawal address with my initial deposit leaves my funds locked and the {onlyWay} to withdraw my funds requires my mnemonic."
+        defaultMessage="I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later."
         values={{
-          onlyWay: (
+          cannot: (
             <BoldCaps>
-              <FormattedMessage defaultMessage="only way" />
+              <FormattedMessage defaultMessage="cannot" />
             </BoldCaps>
           ),
         }}

@@ -1194,8 +1194,9 @@ export const Checklist = () => {
           <Alert variant="warning" className="my30">
             <Text>
               <FormattedMessage
-                defaultMessage="If you do not provide a withdrawal address prior to depositing, you will have to perform an
-                additional step to update your keys and enable withdrawals. Funds will be locked in the meantime."
+                defaultMessage="Deposit data generated without a withdrawal address uses Type 0 ({type0}) credentials, which the Launchpad
+                no longer accepts for new validators. After the Hegotá network upgrade, these deposits are skipped and the funds are permanently lost."
+                values={{ type0: <Code>0x00</Code> }}
               />
             </Text>
           </Alert>
@@ -1220,7 +1221,7 @@ export const Checklist = () => {
                 </Text>
                 <Text className="checkbox-label mb10">
                   <FormattedMessage
-                    defaultMessage="If not, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
+                    defaultMessage="For an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
                     values={{ btec: <Code>BLSToExecutionChange</Code> }}
                   />
                 </Text>

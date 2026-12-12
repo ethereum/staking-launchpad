@@ -244,6 +244,36 @@ export const Withdrawals = () => {
               <Text className="mt20">
                 <FormattedMessage defaultMessage="There are newer account types beyond Type 1. Migrating to Type 1 from Type 0 is a prerequisite before migrating to later account types." />
               </Text>
+              <Alert variant="warning" className="mt20">
+                <Text>
+                  <FormattedMessage
+                    defaultMessage="Type 0 is being phased out. After the Hegotá network upgrade, deposits that would create a new Type 0 validator
+                      are skipped and the {TICKER_NAME} is permanently lost ({eip8365}). Existing Type 0 validators keep working, but converting is recommended.
+                      A proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed."
+                    values={{
+                      TICKER_NAME,
+                      eip8365: (
+                        <Link
+                          primary
+                          inline
+                          to="https://eips.ethereum.org/EIPS/eip-8365"
+                        >
+                          EIP-8365
+                        </Link>
+                      ),
+                      eip8433: (
+                        <Link
+                          primary
+                          inline
+                          to="https://eips.ethereum.org/EIPS/eip-8433"
+                        >
+                          EIP-8433
+                        </Link>
+                      ),
+                    }}
+                  />
+                </Text>
+              </Alert>
               <Text className="mt20">
                 <FormattedMessage
                   defaultMessage="Note that your {withdrawalCredentials} are not the same as your {feeRecipient}, which receives transaction fees from proposed blocks.

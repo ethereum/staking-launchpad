@@ -124,58 +124,58 @@ export const Option1 = ({
         <li>
           <FormattedMessage defaultMessage="Run the following command to launch the app" />
         </li>
-        <Alert variant="secondary" className="my10">
-          <Pre className="my10" style={{ color: colors.red.medium }}>
-            {(os === 'linux' || os === 'mac') && './deposit '}
-            {os === 'windows' && (
-              <>
-                <span>.\deposit</span>
-                <span style={{ color: colors.purple.dark }}>.exe </span>
-              </>
-            )}
-            new-mnemonic{' '}
-            {accountType === '0x02' &&
-            ethAmount >= MIN_ACTIVATION_BALANCE &&
-            ethAmount <= MAX_EFFECTIVE_BALANCE
-              ? `--compounding --${
-                  TRANSLATE_CLI_FLAGS
-                    ? formatMessage({
-                        defaultMessage: 'num_validators',
-                        description:
-                          'this is used as a command line flag, short for "number of validators"',
-                      })
-                    : 'num_validators'
-                } 1 --${
-                  TRANSLATE_CLI_FLAGS
-                    ? formatMessage({
-                        defaultMessage: 'amount',
-                        description:
-                          'this is used as a command line flag, for the amount of ETH to be deposited',
-                      })
-                    : 'amount'
-                } ${ethAmount}`
-              : ''}{' '}
-            {accountType === '0x01' && validatorCount > 0
-              ? `--regular-withdrawal --${
-                  TRANSLATE_CLI_FLAGS
-                    ? formatMessage({
-                        defaultMessage: 'num_validators',
-                        description:
-                          'this is used as a command line flag, short for "number of validators"',
-                      })
-                    : 'num_validators'
-                } ${validatorCount}`
-              : ''}{' '}
-            {`--${
-              TRANSLATE_CLI_FLAGS
-                ? formatMessage({
-                    defaultMessage: 'chain',
-                    description: 'this is used as a command line flag',
-                  })
-                : 'chain'
-            } ${NETWORK_NAME.toLowerCase()}`}{' '}
-            {withdrawalAddress &&
-              `--${
+        {withdrawalAddress ? (
+          <Alert variant="secondary" className="my10">
+            <Pre className="my10" style={{ color: colors.red.medium }}>
+              {(os === 'linux' || os === 'mac') && './deposit '}
+              {os === 'windows' && (
+                <>
+                  <span>.\deposit</span>
+                  <span style={{ color: colors.purple.dark }}>.exe </span>
+                </>
+              )}
+              new-mnemonic{' '}
+              {accountType === '0x02' &&
+              ethAmount >= MIN_ACTIVATION_BALANCE &&
+              ethAmount <= MAX_EFFECTIVE_BALANCE
+                ? `--compounding --${
+                    TRANSLATE_CLI_FLAGS
+                      ? formatMessage({
+                          defaultMessage: 'num_validators',
+                          description:
+                            'this is used as a command line flag, short for "number of validators"',
+                        })
+                      : 'num_validators'
+                  } 1 --${
+                    TRANSLATE_CLI_FLAGS
+                      ? formatMessage({
+                          defaultMessage: 'amount',
+                          description:
+                            'this is used as a command line flag, for the amount of ETH to be deposited',
+                        })
+                      : 'amount'
+                  } ${ethAmount}`
+                : ''}{' '}
+              {accountType === '0x01' && validatorCount > 0
+                ? `--regular-withdrawal --${
+                    TRANSLATE_CLI_FLAGS
+                      ? formatMessage({
+                          defaultMessage: 'num_validators',
+                          description:
+                            'this is used as a command line flag, short for "number of validators"',
+                        })
+                      : 'num_validators'
+                  } ${validatorCount}`
+                : ''}{' '}
+              {`--${
+                TRANSLATE_CLI_FLAGS
+                  ? formatMessage({
+                      defaultMessage: 'chain',
+                      description: 'this is used as a command line flag',
+                    })
+                  : 'chain'
+              } ${NETWORK_NAME.toLowerCase()}`}{' '}
+              {`--${
                 TRANSLATE_CLI_FLAGS
                   ? formatMessage({
                       defaultMessage: 'withdrawal_address',
@@ -183,8 +183,15 @@ export const Option1 = ({
                     })
                   : 'withdrawal_address'
               } ${withdrawalAddress}`}
-          </Pre>
-        </Alert>
+            </Pre>
+          </Alert>
+        ) : (
+          <Alert variant="error" className="my10">
+            <Text>
+              <FormattedMessage defaultMessage="Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept." />
+            </Text>
+          </Alert>
+        )}
         <Alert variant="error" className="my20">
           <Text>
             <FormattedMessage

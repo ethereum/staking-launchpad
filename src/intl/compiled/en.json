@@ -1571,6 +1571,20 @@
       "value": "TICKER_NAME"
     }
   ],
+  "6nkUkD": [
+    {
+      "type": 0,
+      "value": "Enter "
+    },
+    {
+      "type": 1,
+      "value": "withdrawalAddress"
+    },
+    {
+      "type": 0,
+      "value": " as the withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
+    }
+  ],
   "6z/+77": [
     {
       "type": 0,
@@ -2433,6 +2447,12 @@
     {
       "type": 0,
       "value": " would you like to withdraw?"
+    }
+  ],
+  "BwhRIZ": [
+    {
+      "type": 0,
+      "value": "Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept."
     }
   ],
   "Bxe+HB": [
@@ -9109,6 +9129,12 @@
     {
       "type": 0,
       "value": "Software risks"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Enter a withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
     }
   ],
   "rswUPu": [

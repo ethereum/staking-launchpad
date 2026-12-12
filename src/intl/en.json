@@ -541,6 +541,9 @@
   "6kX99Q": {
     "message": "Upgrade account to compounding to increase the effective balance to {MAX_EFFECTIVE_BALANCE} {TICKER_NAME}"
   },
+  "6nkUkD": {
+    "message": "Enter {withdrawalAddress} as the withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
+  },
   "6z/+77": {
     "message": "Depositing to validator"
   },
@@ -879,6 +882,9 @@
   },
   "BswXIG": {
     "message": "How much {TICKER_NAME} would you like to withdraw?"
+  },
+  "BwhRIZ": {
+    "message": "Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "Bxe+HB": {
     "message": "Genesis validator root"
@@ -3376,6 +3382,9 @@
   },
   "rk9g0q": {
     "message": "Software risks"
+  },
+  "ro67qt": {
+    "message": "Enter a withdrawal address when the app asks for one. You may need to check “Advanced” to see the field. Don't leave it blank: Wagyu Key Gen would generate Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "rswUPu": {
     "message": "Launchpad summary"

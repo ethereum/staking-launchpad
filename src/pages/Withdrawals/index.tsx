@@ -248,7 +248,7 @@ export const Withdrawals = () => {
                 <Text>
                   <FormattedMessage
                     defaultMessage="Type 0 is being phased out. After the Hegotá network upgrade, deposits that would create a new Type 0 validator
-                      are skipped and the {TICKER_NAME} is permanently lost ({eip8365}). Existing Type 0 validators keep working, but converting is recommended.
+                      are skipped and the {TICKER_NAME} is permanently lost ({eip8365}). Existing Type 0 validators keep working, but converting to Type 1, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness.
                       A proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed."
                     values={{
                       TICKER_NAME,

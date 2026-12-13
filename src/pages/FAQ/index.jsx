@@ -998,7 +998,7 @@ export const FAQ = () => {
               <Text className="mt10">
                 <FormattedMessage
                   defaultMessage="Existing Type 0 validators keep working, and top-ups to them are still processed. Converting to Type 1 with a
-                  {btec} message is recommended. Post-quantum key registration ({eip8483}) only accepts Type 2 ({type2}) validators, and a
+                  {btec} message, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness. Post-quantum key registration ({eip8483}) only accepts Type 2 ({type2}) validators, and a
                   proposal to retire remaining Type 0 validators in a future upgrade ({eip8433}) is under discussion. It has not been confirmed.
                   See {pq} for more on post-quantum readiness."
                   values={{

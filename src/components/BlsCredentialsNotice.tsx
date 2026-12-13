@@ -35,7 +35,7 @@ export const BlsCredentialsNotice = ({ count }: { count: number }) => (
         </Text>
         <Text className="mb10">
           <FormattedMessage
-            defaultMessage="Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under {eip8483}, planned for the Hegotá upgrade, which only accepts Type 2 ({type2}) validators. Converting is recommended."
+            defaultMessage="Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under {eip8483}, planned for the Hegotá upgrade, which only accepts Type 2 ({type2}) validators. Converting to Type 1, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness."
             values={{
               type2: <Code>0x02</Code>,
               eip8483: (

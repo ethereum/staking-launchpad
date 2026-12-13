@@ -101,6 +101,36 @@
       "value": "6. Wait to become active"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Type 0 is being phased out. After the Hegotá network upgrade, deposits that would create a new Type 0 validator are skipped and the "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " is permanently lost ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Existing Type 0 validators keep working, but converting to Type 1, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness. A proposal to retire remaining Type 0 validators in a future upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") is under discussion. It has not been confirmed."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
@@ -1411,36 +1441,6 @@
     {
       "type": 0,
       "value": " this is ~1.2-1.3 GB download and ~0.9-1 GB upload per hour, and is likely to increase."
-    }
-  ],
-  "5cHtH8": [
-    {
-      "type": 0,
-      "value": "Type 0 is being phased out. After the Hegotá network upgrade, deposits that would create a new Type 0 validator are skipped and the "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " is permanently lost ("
-    },
-    {
-      "type": 1,
-      "value": "eip8365"
-    },
-    {
-      "type": 0,
-      "value": "). Existing Type 0 validators keep working, but converting is recommended. A proposal to retire remaining Type 0 validators in a future upgrade ("
-    },
-    {
-      "type": 1,
-      "value": "eip8433"
-    },
-    {
-      "type": 0,
-      "value": ") is under discussion. It has not been confirmed."
     }
   ],
   "5q9Lgv": [
@@ -3233,6 +3233,52 @@
     {
       "type": 0,
       "value": "Adding funds to a validator not yet at it's maximum effective balance can increase rewards and penalties."
+    }
+  ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Existing Type 0 validators keep working, and top-ups to them are still processed. Converting to Type 1 with a "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " message, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness. Post-quantum key registration ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") only accepts Type 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") validators, and a proposal to retire remaining Type 0 validators in a future upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") is under discussion. It has not been confirmed. See "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " for more on post-quantum readiness."
     }
   ],
   "H5+NAX": [
@@ -5659,52 +5705,6 @@
     {
       "type": 0,
       "value": "\"Type 2\", \"compounding\""
-    }
-  ],
-  "XCURYW": [
-    {
-      "type": 0,
-      "value": "Existing Type 0 validators keep working, and top-ups to them are still processed. Converting to Type 1 with a "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " message is recommended. Post-quantum key registration ("
-    },
-    {
-      "type": 1,
-      "value": "eip8483"
-    },
-    {
-      "type": 0,
-      "value": ") only accepts Type 2 ("
-    },
-    {
-      "type": 1,
-      "value": "type2"
-    },
-    {
-      "type": 0,
-      "value": ") validators, and a proposal to retire remaining Type 0 validators in a future upgrade ("
-    },
-    {
-      "type": 1,
-      "value": "eip8433"
-    },
-    {
-      "type": 0,
-      "value": ") is under discussion. It has not been confirmed. See "
-    },
-    {
-      "type": 1,
-      "value": "pq"
-    },
-    {
-      "type": 0,
-      "value": " for more on post-quantum readiness."
     }
   ],
   "XLXSsV": [
@@ -9457,28 +9457,6 @@
       "value": "How long the cycle takes to check every account depends on:"
     }
   ],
-  "tjOaAK": [
-    {
-      "type": 0,
-      "value": "Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under "
-    },
-    {
-      "type": 1,
-      "value": "eip8483"
-    },
-    {
-      "type": 0,
-      "value": ", planned for the Hegotá upgrade, which only accepts Type 2 ("
-    },
-    {
-      "type": 1,
-      "value": "type2"
-    },
-    {
-      "type": 0,
-      "value": ") validators. Converting is recommended."
-    }
-  ],
   "tkFTZw": [
     {
       "type": 0,
@@ -9905,6 +9883,28 @@
     {
       "type": 0,
       "value": " to sync the Hoodi testnet."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Type 0 validators have no withdrawal address. They can't use partial withdrawals, consolidation, or exits triggered from a wallet. They also can't register a post-quantum key under "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", planned for the Hegotá upgrade, which only accepts Type 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") validators. Converting to Type 1, then upgrading to Type 2, is strongly recommended for maximum protection and quantum readiness."
     }
   ],
   "wtTeex": [

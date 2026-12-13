@@ -605,9 +605,6 @@
   "7kWKe0": {
     "message": "The withdrawal queue is automatically filled and processed by block proposers, who automatically check for any available payouts via a sweeping mechanism."
   },
-  "7mfwYD": {
-    "message": "BLS credentials: Older versions of the deposit CLI generated withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format when no withdrawal address was given. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
-  },
   "7rnL9U": {
     "message": "Exit validator"
   },
@@ -867,6 +864,9 @@
   },
   "Bj5yI5": {
     "message": "Effective balance"
+  },
+  "BkmH9h": {
+    "message": "If you’re preparing to make a deposit to activate a new validator, you must provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file {depositData} which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade, the network skips deposits that would create a new Type 0 validator and the {TICKER_NAME} is permanently lost."
   },
   "BnwOUO": {
     "message": "execution"
@@ -1863,6 +1863,9 @@
   "S943uU": {
     "message": "Double check the URL"
   },
+  "S9JmR1": {
+    "message": "BLS credentials: When no withdrawal address is given, the deposit CLI (up to and including the current stable release) generates withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
+  },
   "SB6yx7": {
     "message": "The Teku config file environment variable"
   },
@@ -2280,9 +2283,6 @@
   "aEBE6s": {
     "message": "2. Prep nodes"
   },
-  "aMJNgJ": {
-    "message": "If you’re preparing to make a deposit to activate a new validator, you must provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file {depositData} which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade, the network skips deposits that would create a new Type 0 validator and the ETH is permanently lost."
-  },
   "aR50Oc": {
     "message": "To exit staking and fully withdrawal your entire remaining balance, you must do two things:"
   },
@@ -2576,9 +2576,6 @@
   },
   "fdGVBw": {
     "message": "{subject} can withdraw any portion of staked {TICKER_NAME} over {MIN_ACTIVATION_BALANCE}."
-  },
-  "flkz7Y": {
-    "message": "For an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
   },
   "fnMHGO": {
     "message": "Waiting for wallet confirmation"
@@ -3674,6 +3671,9 @@
   },
   "xHlFcK": {
     "message": "We'll guide you through setting a withdrawal address for your validator when you generate its keys. A withdrawal address is required: it receives your rewards and withdrawals, and can't be changed once set."
+  },
+  "xLfsYJ": {
+    "message": "Or, for an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
   },
   "xMOzv2": {
     "message": "Anyone wishing to conclude their staking obligations can sign a “voluntary exit” message which is then broadcast to the Beacon Chain to start the process. This is a manual step."

@@ -1221,7 +1221,7 @@ export const Checklist = () => {
                 </Text>
                 <Text className="checkbox-label mb10">
                   <FormattedMessage
-                    defaultMessage="For an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
+                    defaultMessage="Or, for an existing Type 0 validator, I've submitted a {btec} message signed with my BLS withdrawal keys to update my withdrawal credentials."
                     values={{ btec: <Code>BLSToExecutionChange</Code> }}
                   />
                 </Text>

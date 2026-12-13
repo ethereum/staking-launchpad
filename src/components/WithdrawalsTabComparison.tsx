@@ -8,6 +8,7 @@ import { Heading } from './Heading';
 import { Text } from './Text';
 import { Code } from './Code';
 import { WithdrawalCredentials } from './WithdrawalCredentials';
+import { TICKER_NAME } from '../utils/envVars';
 
 const HashCode = styled(Code)`
   word-break: break-all;
@@ -122,8 +123,9 @@ export const WithdrawalsTabComparison: FC<IProps> = () => {
               done at time of key generation, and is then included in your deposit data json file {depositData}
               which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address
               uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade,
-              the network skips deposits that would create a new Type 0 validator and the ETH is permanently lost."
+              the network skips deposits that would create a new Type 0 validator and the {TICKER_NAME} is permanently lost."
               values={{
+                TICKER_NAME,
                 depositData: (
                   <Code>
                     {'deposit_data-<'}

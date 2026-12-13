@@ -1737,28 +1737,6 @@
       "value": "The withdrawal queue is automatically filled and processed by block proposers, who automatically check for any available payouts via a sweeping mechanism."
     }
   ],
-  "7mfwYD": [
-    {
-      "type": 0,
-      "value": "BLS credentials: Older versions of the deposit CLI generated withdrawal credentials with the "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " derived via mnemonics in "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": " format when no withdrawal address was given. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
-    }
-  ],
   "7rnL9U": [
     {
       "type": 0,
@@ -2409,6 +2387,28 @@
     {
       "type": 0,
       "value": "Effective balance"
+    }
+  ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "If you’re preparing to make a deposit to activate a new validator, you must provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade, the network skips deposits that would create a new Type 0 validator and the "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " is permanently lost."
     }
   ],
   "BnwOUO": [
@@ -5049,6 +5049,28 @@
       "value": "Double check the URL"
     }
   ],
+  "S9JmR1": [
+    {
+      "type": 0,
+      "value": "BLS credentials: When no withdrawal address is given, the deposit CLI (up to and including the current stable release) generates withdrawal credentials with the "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " derived via mnemonics in "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": " format. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
+    }
+  ],
   "SB6yx7": [
     {
       "type": 0,
@@ -6157,20 +6179,6 @@
       "value": "2. Prep nodes"
     }
   ],
-  "aMJNgJ": [
-    {
-      "type": 0,
-      "value": "If you’re preparing to make a deposit to activate a new validator, you must provide a withdrawal address with your initial deposit. This is done at time of key generation, and is then included in your deposit data json file "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": " which is submitted with your ETH deposit transaction. Deposit data without a withdrawal address uses Type 0 credentials, which the Launchpad no longer accepts. After the Hegotá network upgrade, the network skips deposits that would create a new Type 0 validator and the ETH is permanently lost."
-    }
-  ],
   "aR50Oc": [
     {
       "type": 0,
@@ -6975,20 +6983,6 @@
     {
       "type": 0,
       "value": "."
-    }
-  ],
-  "flkz7Y": [
-    {
-      "type": 0,
-      "value": "For an existing Type 0 validator, I've submitted a "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " message signed with my BLS withdrawal keys to update my withdrawal credentials."
     }
   ],
   "fnMHGO": [
@@ -9979,6 +9973,20 @@
     {
       "type": 0,
       "value": "We'll guide you through setting a withdrawal address for your validator when you generate its keys. A withdrawal address is required: it receives your rewards and withdrawals, and can't be changed once set."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Or, for an existing Type 0 validator, I've submitted a "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " message signed with my BLS withdrawal keys to update my withdrawal credentials."
     }
   ],
   "xMOzv2": [

@@ -385,9 +385,17 @@ export const Option3 = ({
       <Text className="mt5">
         <FormattedMessage defaultMessage="Type the following lines into the terminal window:" />
       </Text>
-      <Alert variant="secondary" className="my10">
-        {renderDepositKeyCommand()}
-      </Alert>
+      {withdrawalAddress ? (
+        <Alert variant="secondary" className="my10">
+          {renderDepositKeyCommand()}
+        </Alert>
+      ) : (
+        <Alert variant="error" className="my10">
+          <Text>
+            <FormattedMessage defaultMessage="Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept." />
+          </Text>
+        </Alert>
+      )}
       <Alert variant="error" className="my20">
         <Text>
           <FormattedMessage

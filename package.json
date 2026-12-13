@@ -106,6 +106,7 @@
     "start": "NODE_OPTIONS=--openssl-legacy-provider rescripts start",
     "build": "NODE_OPTIONS=--openssl-legacy-provider rescripts build",
     "test": "rescripts test",
+    "test:functions": "node --test netlify/functions/*.test.js",
     "eject": "rescripts eject",
     "extract": "formatjs extract 'src/**/*.{t,j}sx' --out-file src/intl/en.json --id-interpolation-pattern '[sha512:contenthash:base64:6]' --format crowdin",
     "compile": "formatjs compile src/intl/en.json --format crowdin --out-file src/intl/compiled/en.json --ast"

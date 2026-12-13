@@ -8,6 +8,52 @@ const isAllowedHost = target => {
   return !!custom && new URL(custom).host === target.host;
 };
 
+// CDN cache policy per upstream path. Responses are cached on Netlify's CDN
+// (keyed on the full URL, including the query string) so repeat requests
+// don't count against the beaconcha.in rate limit. Validator lookups use a
+// short TTL and no stale-while-revalidate, so "Fetch latest" stays fresh.
+const CACHE_RULES = [
+  { pattern: /^ethstore\/latest$/, maxAge: 3600, swr: 3600 },
+  { pattern: /^epoch\/latest$/, maxAge: 120, swr: 240 },
+  { pattern: /^validator\/(eth1|withdrawalCredentials)\/[^/]+$/, maxAge: 60 },
+  { pattern: /^validator\/[^/]+\/deposits$/, maxAge: 60 },
+  { pattern: /^validator\/[^/]+$/, maxAge: 12 },
+];
+
+const cacheHeadersFor = path => {
+  const rule = CACHE_RULES.find(r => r.pattern.test(path));
+  if (!rule) return { 'Cache-Control': 'no-store' };
+  const swr = rule.swr ? `, stale-while-revalidate=${rule.swr}` : '';
+  return {
+    // Browsers always revalidate; only the CDN holds the response.
+    'Cache-Control': 'public, max-age=0, must-revalidate',
+    'Netlify-CDN-Cache-Control': `public, durable, s-maxage=${rule.maxAge}${swr}`,
+  };
+};
+
+const MAX_RETRY_DELAY_MS = 2000;
+
+const retryDelayMs = error => {
+  const seconds = Number(error.response?.headers?.['retry-after']);
+  if (Number.isFinite(seconds) && seconds >= 0) {
+    return Math.min(seconds * 1000, MAX_RETRY_DELAY_MS);
+  }
+  return 1000;
+};
+
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+// Retries once on 429, since the plan allows only a few requests per second.
+const fetchWithRetry = async (url, config) => {
+  try {
+    return await axios.get(url, config);
+  } catch (error) {
+    if (error.response?.status !== 429) throw error;
+    await sleep(retryDelayMs(error));
+    return axios.get(url, config);
+  }
+};
+
 exports.handler = async function(event) {
   // Get the API path and base URL from query parameters
   const { path, url, ...otherParams } = event.queryStringParameters || {};
@@ -53,7 +99,7 @@ exports.handler = async function(event) {
   });
 
   try {
-    const response = await axios.get(requestUrl.toString(), {
+    const response = await fetchWithRetry(requestUrl.toString(), {
       ...(apiKey && { headers: { Authorization: `Bearer ${apiKey}` } }),
     });
 
@@ -61,6 +107,9 @@ exports.handler = async function(event) {
       statusCode: response.status,
       headers: {
         'Content-Type': 'application/json',
+        ...(response.status === 200 && response.data?.status === 'OK'
+          ? cacheHeadersFor(path)
+          : { 'Cache-Control': 'no-store' }),
       },
       body: JSON.stringify(response.data),
     };
@@ -72,6 +121,7 @@ exports.handler = async function(event) {
       statusCode: error.response?.status || 500,
       headers: {
         'Content-Type': 'application/json',
+        'Cache-Control': 'no-store',
       },
       body: JSON.stringify({
         error: 'Failed to fetch from Beaconchain API',
@@ -80,3 +130,5 @@ exports.handler = async function(event) {
     };
   }
 };
+
+exports.cacheHeadersFor = cacheHeadersFor;

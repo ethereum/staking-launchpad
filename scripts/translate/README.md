@@ -1,0 +1,53 @@
+# UI string translation
+
+`translate.mjs` fills in UI strings that are missing from each locale. It sends them to an LLM through [OpenRouter](https://openrouter.ai) and writes the results into `src/intl/compiled/<locale>.json`.
+
+It doesn't touch any other file, adds no dependencies, and never runs in CI or at build time. Run it by hand, then review the diff.
+
+## Before running
+
+1. Make sure the English copy is final. Message IDs are hashes of the English text, so any later edit creates a new ID, and that string has to be translated again.
+2. Run `yarn extract && yarn compile` so that `src/intl/en.json` is current.
+3. Use an OpenRouter key with a **credit limit** set in the OpenRouter dashboard. Export it in your shell only. Don't put it in a file in the repo, and never commit it.
+
+## Usage
+
+```sh
+# Counts and cost estimate; no API calls, no key needed
+node scripts/translate/translate.mjs --dry-run
+
+# Translate everything missing
+export OPENROUTER_API_KEY=...   # shell only
+node scripts/translate/translate.mjs
+
+# Some locales only, or a lower spending stop
+node scripts/translate/translate.mjs --locales de,fr --max-usd 2
+```
+
+| Option | Default | Effect |
+|---|---|---|
+| `--dry-run` | off | Print missing and stale counts per locale and an estimated cost. Makes no API calls. |
+| `--locales a,b` | all 19 | Translate only these locales. |
+| `--max-usd N` | `8` | Stop once the spend reported by OpenRouter reaches N. |
+| `--prune` | off | Also delete stale IDs: translations whose English source no longer exists. |
+| `--intl-dir DIR` | `src/intl` | Read and write a different intl directory. |
+
+## What it does
+
+- Finds the IDs in `en.json` that are missing from each `compiled/<locale>.json`.
+- Sends them in batches of 40 to `google/gemini-3.1-pro-preview`. Each batch includes:
+  - the message's `description` as context
+  - a do-not-translate list (Type 0/1/2, 0x00, EIP numbers, fork names, tool names and so on)
+  - the locale's existing translations of core terms, so terminology stays consistent
+- Validates every translation:
+  - It must parse as ICU with the same parser `formatjs compile` uses.
+  - It must keep exactly the same `{placeholders}` and select/plural keys as the English.
+  - It must not be left in English.
+- Re-asks once for any string that fails, including the error in the prompt. Strings that still fail are skipped. A skipped string falls back to English at runtime, which is safe.
+- Writes the AST into `compiled/<locale>.json` in the format `formatjs compile` produces: sorted keys, 2-space indent.
+
+## Review
+
+- Check the diff in `src/intl/compiled/`. Translations are machine output.
+- Spot-check safety-critical strings in particular: lost funds, irreversibility, withdrawal addresses.
+- Check that Arabic (`ar`) renders well right to left on the affected pages.

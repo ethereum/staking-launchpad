@@ -184,7 +184,7 @@ const _UploadValidatorPage = ({
       setFileError(
         <Text>
           <FormattedMessage
-            defaultMessage="{file} uses Type 0 (BLS) withdrawal credentials ({type0}), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the {TICKER_NAME} is permanently lost. This includes deposits still waiting in the queue when the upgrade activates. {generateKeysLink} with a withdrawal address to create a Type 1 or Type 2 account. {learnMore}"
+            defaultMessage="{file} uses Type 0 (BLS) withdrawal credentials ({type0}), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the {TICKER_NAME} is permanently lost. This includes deposits for new validators that are still in the pending deposit queue when the upgrade activates. {generateKeysLink} with a withdrawal address to create a Type 1 or Type 2 account. {learnMore}"
             values={{
               file,
               type0: <Code>0x00</Code>,
@@ -245,6 +245,7 @@ const _UploadValidatorPage = ({
 
     // check if the file is JSON
     if (jsonFiles.length === 1) {
+      setFileError(null); // clear any error left by a previously dropped file
       setIsFileStaged(true); // unstaged via handleFileDelete
       setIsFileAccepted(true); // rejected if BLS check fails
       dispatchDepositFileNameUpdate(jsonFiles[0].name);

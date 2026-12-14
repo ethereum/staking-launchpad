@@ -195,10 +195,14 @@ export const pageContent = {
     acknowledgementText: (
       <FormattedMessage
         defaultMessage="I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later."
+        description="{cannot} is the word 'cannot' (translated separately) shown in bold caps. Place it where the negation belongs in your language."
         values={{
           cannot: (
             <BoldCaps>
-              <FormattedMessage defaultMessage="cannot" />
+              <FormattedMessage
+                defaultMessage="cannot"
+                description="Inserted as {cannot} into: 'I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later.' Translate only the negation as it reads in that sentence (e.g. German 'nicht', not 'kann nicht')."
+              />
             </BoldCaps>
           ),
         }}

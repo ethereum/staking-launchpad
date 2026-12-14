@@ -1540,6 +1540,10 @@
   "Mc8nNE": {
     "message": "Transaction failed"
   },
+  "MlFWwf": {
+    "description": "{cannot} is the word 'cannot' (translated separately) shown in bold caps. Place it where the negation belongs in your language.",
+    "message": "I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later."
+  },
   "Mlc7Vr": {
     "message": "The Ethereum upgrades will only be successful if validators understand the risks and responsibilities."
   },
@@ -1632,9 +1636,6 @@
   },
   "NwzcYT": {
     "message": "Teku needs to be pointed at files containing keystores and their associated passwords at startup. There are 3 methods for doing so."
-  },
-  "NyNWNI": {
-    "message": "cannot"
   },
   "O0SF0V": {
     "message": "All remaining funds will be {transferredToDestination} within a few days after exit epoch reached"
@@ -2029,6 +2030,10 @@
   },
   "VKfWR3": {
     "message": "Recommended"
+  },
+  "VQZdBP": {
+    "description": "Inserted as {cannot} into: 'I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later.' Translate only the negation as it reads in that sentence (e.g. German 'nicht', not 'kann nicht').",
+    "message": "cannot"
   },
   "VSSmNp": {
     "message": "In other words: if the total amount of ETH staked is low, the reward (interest rate) is high, but as the total stake rises, the reward (interest) paid out to each validator starts to fall."
@@ -2784,9 +2789,6 @@
   },
   "jBr8vs": {
     "message": "The execution address for withdrawals"
-  },
-  "jFbF3g": {
-    "message": "I understand that I must set a withdrawal address I control when generating my keys, and that it {cannot} be changed later."
   },
   "jFyP/3": {
     "message": "{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit. If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake. The extra will be automatically withdrawn to your withdrawal address after the account is activated."

@@ -8,7 +8,7 @@ It doesn't touch any other file, adds no dependencies, and never runs in CI or a
 
 1. Make sure the English copy is final. Message IDs are hashes of the English text, so any later edit creates a new ID, and that string has to be translated again.
 2. Run `yarn extract && yarn compile` so that `src/intl/en.json` is current.
-3. Use an OpenRouter key with a **credit limit** set in the OpenRouter dashboard. Export it in your shell only. Don't put it in a file in the repo, and never commit it.
+3. Use an OpenRouter key with a **credit limit** set in the OpenRouter dashboard. Keep it in your shell session only (see below). Don't put it in any `.env*` file: `.env.hoodi` and `.env.mainnet` are tracked by git, and the script doesn't read `.env` files anyway.
 
 ## Usage
 
@@ -16,9 +16,14 @@ It doesn't touch any other file, adds no dependencies, and never runs in CI or a
 # Counts and cost estimate; no API calls, no key needed
 node scripts/translate/translate.mjs --dry-run
 
+# Load the key for this shell session without echoing it or saving it to history
+read -rs OPENROUTER_API_KEY && export OPENROUTER_API_KEY
+
 # Translate everything missing
-export OPENROUTER_API_KEY=...   # shell only
 node scripts/translate/translate.mjs
+
+# Clear the key when done
+unset OPENROUTER_API_KEY
 
 # Some locales only, or a lower spending stop
 node scripts/translate/translate.mjs --locales de,fr --max-usd 2

@@ -1479,6 +1479,28 @@
       "value": " at any time during your setup for some friendly help!"
     }
   ],
+  "5txll1": [
+    {
+      "type": 0,
+      "value": "BLS credentials: When no withdrawal address is given, ethstaker-deposit-cli v1.3.0 and earlier generate withdrawal credentials with the "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " derived via mnemonics in "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": " format. Starting with v1.3.1, the CLI requires a withdrawal address and can no longer create these. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
+    }
+  ],
   "5v36Is": [
     {
       "type": 0,
@@ -5047,28 +5069,6 @@
     {
       "type": 0,
       "value": "Double check the URL"
-    }
-  ],
-  "S9JmR1": [
-    {
-      "type": 0,
-      "value": "BLS credentials: When no withdrawal address is given, the deposit CLI (up to and including the current stable release) generates withdrawal credentials with the "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " derived via mnemonics in "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": " format. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
     }
   ],
   "SB6yx7": [

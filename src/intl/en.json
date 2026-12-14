@@ -504,6 +504,9 @@
     "description": "{variables} are social media platform links to Discord and Reddit (do not translate names)",
     "message": "Visit EthStaker on {discord} or {reddit} at any time during your setup for some friendly help!"
   },
+  "5txll1": {
+    "message": "BLS credentials: When no withdrawal address is given, ethstaker-deposit-cli v1.3.0 and earlier generate withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. Starting with v1.3.1, the CLI requires a withdrawal address and can no longer create these. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
+  },
   "5v36Is": {
     "message": "Exiting a {client} validator"
   },
@@ -1862,9 +1865,6 @@
   },
   "S943uU": {
     "message": "Double check the URL"
-  },
-  "S9JmR1": {
-    "message": "BLS credentials: When no withdrawal address is given, the deposit CLI (up to and including the current stable release) generates withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
   },
   "SB6yx7": {
     "message": "The Teku config file environment variable"

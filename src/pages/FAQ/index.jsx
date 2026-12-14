@@ -892,8 +892,9 @@ export const FAQ = () => {
               <li>
                 <Text className="mt10">
                   <FormattedMessage
-                    defaultMessage="BLS credentials: When no withdrawal address is given, the deposit CLI (up to and including the current stable release)
-                    generates withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format.
+                    defaultMessage="BLS credentials: When no withdrawal address is given, ethstaker-deposit-cli v1.3.0 and earlier generate withdrawal
+                    credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. Starting with v1.3.1, the CLI
+                    requires a withdrawal address and can no longer create these.
                     This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address
                     credentials to enable withdrawals. New Type 0 validators can no longer be created."
                     values={{

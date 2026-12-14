@@ -43,7 +43,10 @@ test('cache policy per path', () => {
   assert.match(cdn('epoch/latest'), /s-maxage=120, stale-while-revalidate/);
   assert.match(cdn('validator/eth1/0xabc'), /s-maxage=60$/);
   assert.match(cdn('validator/withdrawalCredentials/0xabc'), /s-maxage=60$/);
-  assert.match(cdn('validator/0xa,0xb/deposits'), /s-maxage=60$/);
+  assert.equal(
+    cacheHeadersFor('validator/0xa,0xb/deposits')['Cache-Control'],
+    'no-store'
+  );
   assert.match(cdn('validator/0xa,0xb'), /s-maxage=12$/);
   assert.match(cdn('validator/123'), /durable/);
   assert.equal(cacheHeadersFor('something/else')['Cache-Control'], 'no-store');
@@ -142,4 +145,32 @@ test('missing parameters return 400', async () => {
   const res = await handler(new Request(FUNCTION_URL));
   assert.equal(res.status, 400);
   assert.equal(calls.length, 0);
+});
+
+test('fetch errors never echo the error message (may contain the key)', async () => {
+  responses = [new TypeError('Invalid header value: Bearer secret\nx')];
+  const res = await invoke('epoch/latest');
+  assert.equal(res.status, 500);
+  const body = await res.text();
+  assert.ok(!body.includes('secret'), body);
+});
+
+test('honors an HTTP-date Retry-After, capped at 2s', async () => {
+  const date = new Date(Date.now() + 1500).toUTCString();
+  responses = [status(429, { 'retry-after': date }), ok([])];
+  const start = Date.now();
+  const res = await invoke('validator/eth1/0xabc');
+  const elapsed = Date.now() - start;
+  assert.equal(res.status, 200);
+  assert.ok(elapsed >= 400 && elapsed <= 2100, String(elapsed));
+});
+
+test('discards unread upstream bodies on errors', async () => {
+  const res429 = status(429, { 'retry-after': '0' });
+  const res500 = status(500);
+  responses = [res429, res500];
+  await invoke('validator/eth1/0xabc');
+  // A cancelled body can no longer be read.
+  await assert.rejects(res429.text());
+  await assert.rejects(res500.text());
 });

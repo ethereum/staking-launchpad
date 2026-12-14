@@ -14,11 +14,12 @@ const isAllowedHost = target => {
 // (keyed on the full URL, including the query string) so repeat requests
 // don't count against the beaconcha.in rate limit. Validator lookups use a
 // short TTL and no stale-while-revalidate, so "Fetch latest" stays fresh.
+// Deposit lookups (validator/<keys>/deposits) are never cached: the upload
+// page uses them to warn about double deposits, so they must be current.
 const CACHE_RULES = [
   { pattern: /^ethstore\/latest$/, maxAge: 3600, swr: 3600 },
   { pattern: /^epoch\/latest$/, maxAge: 120, swr: 240 },
   { pattern: /^validator\/(eth1|withdrawalCredentials)\/[^/]+$/, maxAge: 60 },
-  { pattern: /^validator\/[^/]+\/deposits$/, maxAge: 60 },
   { pattern: /^validator\/[^/]+$/, maxAge: 12 },
 ];
 
@@ -37,12 +38,25 @@ export const cacheHeadersFor = path => {
 
 const MAX_RETRY_DELAY_MS = 2000;
 
+// Retry-After is either delay-seconds or an HTTP-date (RFC 9110 10.2.3).
 const retryDelayMs = response => {
-  const seconds = Number(response.headers.get('retry-after'));
-  if (response.headers.has('retry-after') && Number.isFinite(seconds)) {
-    return Math.min(Math.max(seconds, 0) * 1000, MAX_RETRY_DELAY_MS);
+  const header = response.headers.get('retry-after');
+  if (header === null || header.trim() === '') return 1000;
+  const seconds = Number(header);
+  const ms = Number.isFinite(seconds)
+    ? seconds * 1000
+    : Date.parse(header) - Date.now();
+  if (Number.isNaN(ms)) return 1000;
+  return Math.min(Math.max(ms, 0), MAX_RETRY_DELAY_MS);
+};
+
+// Release the connection held by a response whose body is not used.
+const discard = async response => {
+  try {
+    await response.body?.cancel();
+  } catch {
+    // already consumed or closed
   }
-  return 1000;
 };
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -51,7 +65,9 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const fetchWithRetry = async (url, init) => {
   const response = await fetch(url, init);
   if (response.status !== 429) return response;
-  await sleep(retryDelayMs(response));
+  const delay = retryDelayMs(response);
+  await discard(response);
+  await sleep(delay);
   return fetch(url, init);
 };
 
@@ -103,16 +119,22 @@ export default async req => {
       ...(apiKey && { headers: { Authorization: `Bearer ${apiKey}` } }),
     });
   } catch (error) {
+    // Never log or return error.message: fetch errors (for example header
+    // validation) can include the Authorization value.
     // eslint-disable-next-line no-console
-    console.error('Beaconchain API error:', error.message);
+    console.error('Beaconchain API error: fetch failed', error?.name);
     return json(
       500,
-      { error: 'Failed to fetch from Beaconchain API', message: error.message },
+      {
+        error: 'Failed to fetch from Beaconchain API',
+        message: 'Upstream request failed',
+      },
       NO_STORE
     );
   }
 
   if (!response.ok) {
+    await discard(response);
     // eslint-disable-next-line no-console
     console.error('Beaconchain API error: status', response.status);
     return json(

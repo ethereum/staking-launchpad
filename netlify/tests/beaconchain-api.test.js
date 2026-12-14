@@ -21,7 +21,7 @@ require.cache[axiosPath] = {
   },
 };
 
-const { handler, cacheHeadersFor } = require('./beaconchain-api');
+const { handler, cacheHeadersFor } = require('../functions/beaconchain-api');
 
 const httpError = (status, headers = {}) =>
   Object.assign(new Error(`Request failed with status code ${status}`), {

@@ -896,7 +896,7 @@ export const FAQ = () => {
                     credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. Starting with v1.3.1, the CLI
                     requires a withdrawal address and can no longer create these.
                     This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address
-                    credentials to enable withdrawals. New Type 0 validators can no longer be created."
+                    credentials to enable withdrawals. The Launchpad no longer accepts deposit data with Type 0 credentials, and after the Hegotá upgrade the network will no longer create new Type 0 validators."
                     values={{
                       boldWithdrawalKey: (
                         <strong>

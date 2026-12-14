@@ -260,7 +260,8 @@ const _SummaryPage = ({
           <FormattedMessage
             defaultMessage="{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit.
               If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake.
-              The extra will be automatically withdrawn to your withdrawal address after the account is activated."
+              The extra is withdrawn to the withdrawal credentials the validator already has, not to the address in this file.
+              If the existing validator is Type 0, the extra stays locked until it is converted with a BLSToExecutionChange message."
             values={{
               warning: (
                 <em>

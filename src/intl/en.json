@@ -504,9 +504,6 @@
     "description": "{variables} are social media platform links to Discord and Reddit (do not translate names)",
     "message": "Visit EthStaker on {discord} or {reddit} at any time during your setup for some friendly help!"
   },
-  "5txll1": {
-    "message": "BLS credentials: When no withdrawal address is given, ethstaker-deposit-cli v1.3.0 and earlier generate withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. Starting with v1.3.1, the CLI requires a withdrawal address and can no longer create these. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. New Type 0 validators can no longer be created."
-  },
   "5v36Is": {
     "message": "Exiting a {client} validator"
   },
@@ -885,9 +882,6 @@
   },
   "BswXIG": {
     "message": "How much {TICKER_NAME} would you like to withdraw?"
-  },
-  "BwhRIZ": {
-    "message": "Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept."
   },
   "Bxe+HB": {
     "message": "Genesis validator root"
@@ -1409,6 +1403,9 @@
   "KWWsDo": {
     "description": "{url} is link to GitHub CLI release, made bold for emphasis",
     "message": "Please make sure that you are downloading from the official StakeHouse GitHub account by verifying the url: {url}"
+  },
+  "Kg9cfm": {
+    "message": "This address fails its checksum, which usually means a typo. Check it, or copy it again from your wallet."
   },
   "KgJB0t": {
     "message": "Recommended for most users"
@@ -2408,6 +2405,9 @@
   "cU/ZP6": {
     "message": "Ethereum uses proof-of-stake to reach consensus."
   },
+  "cUjuEn": {
+    "message": "BLS credentials: When no withdrawal address is given, ethstaker-deposit-cli v1.3.0 and earlier generate withdrawal credentials with the {boldWithdrawalKey} derived via mnemonics in {eip2334} format. Starting with v1.3.1, the CLI requires a withdrawal address and can no longer create these. This format is not compatible with Beacon Chain withdrawals and must be updated to Ethereum address credentials to enable withdrawals. The Launchpad no longer accepts deposit data with Type 0 credentials, and after the Hegotá upgrade the network will no longer create new Type 0 validators."
+  },
   "cZHvCU": {
     "message": "{stakingDepositCli}: This is done by using the withdrawal address ({eth1WithdrawalAddress}, {executionAddress}, or {withdrawalAddress}) flag when generating your keys with the Staking Deposit CLI."
   },
@@ -2484,6 +2484,9 @@
   "deLJOg": {
     "message": "Upload a valid json file."
   },
+  "dgmb5O": {
+    "message": "{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit. If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake. The extra is withdrawn to the withdrawal credentials the validator already has, not to the address in this file. If the existing validator is Type 0, the extra stays locked until it is converted with a BLSToExecutionChange message."
+  },
   "dprf8W": {
     "message": "Where can I find troubleshooting support?"
   },
@@ -2526,9 +2529,6 @@
   },
   "eaU/aL": {
     "message": "To maximize security and efficiency of your node, use dedicated hardware to run your clients. This reduces risk of malware exposure and minimizes competition for computing resources, ensuring your node handles the network load and its validator responsibilities at all times."
-  },
-  "ejGcTL": {
-    "message": "A withdrawal address is required. Without one, the deposit tool generates Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
   },
   "eq0/34": {
     "message": "The Merge"
@@ -2612,6 +2612,9 @@
   "g37XKP": {
     "message": "More on virtualenv"
   },
+  "g5GkLr": {
+    "message": "Enter a valid withdrawal address above to see the command. Without one, ethstaker-deposit-cli v1.3.0 and earlier generate Type 0 deposit data, which the Launchpad doesn't accept."
+  },
   "g8+DBf": {
     "message": "Configuring JSON-RPC interface"
   },
@@ -2650,6 +2653,9 @@
   },
   "gjmx29": {
     "message": "YES"
+  },
+  "glkIvx": {
+    "message": "A withdrawal address is required. Without one, Wagyu Key Gen and ethstaker-deposit-cli v1.3.0 and earlier generate Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
   },
   "gsuLMm": {
     "message": "Greek"
@@ -2789,9 +2795,6 @@
   },
   "jBr8vs": {
     "message": "The execution address for withdrawals"
-  },
-  "jFyP/3": {
-    "message": "{warning} Duplicate deposits with the same keyfile public key will be considered as a double deposit. If this balance exceeds your accounts maximum effective balance ({maxEB} {TICKER_NAME}), extra will not be counted towards your stake. The extra will be automatically withdrawn to your withdrawal address after the account is activated."
   },
   "jM+e2M": {
     "message": "Maximum effective balance of {MAX_EFFECTIVE_BALANCE} {TICKER_NAME}"

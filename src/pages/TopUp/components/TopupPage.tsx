@@ -13,6 +13,7 @@ import styled from 'styled-components';
 import { contractAbi } from '../../../contractAbi';
 import { BeaconChainValidator } from '../types';
 import { buildTopUpDeposit } from '../../../utils/SSZ';
+import { BlsCredentialsNotice } from '../../../components/BlsCredentialsNotice';
 import { Text } from '../../../components/Text';
 import { Button } from '../../../components/Button';
 import { Paper } from '../../../components/Paper';
@@ -283,6 +284,12 @@ const TopupPage: React.FC<Props> = ({ validator, backButton }) => {
           onClose={() => setShowTxModal(false)}
           handleRetry={submitTopupTransaction}
         />
+      )}
+
+      {validator.withdrawalcredentials.startsWith('0x00') && (
+        <div className="mt30">
+          <BlsCredentialsNotice count={1} />
+        </div>
       )}
 
       <Paper className="mt30">

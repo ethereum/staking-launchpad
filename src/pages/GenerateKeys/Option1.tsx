@@ -188,7 +188,7 @@ export const Option1 = ({
         ) : (
           <Alert variant="error" className="my10">
             <Text>
-              <FormattedMessage defaultMessage="Enter a valid withdrawal address above to see the command. Without one, the tool generates Type 0 deposit data, which the Launchpad doesn't accept." />
+              <FormattedMessage defaultMessage="Enter a valid withdrawal address above to see the command. Without one, ethstaker-deposit-cli v1.3.0 and earlier generate Type 0 deposit data, which the Launchpad doesn't accept." />
             </Text>
           </Alert>
         )}

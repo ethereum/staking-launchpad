@@ -47,7 +47,9 @@ const retryDelayMs = response => {
     ? seconds * 1000
     : Date.parse(header) - Date.now();
   if (Number.isNaN(ms)) return 1000;
-  return Math.min(Math.max(ms, 0), MAX_RETRY_DELAY_MS);
+  // A longer wait means the quota is spent; retrying would only add load.
+  if (ms > MAX_RETRY_DELAY_MS) return null;
+  return Math.max(ms, 0);
 };
 
 // Release the connection held by a response whose body is not used.
@@ -66,6 +68,7 @@ const fetchWithRetry = async (url, init) => {
   const response = await fetch(url, init);
   if (response.status !== 429) return response;
   const delay = retryDelayMs(response);
+  if (delay === null) return response;
   await discard(response);
   await sleep(delay);
   return fetch(url, init);
@@ -165,7 +168,8 @@ export default async req => {
     response.status,
     data,
     response.status === 200 && data?.status === 'OK'
-      ? cacheHeadersFor(path)
+      ? // Match the path actually requested, after URL normalization.
+        cacheHeadersFor(requestUrl.pathname.slice('/api/v1/'.length))
       : NO_STORE
   );
 };

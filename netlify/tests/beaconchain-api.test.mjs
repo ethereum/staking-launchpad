@@ -174,3 +174,17 @@ test('discards unread upstream bodies on errors', async () => {
   await assert.rejects(res429.text());
   await assert.rejects(res500.text());
 });
+
+test('does not retry when Retry-After exceeds the cap', async () => {
+  responses = [status(429, { 'retry-after': '30' }), ok([])];
+  const res = await invoke('validator/eth1/0xabc');
+  assert.equal(res.status, 429);
+  assert.equal(calls.length, 1);
+});
+
+test('cache rule follows the normalized upstream path', async () => {
+  responses = [ok([])];
+  const res = await invoke('validator/x/%2E%2E/%2E%2E/epoch/latest');
+  assert.equal(calls[0].url, 'https://hoodi.beaconcha.in/api/v1/epoch/latest');
+  assert.match(res.headers.get('Netlify-CDN-Cache-Control'), /s-maxage=120/);
+});

@@ -65,9 +65,6 @@ const DO_NOT_TRANSLATE = [
   'Launchpad',
   'Staking Launchpad',
   'Beacon Chain',
-  'Type 0',
-  'Type 1',
-  'Type 2',
   '0x00',
   '0x01',
   '0x02',
@@ -97,6 +94,32 @@ const DO_NOT_TRANSLATE = [
   'command-line flags such as --withdrawal_address',
   'file names such as deposit_data-<timestamp>.json',
 ];
+
+// Form of address for languages that distinguish formal and informal "you".
+// Each follows the majority in that locale's existing translations, so new
+// strings match the rest of the site (counted 2026-12; de was mixed 339/231).
+const ADDRESS_FORM = {
+  bg: 'formal (вие)',
+  cs: 'formal (vy)',
+  de: 'formal (Sie)',
+  el: 'formal (εσείς)',
+  es: 'informal (tú)',
+  fr: 'formal (vous)',
+  hu: 'formal (ön)',
+  it: 'informal (tu)',
+  pl: 'informal (ty)',
+  'pt-br': 'informal (você)',
+  ro: 'formal (dumneavoastră)',
+  ru: 'formal (вы)',
+  sl: 'formal (vi)',
+  tr: 'formal (siz)',
+};
+
+// English phrases whose existing translations are shown as full examples, so
+// terms the glossary can't isolate (such as "Type 1") follow the locale's
+// established convention.
+const EXAMPLE_TERMS = ['Type 0', 'Type 1', 'Type 2'];
+const EXAMPLES_PER_TERM = 2;
 
 // Short English UI terms whose existing translations are shown to the model
 // so new strings reuse the same terminology.
@@ -234,7 +257,8 @@ const writeCompiled = (file, data) => {
 
 const systemPrompt = (
   lc,
-  glossary
+  glossary,
+  examples
 ) => `You are a professional software localizer translating the user interface of the Ethereum Staking Launchpad (launchpad.ethereum.org), a web app where people deposit ETH to run Ethereum validators. Mistakes can cause users to lose funds, so accuracy matters more than style.
 
 Translate each English UI string into ${LOCALES[lc]} (${lc}).
@@ -253,10 +277,21 @@ Rules:
 7. Plain text only: no Markdown, no HTML, no added quotation marks around the whole string.
 8. Reuse the terminology of the existing ${
   LOCALES[lc]
-} translations below wherever the same English term appears.${
+} translations below wherever the same English term appears. Write "Type 0", "Type 1" and "Type 2" the way the example translations do, keeping the digit.
+9. A string's "context" may say it is a fragment inserted into another string through a placeholder. Translate fragments so the combined sentence is grammatical, as the context describes.${
+  ADDRESS_FORM[lc]
+    ? `\n10. Address the reader with the ${ADDRESS_FORM[lc]} form of "you" in every string, consistently.`
+    : ''
+}${
   glossary.length
     ? `\n\nExisting terminology (English => ${LOCALES[lc]}):\n${glossary
         .map(([en, tr]) => `- ${en} => ${tr}`)
+        .join('\n')}`
+    : ''
+}${
+  examples.length
+    ? `\n\nExample existing translations:\n${examples
+        .map(([en, tr]) => `- EN: ${en}\n  ${lc}: ${tr}`)
         .join('\n')}`
     : ''
 }`;
@@ -326,11 +361,22 @@ for (const lc of selectedLocales) {
     const text = id && compiled[id] && astToText(compiled[id]);
     if (text) glossary.push([term, text]);
   }
+  const examples = [];
+  for (const term of EXAMPLE_TERMS) {
+    enIds
+      .filter(k => en[k].message.includes(term) && compiled[k])
+      .sort(
+        (a, b) =>
+          en[a].message.length - en[b].message.length || (a < b ? -1 : 1)
+      )
+      .slice(0, EXAMPLES_PER_TERM)
+      .forEach(k => examples.push([en[k].message, astToText(compiled[k])]));
+  }
 
   if (DRY_RUN) {
     const chars = missing.reduce((n, id) => n + en[id].message.length, 0);
     const batches = Math.ceil(missing.length / BATCH_SIZE);
-    const system = systemPrompt(lc, glossary).length;
+    const system = systemPrompt(lc, glossary, examples).length;
     const tokensIn = (chars * 1.6 + batches * system) / 4;
     const tokensOut =
       (chars * 2.2) / 4 + batches * EST_REASONING_TOKENS_PER_BATCH;
@@ -371,7 +417,7 @@ for (const lc of selectedLocales) {
       }
       let result = {};
       try {
-        result = await callModel(systemPrompt(lc, glossary), payload);
+        result = await callModel(systemPrompt(lc, glossary, examples), payload);
       } catch (e) {
         console.error(`[${lc}] batch failed: ${e.message}`);
       }

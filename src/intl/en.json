@@ -1761,6 +1761,9 @@
   "Q1ZwPT": {
     "message": "clipboard"
   },
+  "Q52Lrk": {
+    "message": "{file} uses Type 0 (BLS) withdrawal credentials ({type0}), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the {TICKER_NAME} is permanently lost. This includes deposits for new validators that are still in the pending deposit queue when the upgrade activates. {generateKeysLink} with a withdrawal address to create a Type 1 or Type 2 account. {learnMore}"
+  },
   "Q6N+C6": {
     "message": "Ethereum had its genesis on July 30, 2015. It is growing in size over time, and the introduction of Danksharding will also increase storage, memory, and bandwidth requirements."
   },
@@ -2740,9 +2743,6 @@
   },
   "iXbM1G": {
     "message": "If you do not have a testnet folder it is likely you have not built and run Nimbus correctly. Run the make command again."
-  },
-  "iZRebl": {
-    "message": "{file} uses Type 0 (BLS) withdrawal credentials ({type0}), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the {TICKER_NAME} is permanently lost. This includes deposits still waiting in the queue when the upgrade activates. {generateKeysLink} with a withdrawal address to create a Type 1 or Type 2 account. {learnMore}"
   },
   "iZuIgB": {
     "message": "Decompress the file you just downloaded"

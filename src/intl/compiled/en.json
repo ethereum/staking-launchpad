@@ -4821,6 +4821,44 @@
       "value": "clipboard"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " uses Type 0 (BLS) withdrawal credentials ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " is permanently lost. This includes deposits for new validators that are still in the pending deposit queue when the upgrade activates. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " with a withdrawal address to create a Type 1 or Type 2 account. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
@@ -7401,44 +7439,6 @@
     {
       "type": 0,
       "value": "If you do not have a testnet folder it is likely you have not built and run Nimbus correctly. Run the make command again."
-    }
-  ],
-  "iZRebl": [
-    {
-      "type": 1,
-      "value": "file"
-    },
-    {
-      "type": 0,
-      "value": " uses Type 0 (BLS) withdrawal credentials ("
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": "), which the Launchpad no longer accepts for new validators. After the Hegotá network upgrade, the network skips these deposits and the "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " is permanently lost. This includes deposits still waiting in the queue when the upgrade activates. "
-    },
-    {
-      "type": 1,
-      "value": "generateKeysLink"
-    },
-    {
-      "type": 0,
-      "value": " with a withdrawal address to create a Type 1 or Type 2 account. "
-    },
-    {
-      "type": 1,
-      "value": "learnMore"
     }
   ],
   "iZuIgB": [

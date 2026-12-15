@@ -17,8 +17,9 @@ import {
   MIN_ACTIVATION_BALANCE,
 } from '../../utils/envVars';
 import { getBeaconchainV1ApiUrl } from '../../utils/getBeaconchainV1ApiUrl';
+import { getWithdrawalCredentialsIssue } from '../../utils/withdrawalCredentials';
 
-const validateFieldFormatting = (
+export const validateFieldFormatting = (
   depositDatum: DepositKeyInterface
 ): boolean => {
   // check existence of required keys
@@ -78,10 +79,13 @@ const validateFieldFormatting = (
 export const validateDepositKey = async (
   files: DepositKeyInterface[]
 ): Promise<boolean> => {
-  await initBLS();
-
   if (!Array.isArray(files)) return false;
   if (files.length <= 0) return false;
+
+  // reject 0x00 (BLS), unknown, or mixed withdrawal credential types
+  if (getWithdrawalCredentialsIssue(files)) return false;
+
+  await initBLS();
 
   const depositKeysStatuses: boolean[] = files.map(depositDatum => {
     if (!validateFieldFormatting(depositDatum)) {

@@ -53,6 +53,12 @@
       "value": "migrare fonduri către"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Aflați mai multe pe Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Timp de funcționare validator"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Înțeleg că nu îmi voi putea retrage fondurile dacă pierd fraza mnemonică."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Așteptați să deveniți activ"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Tip 0 este eliminat treptat. După actualizarea rețelei Hegotá, depunerile care ar crea un nou validator de Tip 0 sunt omise, iar "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " este pierdut definitiv ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Validatorii de Tip 0 existenți continuă să funcționeze, dar conversia la Tip 1, urmată de actualizarea la Tip 2, este recomandată cu insistență pentru protecție maximă și pregătire cuantică. O propunere de a retrage validatorii de Tip 0 rămași într-o actualizare viitoare ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") este în discuție. Aceasta nu a fost confirmată."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Poloneză"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Fonduri blocate pe lanțul Beacon până când este furnizată adresa de retragere pentru execuție"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Acest validator ar trebui să rămână online până când se atinge epoca de ieșire."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "Pe o buclă permanentă, fiecare cont de validator este evaluat continuu pentru retrageri eligibile de ETH (dintre care două tipuri, mai multe despre aceasta mai jos). Validatorii sunt procesați în ordine în funcție de numărul indicelui, iniţial de la 0, fiecare dintre cei care au propus ulterior revenind de unde a rămas ultimul."
+      "value": "Deveniți validator cu Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Asigurați-vă că aveți control asupra acestei adrese, deoarece aceasta nu poate fi schimbată. Furnizarea unui cont de la o bursă centralizată nu este recomandată. Stocarea la rece este puternic recomandată."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " utilizează un tip de acreditări pentru retragere pe care Launchpad-ul nu îl acceptă. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " cu acreditări pentru retragere de Tip 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") sau Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +663,44 @@
       "value": "Dacă nu furnizați o adresă clientului dvs., nu veți primi taxe de tranzacție atunci când validatorul propune blocuri."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Acestea sunt denumite și „retrageri parțiale” sau „plăți de recompense”, deoarece soldul rămas rămâne blocat și mizat ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pentru Tip 1, variabil până la "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pentru Tip 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +773,36 @@
       "value": "Solicitările de consolidare intră într-o coadă separată cu un comision mic, afișat ca suma de trimitere a tranzacției. Comisionul este minim atunci când coada este scurtă, cu un mic tampon adăugat pentru a preveni respingerile din cauza creșterilor bruște ale activității."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Notă: Soldul peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " va dispărea temporar din soldul afișat mai sus în timp ce este procesat printr-o coadă de activare. Consultați "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " pentru detalii."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +825,6 @@
     {
       "type": 0,
       "value": "Migrare și închidere validator"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Dacă nu este setată o adresă de retragere la momentul depunerii, fondurile vor fi blocate până când veți introduce una. Cheile dumneavoastră implicite de retragere pot fi generate de mnemonică pentru a autentifica o modificare unică pentru a adăuga o adresă de retragere. Nu uitați să "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Linia de comandă cu indicatoare"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Aveți opțiunea de a adăuga fonduri în contul dumneavoastră de validator dacă soldul dumneavoastră nu este deja la soldul maxim efectiv („max EB”, suma permisă pentru contribuție la miză). De asemenea, puteți folosi aceasta pentru a completa în cazul în care contul de validator este aproape de soldul de eliminare, de "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Aceste actualizări ale terminologiei modifică numai convențiile pentru denumiri, și nu obiectivele sau foaia de parcurs a lui Ethereum."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", programat pentru actualizarea rețelei Hegotá, oprește crearea de noi validatori de Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). După actualizare, rețeaua omite orice depunere care ar crea un nou validator de Tip 0, iar "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " rămâne în contractul de depunere fără rambursare. Aceasta include depunerile efectuate înainte de actualizare care încă așteaptă în coada de depuneri la activarea acesteia. Launchpad-ul respinge deja datele depozitului cu acreditări de Tip 0. Dacă aveți date ale depozitului generate fără o adresă de retragere, de exemplu de o versiune mai veche a instrumentului, nu le utilizați: generați date noi ale depozitului cu o adresă de retragere."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " o propunere de bloc la fiecare 70 de zile."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Tip 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Secțiunea 2 – În timpul configurării"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Adăugați o adresă de retragere cu ghidul BTEC"
     }
   ],
   "3zCA2i": [
@@ -1171,20 +1299,6 @@
     {
       "type": 0,
       "value": "De ce o scară mobilă? Nu intrăm în detalii aici, intuiția spune că este nevoie de un număr minim de validatori (prin urmare, o miză minimă de ETH) ca rețeaua să funcționeze corect. Pentru a stimula mai mulți validatori să participe, este important ca rata dobânzii să rămână ridicată până la atingerea acestui număr minim."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Dacă vă pregătiți să faceți o depunere pentru a activa un nou validator, puteți (și ar trebui) să furnizați o adresă de retragere cu depozitul inițial. Acest lucru se realizează în momentul generării cheii şi este apoi inclusă în fişierul json "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": " care este trimis cu tranzacția de depunere de ETH."
     }
   ],
   "4hb+GK": [
@@ -1393,48 +1507,10 @@
       "value": "Activ online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "EB maxim pentru orice cont cu acreditări de retragere de Tip 0 (BLS) sau Tip 1 (retrageri obișnuite) este "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Aceste conturi nu beneficiază de solduri peste "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", dar pot fi modernizate la un cont combinat de Tip 2 pentru a sprijini un EF maxim crescut, de "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
-      "value": "ieșire"
+      "value": "părăsească"
     }
   ],
   "6NyPVb": [
@@ -1461,6 +1537,12 @@
       "value": "Puteți îmbunătăți soldul efectiv al acestui validator prin alimentare"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Documentația Besu pe Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1485,44 +1567,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Folosiți "
+      "value": "Introduceți "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " pentru a sincroniza rețeaua de testare Hoodi."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " este un câmp de 32 de octeți asociat cu fiecare validator, configurat inițial în timpul depunerii, utilizat pentru verificarea destinației retragerilor valide. În prezent, există două tipuri de retrageri: retragerea prin acreditări BLS (Tip 0 sau "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") și retragerea prin acreditări de execuție (adresă Ethereum) (Tip 1 sau "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " ca adresă de retragere când aplicația vă solicită una. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera date ale depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
     }
   ],
   "6z/+77": [
@@ -1591,6 +1647,12 @@
     {
       "type": 0,
       "value": "În funcție de metoda pe care o folosiți pentru a genera cheile:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Vizualizați detaliile validatorului și ale cozii pe Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1787,6 +1849,36 @@
       "value": "Nu opriți validatorul până nu se ajunge la epocă."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = „Tip 2” = Cont combinat = Soldul poate crește peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1875,6 +1967,36 @@
       "value": "Din considerente de securitate, vă recomandăm să vă deconectați de la internet pentru a finaliza acest pas."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Datele depozitului generate fără o adresă de retragere utilizează acreditări de Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). După actualizarea rețelei Hegotá, depunerile care ar crea un nou validator de Tip 0 sunt omise, iar "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " este pierdut definitiv, așadar Launchpad-ul nu acceptă aceste fișiere. Nu uitați să "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1887,6 +2009,12 @@
     {
       "type": 0,
       "value": " ETH?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Pregătire post-cuantică pentru mizatori"
     }
   ],
   "9JktQX": [
@@ -1997,6 +2125,12 @@
     {
       "type": 0,
       "value": "API motor"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Fonduri blocate pe lanțul beacon până când este furnizată adresa de retragere de execuție. Nu pot fi creați noi validatori de Tip 0 după actualizarea Hegotá."
     }
   ],
   "9uOFF3": [
@@ -2123,12 +2257,6 @@
       "value": "Mai exact, la pornirea clientului de validator Lighthouse, îl puteți direcționa spre directorul în care aveți depozitele de chei. Clientul va importa cheile și vă va cere parolele. Dacă nu specificați o parolă, Lighthouse o va cere din nou la fiecare pornire."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Dacă nu furnizați o adresă de retragere înainte de a efectua depuneri, va trebui să efectuați un pas suplimentar pentru actualizarea cheilor și pentru a permite retrageri. Fondurile vor fi blocate în acest timp."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2145,6 +2273,12 @@
     {
       "type": 0,
       "value": "Alimentați validatorul"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Documentația de instalare Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2381,28 @@
       "value": "Sold efectiv"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Dacă vă pregătiți să efectuați o depunere pentru a activa un nou validator, trebuie să furnizați o adresă de retragere odată cu depunerea inițială. Acest lucru se face la momentul generării cheilor și este apoi inclus în fișierul json cu datele depozitului dumneavoastră "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": ", care este trimis împreună cu tranzacția dumneavoastră de depunere ETH. Datele depozitului fără o adresă de retragere utilizează acreditări de Tip 0, pe care Launchpad-ul nu le mai acceptă. După actualizarea rețelei Hegotá, rețeaua omite depunerile care ar crea un nou validator de Tip 0, iar "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " este pierdut definitiv."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2487,28 @@
     {
       "type": 0,
       "value": "Am parcurs lista de verificări și înțeleg cum funcționează retragerile."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "În mod similar, există și o "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", care limitează cât de repede pot validatorii să "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " rețeaua. Acest lucru este din motive de securitate. Coada de ieșire previne ca porțiuni mari de ETH să fie potențial utilizate într-un atac și apoi să iasă rapid din rețea toate deodată."
     }
   ],
   "CT+gEC": [
@@ -2525,6 +2703,12 @@
       "value": "Clienții acceptă Prometheus și Grafana pentru a vă ajuta să vizualizați în timp real măsurători importante despre validatorul dumneavoastră."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Generați date noi ale depozitului"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2619,20 +2803,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Folosiți "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " pentru a sincroniza rețeaua de testare Hoodi."
     }
   ],
   "EPCHZV": [
@@ -2889,6 +3059,12 @@
       "value": "Termenii serviciului"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2945,12 +3121,6 @@
     {
       "type": 0,
       "value": "Dacă sunt offline, cât de dură va fi penalizarea?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Nu se pot solicita manual cantități de ETH pentru retragere"
     }
   ],
   "GUDhpC": [
@@ -3043,6 +3213,52 @@
       "value": "Adăugarea de fonduri la un validator care nu a atins încă soldul maxim efectiv poate crește recompensele și penalizările."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Validatorii de Tip 0 existenți continuă să funcționeze, iar alimentările către aceștia sunt încă procesate. Conversia la Tip 1 cu un mesaj "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", urmată de actualizarea la Tip 2, este recomandată cu insistență pentru protecție maximă și pregătire cuantică. Înregistrarea cheilor post-cuantice ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") acceptă doar validatori de Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "), iar o propunere de a retrage validatorii de Tip 0 rămași într-o actualizare viitoare ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") este în discuție. Aceasta nu a fost confirmată. Consultați "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " pentru mai multe despre pregătirea post-cuantică."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3059,12 +3275,6 @@
     {
       "type": 0,
       "value": "Configurați-vă clientul cu nivel de execuție"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Configurarea unei adrese de retragere este considerată bună practică de securitate. Dacă nu o furnizați în acest moment, fondurile depuse vor rămâne blocate în lanțul Beacon până când este furnizată o adresă. Deblocarea va necesita semnarea unui mesaj folosind cheile de retragere BLS, generate de fraza mnemonică (păstrați în siguranță)."
     }
   ],
   "HXvZ2L": [
@@ -3301,6 +3511,28 @@
     {
       "type": 0,
       "value": "Retrageri forțate în lanțul Beacon ca operațiuni"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Pentru validatorii de Tip 1 (0x01), orice sold > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " este pus în coadă pentru a fi transferat la adresa de retragere."
     }
   ],
   "IwrKbS": [
@@ -3601,6 +3833,12 @@
       "value": "intrare"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Ieșiri declanșate de EL și retrageri parțiale"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3615,6 +3853,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Această adresă nu trece de suma de control, ceea ce înseamnă de obicei o greșeală de tastare. Verificați-o sau copiați-o din nou din portofelul dumneavoastră."
     }
   ],
   "KgJB0t": [
@@ -3749,6 +3993,60 @@
       "value": "Vă mulțumim pentru sprijinul oferit rețelei Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Începând cu actualizările Shanghai/Capella (martie 2023) și Pectra (mai 2025), retragerile au fost activate pe Lanțul Beacon, odată cu includerea "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " și "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". Pentru validatorii de Tip 1 (0x01), recompensele peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " sunt retrase automat în stratul de execuție. Validatorii de Tip 2 (0x02) introduși de Pectra capitalizează automat recompensele până la "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Ambele tipuri acceptă retrageri complete pentru validatorii care au ieșit—nu este necesar gaz."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3879,12 +4177,6 @@
       "value": "Key Gen GUI Wagyu"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Documentație Geth pe Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3907,6 +4199,20 @@
     {
       "type": 0,
       "value": "Tranzacția nu a reușit"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Înțeleg că trebuie să setez o adresă de retragere pe care o controlez atunci când îmi generez cheile și că aceasta "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " fi schimbată ulterior."
     }
   ],
   "Mlc7Vr": [
@@ -4069,6 +4375,16 @@
       "value": "Rețeaprincipală"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " amestecă tipurile de acreditări pentru retragere. Încărcați un fișier în care fiecare validator utilizează același tip, așa cum a fost generat de o singură rulare a instrumentului de depunere."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4123,6 +4439,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "Într-o buclă nesfârșită, fiecare cont de validator este evaluat continuu pentru retrageri ETH eligibile (retrageri parțiale și complete, mai multe despre aceasta mai jos). Validatorii sunt procesați în ordine după numărul de index, începând inițial de la 0, fiecare propunător ulterior reluând de unde a rămas ultimul."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4153,6 +4475,20 @@
     {
       "type": 0,
       "value": "Fragmentarea"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Datele depozitului generate fără o adresă de retragere utilizează acreditări de Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), pe care Launchpad-ul nu le mai acceptă pentru noii validatori. După actualizarea rețelei Hegotá, aceste depuneri sunt omise, iar fondurile sunt pierdute definitiv."
     }
   ],
   "O4kYrf": [
@@ -4293,44 +4629,6 @@
     {
       "type": 0,
       "value": " validatori"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Similar, există și o "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", care limitează cât de repede pot "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " din rețea validatorii. Acest lucru este justificat din motive de securitate. Dat fiind că fiecare validator este limitat la un sold maxim efectiv de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", acest lucru împiedică potențiala utilizare a unor sume mari de ETH într-un atac și ieșirea rapidă din rețea a tuturor participanților simultan."
     }
   ],
   "P+nziG": [
@@ -4485,10 +4783,58 @@
       "value": "clipboard"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " utilizează acreditări pentru retragere de Tip 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), pe care Launchpad-ul nu le mai acceptă pentru noii validatori. După actualizarea rețelei Hegotá, rețeaua omite aceste depuneri, iar "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " este pierdut definitiv. Aceasta include depunerile pentru noii validatori care sunt încă în coada de depuneri în așteptare la activarea actualizării. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " cu o adresă de retragere pentru a crea un cont de Tip 1 sau Tip 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Ethereum a apărut pe data de 30 iulie 2015. Dimensiunea fenomenului crește în timp, iar introducerea fragmentării Danksharding va spori și cerințele de stocare, memorie și lățime de bandă."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Introduceți o adresă de retragere în timpul generării cheilor. Versiunile actuale vă permit încă să o lăsați necompletată, ceea ce produce date ale depozitului de Tip 0. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) în timpul configurării pentru a vedea câmpul."
     }
   ],
   "QKFeMq": [
@@ -4591,6 +4937,12 @@
       "value": "Tranzacție respinsă"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Mai multe despre Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4665,22 +5017,10 @@
       "value": "Validatorul țintă nu este asociat cu portofelul dumneavoastră curent!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Vă vom ghida prin setarea unei adrese de retragere pentru validator. Aceasta este considerată cea mai bună practică și este recomandată cu tărie din motive de siguranță și securitate."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Retrageri periodice"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Documentație Besu pe Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4733,12 +5073,6 @@
       "value": "."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Prin adăugarea de fonduri la un cont care nu a atins încă EB maxim, puteți crește soldul efectiv de mizare al validatorului, care este folosit pentru a calcula atât recompensele, cât și penalizările. Soldul efectiv este calculat din soldul real și crește/scade în unități întregi."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4763,16 +5097,10 @@
       "value": "Executați fișierul pe care tocmai l-ați descărcat."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Sold nou"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Rețineți că, odată ce un utilizator are acreditări de retragere "
+      "value": "Rețineți că, odată ce un utilizator are acreditări pentru retragere de "
     },
     {
       "type": 1,
@@ -4780,7 +5108,21 @@
     },
     {
       "type": 0,
-      "value": " și a transmis o ieșire voluntară, nu este necesară o acțiune suplimentară până când procesarea este finalizată."
+      "value": " sau "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " și a transmis o ieșire voluntară, nu mai este necesară nicio altă acțiune până la finalizarea procesării."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Sold nou"
     }
   ],
   "SaR1pU": [
@@ -4925,6 +5267,12 @@
     {
       "type": 0,
       "value": "Termenii „Eth1” și „Eth2” au fost scoși din uz odată cu Fuziunea. De la trecerea cu succes la dovada mizei prin intermediul Fuziunii, nu mai există două rețele Ethereum distincte; există doar Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Aflați mai multe"
     }
   ],
   "TfNuWP": [
@@ -5151,6 +5499,12 @@
       "value": "Recomandat"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "nu poate"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5307,6 +5661,12 @@
       "value": "Engleză"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine este un client de strat de consens Ethereum de înaltă performanță construit în Rust, conceput cu un accent puternic pe viteză și securitate. Arhitectura sa orientată spre performanță îl face potrivit pentru o gamă largă de utilizatori—de la mari operatori instituționali la mizatori individuali de acasă care rulează pe mașini cu resurse limitate."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5451,6 +5811,12 @@
     {
       "type": 0,
       "value": "Aproximativ 25 de minute"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Ce se schimbă pentru validatorii de Tip 0 în actualizarea Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5599,16 +5965,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": acest software este în curs de actualizare pentru a solicita utilizatorilor să furnizeze o adresă de retragere în timpul generării cheii. Între timp, ar putea fi necesar să bifați „Avansat” în timpul configurării pentru a introduce o adresă de retragere."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5711,6 +6067,12 @@
       "value": "Notă: ora RTC (ora reală) poate fi setată la fusul orar local în loc de UTC, mai ales într-mașină virtuală cu ceasul configurat pe Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Documentația Geth pe Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5737,6 +6099,18 @@
     {
       "type": 0,
       "value": "De ce trebuie să aștept?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Sold efectiv maxim / consolidări"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Adăugând fonduri într-un cont care nu a atins încă soldul efectiv maxim (max EB), puteți crește soldul efectiv de mizare al validatorului dumneavoastră, care este utilizat pentru a calcula atât recompensele, cât și penalizările. Soldul efectiv este determinat din soldul dumneavoastră real și crește/scade în unități întregi."
     }
   ],
   "ZsXdlw": [
@@ -5919,6 +6293,20 @@
       "value": "Asigurați-vă că aveți destul spațiu pe disc până când rulați mentenanța pe nod."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Excepție pentru Tip 2: Validatorii care utilizează acreditările pentru retragere 0x02 nu intră în curățarea periodică decât dacă (a) dețin mai mult de "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH sau (b) adresa de retragere apelează explicit partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5973,6 +6361,12 @@
     {
       "type": 0,
       "value": "Dacă nu, treceți la următoarea întrebare"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra adaugă EIP-7002. Dacă validatorul dumneavoastră are deja acreditările pentru retragere de Tip 1 sau Tip 2, puteți trimite în schimb un apel exitValidator() la nivelul de execuție de la adresa de retragere — nu este necesară nicio cheie BLS sau interacțiune cu clientul validatorului."
     }
   ],
   "bxU6sX": [
@@ -6045,6 +6439,12 @@
       "value": "Cont cu nivel de execuție"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine este un client de înaltă performanță pentru nivelul de consens Ethereum."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6073,6 +6473,28 @@
     {
       "type": 0,
       "value": "Ethereum folosește dovada de miză pentru a ajunge la consens."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Acreditările pentru retragere BLS: Când nu este furnizată nicio adresă de retragere, ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează acreditările pentru retragere cu "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " derivată prin mnemonice în formatul "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". Începând cu v1.3.1, CLI necesită o adresă de retragere și nu le mai poate crea. Acest format nu este compatibil cu retragerile din Lanțul Beacon și trebuie actualizat la acreditările pentru retragere ale adresei Ethereum pentru a permite retragerile. Launchpad-ul nu mai acceptă datele depozitului cu acreditările pentru retragere de Tip 0, iar după actualizarea Hegotá rețeaua nu va mai crea noi validatori de Tip 0."
     }
   ],
   "cZHvCU": [
@@ -6331,6 +6753,32 @@
     {
       "type": 0,
       "value": "Încărcați un fișier json corect."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Depunerile duplicate cu aceeași cheie publică din fișierul de chei vor fi considerate ca o depunere dublă. Dacă acest sold depășește soldul efectiv maxim al contului dumneavoastră ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), surplusul nu va fi luat în calcul pentru miza dumneavoastră. Surplusul este retras către acreditările pentru retragere pe care validatorul le are deja, nu către adresa din acest fișier. Dacă validatorul existent este de Tip 0, surplusul rămâne blocat până când este convertit cu un mesaj BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6629,6 +7077,18 @@
       "value": "Sincronizarea cu clientul dvs. cu nivel de execuție poate dura în cel mai rău caz câteva zile."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "suportă alimentări / retrageri parțiale manuale"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(suportă acreditările pentru retragere de Tip 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6645,6 +7105,12 @@
     {
       "type": 0,
       "value": "Mai multe despre virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Introduceți o adresă de retragere validă mai sus pentru a vedea comanda. Fără aceasta, ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează datele depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
     }
   ],
   "g8+DBf": [
@@ -6701,6 +7167,20 @@
       "value": "Cele mai recente repere Reth"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "O propunere de a retrage validatorii de Tip 0 rămași într-o actualizare viitoare ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") este în discuție. Nu a fost confirmată."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6717,6 +7197,12 @@
     {
       "type": 0,
       "value": "DA"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Este necesară o adresă de retragere. Fără aceasta, Wagyu Key Gen și ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează acreditările pentru retragere de Tip 0 (BLS), pe care Launchpad-ul nu le mai acceptă pentru noii validatori."
     }
   ],
   "gsuLMm": [
@@ -6915,26 +7401,10 @@
       "value": "Înțeleg că este important ca validatorul meu să fie mereu online și la zi."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Acestea sunt denumite, de asemenea, „retrageri parțiale” sau „plăți de recompense”, deoarece restul de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " rămâne blocat și mizat."
+      "value": "Grandine este construit în Rust și oferit sub o licență GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7063,12 +7533,6 @@
       "value": " depozite"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "O adresă de retragere nu a fost setată pentru acești validatori. Fondurile mizate și recompensele vor rămâne blocate până când sunt furnizate acreditările pentru retragere."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7103,6 +7567,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Utilizați "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " pentru a sincroniza rețeaua de test Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7307,20 +7785,6 @@
     {
       "type": 0,
       "value": "Timpul până la finalizare"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Începând cu actualizarea Shanghai/Capella, retragerile au fost activate în Lanțul Beacon, cu includerea "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Această propunere de îmbunătățire a Ethereum permite retragerea automată a recompenselor în stratul de execuție și, de asemenea, oferă o modalitate pentru validatorii care au ieșit să deblocheze întregul sold — nu este necesar gaz."
     }
   ],
   "kTt/ND": [
@@ -7601,6 +8065,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(suportă acreditările pentru retragere de Tip 2 și increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7655,10 +8125,10 @@
       "value": "Epocă de activare"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
-      "value": "Folosiți "
+      "value": "Utilizați "
     },
     {
       "type": 1,
@@ -7666,7 +8136,7 @@
     },
     {
       "type": 0,
-      "value": " pentru a sincroniza rețeaua de testare Hoodi."
+      "value": " pentru a sincroniza rețeaua de test Hoodi."
     }
   ],
   "mAZHi2": [
@@ -7971,6 +8441,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Nou în Pectra: Adresa de retragere poate apela partialWithdraw(amount) pentru a extrage o sumă personalizată dintr-un validator de Tip 2 fără a ieși."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8189,28 +8665,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Este soldul efectiv plafonat la "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8245,6 +8699,44 @@
     {
       "type": 0,
       "value": "Nimbus caută depozitele de chei în folderul de validatori."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Pentru validatorii de Tip 2 (0x02), soldul este combinat până la "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Surplusul peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " poate fi retras manual în orice moment și va avea loc automat dacă depășește "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8313,6 +8805,28 @@
       "value": "Rezumat de depozit"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Aveți opțiunea de a adăuga fonduri în contul dumneavoastră de validator, atâta timp cât soldul dumneavoastră nu a atins deja soldul efectiv maxim („max EB”, suma capabilă să contribuie la miza dumneavoastră). Puteți utiliza acest lucru și pentru alimentare dacă contul dumneavoastră de validator este aproape de soldul de expulzare de "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8323,28 +8837,6 @@
     {
       "type": 0,
       "value": "Mizare fonduri suplimentare"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Acreditări BLS: În mod implicit, CLI-ul de depozit ar genera acreditări de retragere cu "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " derivate prin mnemonice în formatul "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Acest format nu este compatibil cu retragerile Lanțul Beacon și trebuie actualizat la acreditări de adresa Ethereum pentru a permite retragerile."
     }
   ],
   "qA/iot": [
@@ -8589,24 +9081,16 @@
       "value": "Vi se va cere să semnați un mesaj cu portofelul dumneavoastră. Procesarea ieșirilor nu este imediată, așa că luați în considerare până la câteva zile pentru finalizare."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Înțeleg că neintroducerea unei adrese de retragere odată cu depozitul meu inițial lasă fondurile mele blocate și "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " de a-mi retrage fondurile presupune utilizarea mnemonicii."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Riscuri software"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Introduceți o adresă de retragere atunci când aplicația o solicită. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera datele depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
     }
   ],
   "rswUPu": [
@@ -8681,20 +9165,6 @@
       "value": "Un client cu nivel de consens ce se axează majoritar pe viteză și securitate. Creat de Sigma Prime, o firmă de securizare a informațiilor și de inginerie software care a finanțat Lighhouse împreună cu Fundația Ethereum, Consensys și persoane independente."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "În caz contrar, am trimis un mesaj "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " semnat cu cheile mele de retragere BLS pentru actualizarea acreditărilor de retragere."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8707,10 +9177,92 @@
       "value": "CPU și RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validator utilizează"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatori utilizează"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " acreditările pentru retragere de Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "În loc ca un nou tip de tranzacție să fie utilizat pentru ca participanții să solicite manual retrageri, se verifică automat soldul excedentar eligibil al conturilor la fiecare câteva zile. Toți validatorii sunt verificați pe o buclă nelimitată și orice recompense disponibile sau fonduri ieșite sunt „împinse” automat într-un cont de retragere furnizat."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Soldul efectiv maxim (max EB) pentru orice cont cu acreditările pentru retragere de Tip 0 (BLS) sau Tip 1 (retrageri periodice) este de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Aceste conturi nu beneficiază de solduri peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", dar pot fi actualizate la un cont cu capitalizare (compounding) de Tip 2 pentru a suporta un sold efectiv maxim crescut de "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8749,6 +9301,28 @@
     {
       "type": 0,
       "value": "Listă de verificare"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Soldul peste "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " va fi mizat automat, necesitând procesarea cozii de activare și o întârziere."
     }
   ],
   "sraQ3P": [
@@ -8961,86 +9535,6 @@
       "value": " în rețea."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Acreditări de execuție: dacă doriți să retrageți la adresa portofelului de execuție, puteți seta o „adresă de retragere eth1” folosind "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " când rulați depunere CLI. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "O valoare "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " este procesată când un validator activ are un sold efectiv maxim de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " și un sold total de peste "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Un singur validator nu poate obține recompense pentru soldul care depășește "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " și, astfel, orice sold suplimentar al acestor conturi va fi extras automat în adresa Ethereum."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9087,6 +9581,28 @@
       "value": "Mai multe despre îmbunătățirea unui validator cu coduri de autentificare pentru Tip 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Validatorii de Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") nu au o adresă de retragere, deci nu pot fi găsiți aici. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": " mai întâi."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9105,16 +9621,28 @@
       "value": "Devino validator cu Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Acreditările de execuție: Dacă doriți să retrageți la adresa portofelului dumneavoastră de execuție, puteți seta o „adresă de retragere eth1” utilizând "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " atunci când rulați CLI-ul de depunere. Acest lucru este necesar pentru noii validatori. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Clientul de execuție Ethereum Nethermind, construit pe .NET, oferă performanțe de vârf în sincronizare și procesare a capătului de lanț."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testare pe Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9223,10 +9751,22 @@
       "value": "Aceasta are loc la fiecare 256 de epoci după epoca de ieșire și necesită ~27,3 ore."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Documentația Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Rulează următoarea comandă pentru a lansa aplicația"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testarea pe Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9275,10 +9815,52 @@
       "value": "Informații suplimentare despre dovada mizei"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Aceste depuneri nu includ o adresă de retragere și nu pot fi utilizate. Întoarceți-vă și încărcați datele depozitului generate cu o adresă de retragere."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Rulează următoarea comandă:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Utilizați "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " pentru a sincroniza rețeaua de test Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Validatorii de Tip 0 nu au o adresă de retragere. Nu pot utiliza retragerile parțiale, consolidarea sau ieșirile declanșate dintr-un portofel. De asemenea, nu pot înregistra o cheie post-cuantică conform "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", planificată pentru actualizarea Hegotá; această propunere acceptă doar validatori de Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Convertirea la Tip 1, apoi actualizarea la Tip 2, este recomandată insistent pentru protecție maximă și pregătire cuantică."
     }
   ],
   "wtTeex": [
@@ -9351,6 +9933,26 @@
     {
       "type": 0,
       "value": "Validatorul a finalizat procesul de ieșire?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Vă vom ghida prin setarea unei adrese de retragere pentru validatorul dumneavoastră atunci când îi generați cheile. O adresă de retragere este necesară: primește recompensele și retragerile dumneavoastră și nu poate fi modificată odată setată."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Sau, pentru un validator de Tip 0 existent, am trimis un mesaj "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " semnat cu cheile mele de retragere BLS pentru a-mi actualiza acreditările pentru retragere."
     }
   ],
   "xMOzv2": [
@@ -9435,6 +10037,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " este un câmp de 32 de byți asociat cu fiecare validator, setat inițial în timpul depunerii, pentru verificarea destinației retragerilor valide. Există trei tipuri de acreditări pentru retragere: acreditările pentru retragere BLS (Tip 0, sau "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), acreditările de execuție (adresa Ethereum) (Tip 1, sau "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") și acreditările pentru retragere combinate (Tip 2, sau "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9461,6 +10097,44 @@
     {
       "type": 0,
       "value": "Besu este scris în Java și lansat sub licența Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Soldul efectiv al validatorului este la maximum? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pentru Tip 1; până la "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pentru Tip 2)"
     }
   ],
   "xrCRnH": [
@@ -9599,6 +10273,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Configurați Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9621,6 +10301,12 @@
     {
       "type": 0,
       "value": "Vechile acreditări de retragere BLS"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtrați validatorii dumneavoastră după index sau cheia publică"
     }
   ],
   "z63I56": [
@@ -9761,32 +10447,6 @@
     {
       "type": 0,
       "value": ". Acesta este un set de metode RPC JSON care pot fi folosite pentru a comunica între cele două niveluri ale clientului."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Depozitele dublate cu aceeași cheie publică din fișierul cheie vor fi considerate ca un depozit dublu. Dacă acest sold depășește soldul maxim efectiv al conturilor dumneavoastră ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), excedentul nu va fi luat în considerare pentru miza dumneavoastră. Presupunând că a fost setată o adresă de retragere, aceste fonduri vor fi redistribuite automat după ce contul este activat. Dacă nu a fost furnizată nicio adresă de retragere, fondurile vor rămâne blocate până când va fi furnizată o adresă de retragere."
     }
   ]
 }

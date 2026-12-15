@@ -53,6 +53,12 @@
       "value": "parayı şuraya taşı:"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Pectrified üzerinde daha fazla bilgi edinin"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Doğrulayıcı çalışma süresi"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Anımsatıcı ifademi kaybedersem paramı çekemeyeceğimi anlıyorum."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Aktif olmayı bekle"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Tip 0 aşamalı olarak kaldırılıyor. Hegotá ağ yükseltmesinden sonra, yeni bir Tip 0 doğrulayıcı oluşturacak para yatırma işlemleri atlanır ve "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " kalıcı olarak kaybedilir ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Mevcut Tip 0 doğrulayıcılar çalışmaya devam eder, ancak maksimum koruma ve kuantum hazırlığı için Tip 1'e dönüştürülmesi ve ardından Tip 2'ye yükseltilmesi şiddetle tavsiye edilir. Kalan Tip 0 doğrulayıcıları gelecekteki bir yükseltmede ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") emekliye ayırma teklifi tartışılmaktadır. Henüz onaylanmamıştır."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Lehçe"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Yürütüm çekme adresi verilene kadar işaret zincirinde kilitli tutulan para"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Bu doğrulayıcı, çıkış dönemi gelene kadar çevrimiçi kalmalıdır."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "Hiç bitmeyen bir döngüde, her bir doğrulayıcı hesabı, uygun ETH çekme işlemleri için sürekli olarak değerlendirilir (bunların iki türü vardır, aşağıda bu konuda daha fazla bilgi vardır). Doğrulayıcılar, orijinal olarak 0'dan başlayarak dizin numarasına göre sırayla işlenir ve sonraki teklif verenlerin her biri, bir öncekinin kaldığı yerden devam eder."
+      "value": "Grandine ile bir doğrulayıcı olun"
     }
   ],
   "/OAba6": [
@@ -217,6 +241,40 @@
     {
       "type": 0,
       "value": "Değiştirilemesi mümkün olmadığından bu adresin kontrolünü mutlaka elinizde tutun. Merkezi borsaya ait bir hesap sağlanması tavsiye edilmez. Soğuk depolama şiddetle tavsiye edilir."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": ", Launchpad'in desteklemediği bir para çekme kimlik bilgisi tipi kullanıyor. Tip 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") veya Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") para çekme kimlik bilgileriyle "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +663,44 @@
       "value": "İstemcilerinize bir adres sağlamazsanız doğrulayıcınız, bloklar önerdiğinde işlem ücreti almazsınız."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Kalan bakiye kilitli kaldığı ve stake edildiği için (Tip 1 için "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ", Tip 2 için "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " değerine kadar değişken) bunlara “kısmi para çekimleri” veya “ödül ödemeleri” de denir."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +773,36 @@
       "value": "Konsolidasyon talepleri, işlemin gönderim miktarı olarak gösterilen küçük bir ücretle ayrı bir kuyruğa girer. Kuyruk kısa olduğunda ücret asgari düzeydedir ve ani aktivite artışlarından kaynaklanan reddetmeleri önlemek için küçük bir tampon eklenir."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Not: "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki bakiye, bir aktivasyon kuyruğunda işlenirken yukarıda gösterilen bakiyeden geçici olarak kaybolacaktır. Ayrıntılar için "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " sayfasına bakın."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +825,6 @@
     {
       "type": 0,
       "value": "Taşı ve doğrulayıcıdan çık"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Para yatırma sırasında bir çekim adresi ayarlanmadıysa, bir adres sağlanana kadar paranız kilitli kalır. Varsayılan çekim anahtarlarınız, çekim adresi ekleyeceğiniz tek seferlik bir değişikliği doğrulamak adına anımsatıcınızdan oluşturulabilir. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": " yapmayı unutmayın."
     }
   ],
   "2/VDay": [
@@ -983,28 +1095,6 @@
       "value": "Bayraklı komut satırı"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Bakiyeniz halihazırda maksimum etkin bakiye seviyesinde olmadığı sürece (\"maks. EB\", hisselemenize katkıda bulunabilecek miktar) doğrulayıcı hesabınıza para ekleme seçeneğiniz mevcuttur. Doğrulayıcı hesabınız "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " çıkarılma bakiyesine yakınsa bunu kullanarak bizdeki bakiyenizi artırabilirsiniz."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1029,6 +1119,36 @@
       "value": "Bu terminoloji güncellemeleri, Ethereum'un amaçlarını veya yol haritasını değil, sadece adlandırma alışkanlıklarını değiştirir."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 0,
+      "value": "Hegotá ağ yükseltmesi için planlanan "
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", yeni Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") doğrulayıcıların oluşturulmasını durdurur. Yükseltmeden sonra ağ, yeni bir Tip 0 doğrulayıcı oluşturacak herhangi bir para yatırma işlemini atlar ve "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " iade edilmeksizin para yatırma sözleşmesinde kalır. Buna, yükseltmeden önce yapılan ve yükseltme etkinleştiğinde hâlâ para yatırma kuyruğunda bekleyen para yatırma işlemleri de dahildir. Launchpad, Tip 0 kimlik bilgilerine sahip para yatırma verilerini zaten reddetmektedir. Örneğin daha eski bir araç sürümü tarafından bir para çekme adresi olmadan oluşturulmuş para yatırma verileriniz varsa, bunu kullanmayın: bir para çekme adresiyle yeni para yatırma verileri oluşturun."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1047,6 +1167,12 @@
     {
       "type": 0,
       "value": " bir blok teklifi alacaktır."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Tip 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1071,6 +1197,12 @@
     {
       "type": 0,
       "value": "Bölüm 2 - Kurulum sırasında"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "BTEC kılavuzu ile bir para çekme adresi ekleyin"
     }
   ],
   "3zCA2i": [
@@ -1175,20 +1307,6 @@
     {
       "type": 0,
       "value": "Neden kayan ölçek? Burada can sıkıcı ayrıntılara girmeyeceğiz zira temel fikir, ağın düzgün çalışması için minimum sayıda doğrulayıcı (ve dolayısıyla minimum miktarda ETH) olması gerektiğidir. Bu nedenle, daha fazla doğrulayıcıyı katılıma teşvik etmek için, faiz oranının bu minimum sayıya ulaşılana kadar yüksek kalması önemlidir."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Yeni bir doğrulayıcıyı etkinleştirmek için para yatırmaya hazırlanıyorsanız, ilk para yatırma işleminizle birlikte bir para çekme adresi sağlayabilirsiniz (ve sağlamalısınız). Bu, anahtar oluşturma işlemi sırasında yapılır ve ardından ETH para yatırma işleminizle birlikte gönderilen para yatırma verileri json dosyanıza "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": " eklenir."
     }
   ],
   "4hb+GK": [
@@ -1397,48 +1515,10 @@
       "value": "Aktif Çevrimiçi"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Tip 0 (BLS) veya Tip 1 (düzenli çekimler) para çekme kimlik bilgilerine sahip herhangi bir hesap için maks. EB "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " şeklindedir. Bu hesaplar "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " değerinin üzerindeki bakiyelerden faydalanmaz ancak artırılan "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " maksimum EF değerini desteklemek için Tip 2 birleştirme hesabına yükseltilebilirler."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
-      "value": "ayrıl"
+      "value": "ayrılabileceğini"
     }
   ],
   "6NyPVb": [
@@ -1463,6 +1543,12 @@
     {
       "type": 0,
       "value": "Yükseltme yoluyla bu doğrulayıcının etkin bakiyesini artırabilirsiniz"
+    }
+  ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Hoodi üzerinde Besu belgeleri"
     }
   ],
   "6glcFX": [
@@ -1493,44 +1579,18 @@
       "value": " değerine yükseltmek için hesabı birleştirme hesabına yükseltin"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Hoodi test ağını senkronize etmek için "
+      "value": "Uygulama bir para çekme adresi istediğinde "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " kullanın."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": ", geçerli para çekme işlemlerinin hedefini doğrulamak amacıyla ilk olarak para yatırma sırasında ayarlanan ve her doğrulayıcıyla ilişkilendirilen 32 baytlık bir alandır. Şu anda iki tip para çekme kimlik bilgisi mevcuttur: BLS kimlik bilgileri (Tip 0 veya "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") ve yürütüm (Ethereum adresi) kimlik bilgileri (Tip 1 veya "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " adresini girin. Alanı görmek için “Gelişmiş” seçeneğini işaretlemeniz gerekebilir. Boş bırakmayın: Wagyu Key Gen, Launchpad'in kabul etmediği Tip 0 para yatırma verileri oluşturacaktır."
     }
   ],
   "6z/+77": [
@@ -1599,6 +1659,12 @@
     {
       "type": 0,
       "value": "Anahtarlarınızı oluşturmak için hangi yöntemi kullandığınıza bağlı olarak:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Pectrified üzerinde doğrulayıcı ve kuyruk ayrıntılarını görüntüleyin"
     }
   ],
   "7Iz3JI": [
@@ -1795,6 +1861,36 @@
       "value": "Bu döneme ulaşmadan önce doğrulayıcınızı kapatmayın."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = \"Tip 2\" = Birleştirme hesabı = Bakiye "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " üzerine çıkabilir: "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1883,6 +1979,36 @@
       "value": "Güvenlik amacıyla, bu adımı tamamlamak için internet bağlantısını kesmenizi öneririz."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Bir para çekme adresi olmadan oluşturulan para yatırma verileri Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") kimlik bilgilerini kullanır. Hegotá ağ yükseltmesinden sonra, yeni bir Tip 0 doğrulayıcı oluşturacak para yatırma işlemleri atlanır ve "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " kalıcı olarak kaybedilir, bu nedenle Launchpad bu dosyaları kabul etmez. Unutmayın: "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1895,6 +2021,12 @@
     {
       "type": 0,
       "value": " ETH'den fazlasına sahip olmanın avantajı var mıdır?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Stake edenler için kuantum sonrası hazırlık"
     }
   ],
   "9JktQX": [
@@ -2005,6 +2137,12 @@
     {
       "type": 0,
       "value": "Motor API'si"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Yürütüm para çekme adresi sağlanana kadar fonlar İşaret Zinciri üzerinde kilitli kalır. Hegotá yükseltmesinden sonra yeni Tip 0 doğrulayıcılar oluşturulamaz."
     }
   ],
   "9uOFF3": [
@@ -2127,12 +2265,6 @@
       "value": "Özellikle, lighthouse doğrulayıcı istemcinizi başlatırken, onu anahtar depolarınızın bulunduğu dizine yönlendirebilirsiniz ve anahtar depolarınızı içe aktaracak ve etkileşimli olarak parolalarınızı isteyecektir. Parola sağlamazsanız, lighthouse her başladığında tekrar soracaktır."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Para yatırmadan önce bir para çekme adresi sağlamazsanız, anahtarlarınızı güncellemek ve para çekme işlemlerini etkinleştirmek için ek bir adımı gerçekleştirmeniz gerekecektir. Bu arada paralarınız kilit altında kalır."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2149,6 +2281,12 @@
     {
       "type": 0,
       "value": "Doğrulayıcıyı yükseltin"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Grandine kurulum belgeleri"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2385,28 @@
       "value": "Etkin bakiye"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Yeni bir doğrulayıcıyı etkinleştirmek için para yatırmaya hazırlanıyorsanız, ilk para yatırma işleminizle birlikte bir para çekme adresi sağlamalısınız. Bu, anahtar oluşturma sırasında yapılır ve ardından ETH para yatırma işleminizle birlikte gönderilen para yatırma verileri json dosyanıza "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " dahil edilir. Para çekme adresi olmayan para yatırma verileri, Launchpad'in artık kabul etmediği Tip 0 kimlik bilgilerini kullanır. Hegotá ağ yükseltmesinden sonra ağ, yeni bir Tip 0 doğrulayıcı oluşturacak para yatırma işlemlerini atlar ve "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " kalıcı olarak kaybedilir."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2491,28 @@
     {
       "type": 0,
       "value": "Kontrol listesini inceledim ve para çekme işlemlerinin nasıl gerçekleştiğini anladım."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Benzer şekilde, doğrulayıcıların ağdan ne kadar hızlı "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " sınırlayan bir "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": " da vardır. Bu güvenlik nedeniyledir. Çıkış kuyruğu, ETH'nin büyük bir kısmının potansiyel olarak bir saldırıda kullanılmasını ve ardından ağdan hep birlikte hızlıca çıkmasını önler."
     }
   ],
   "CT+gEC": [
@@ -2537,6 +2719,12 @@
       "value": "Müşteriler, doğrulayıcınızla ilgili önemli gerçek zamanlı ölçümleri görselleştirmenize yardımcı olmak için Prometheus ve Grafana'yı destekler."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Yeni para yatırma verileri oluşturun"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2635,20 +2823,6 @@
     {
       "type": 0,
       "value": " dosyasını içeren dizine geçmek için terminali kullanın"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Hoodi test ağını senkronize etmek için "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " kullanın."
     }
   ],
   "EPCHZV": [
@@ -2897,6 +3071,12 @@
       "value": "Hizmet koşulları"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2953,12 +3133,6 @@
     {
       "type": 0,
       "value": "Çevrimdışı olduğum için ne kadar cezalandırılırım?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Belirli miktarlarda ETH'nin çekilmesini manuel olarak talep etmek mümkün değildir"
     }
   ],
   "GUDhpC": [
@@ -3051,6 +3225,52 @@
       "value": "Maksimum etkin bakiyesine henüz ulaşmamış bir doğrulayıcıya para eklenmesi, ödülleri ve cezaları artırabilir."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Mevcut Tip 0 doğrulayıcılar çalışmaya devam eder ve bunlara yapılan bakiye yüklemeleri hâlâ işlenir. Maksimum koruma ve kuantum hazırlığı için bir "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " mesajıyla Tip 1'e dönüştürülmesi ve ardından Tip 2'ye yükseltilmesi şiddetle tavsiye edilir. Kuantum sonrası anahtar kaydı ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") yalnızca Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") doğrulayıcıları kabul eder ve kalan Tip 0 doğrulayıcıları gelecekteki bir yükseltmede ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") emekliye ayırma teklifi tartışılmaktadır. Henüz onaylanmamıştır. Kuantum sonrası hazırlık hakkında daha fazla bilgi için "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " sayfasına bakın."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3067,12 +3287,6 @@
     {
       "type": 0,
       "value": "Yürütüm istemcinizi yapılandırın"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Para çekme adresi belirlemek, güvenlik açısından en iyi uygulama olarak kabul edilir. Bu işlem şu anda yapılmazsa, yatırdığınız para bir adres sağlanana kadar İşaret Zincirinde kilitli kalır. Kilit açmak için anımsatıcınızın güvenlik kelimelerinden oluşturulan BLS para çekme anahtarlarınızla bir mesajın imzalanması gerekir (bu yüzden onu güvende tutun)."
     }
   ],
   "HXvZ2L": [
@@ -3309,6 +3523,28 @@
     {
       "type": 0,
       "value": "Operasyonlar olarak işaret zinciri anında iletmeli para çekme işlemleri"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Tip 1 doğrulayıcılar (0x01) için "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki herhangi bir bakiye, para çekme adresine aktarılmak üzere kuyruğa alınır."
     }
   ],
   "IwrKbS": [
@@ -3605,6 +3841,12 @@
       "value": "katıl"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - EL tetiklemeli çıkışlar ve kısmi para çekme"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3619,6 +3861,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Bu adres sağlama toplamı doğrulamasından geçemedi, bu genellikle bir yazım hatası anlamına gelir. Kontrol edin veya cüzdanınızdan tekrar kopyalayın."
     }
   ],
   "KgJB0t": [
@@ -3753,6 +4001,60 @@
       "value": "Ethereum ağını desteklediğiniz için teşekkür ederiz!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Shanghai/Capella (Mart 2023) ve Pectra (Mayıs 2025) yükseltmeleri itibarıyla, "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " ve "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": " dahil edilmesiyle İşaret Zinciri üzerinde para çekimleri etkinleştirilmiştir. Tip 1 (0x01) doğrulayıcılar için, "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki ödüller otomatik olarak yürütüm katmanına çekilir. Pectra tarafından sunulan Tip 2 (0x02) doğrulayıcılar, ödülleri "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " değerine kadar otomatik olarak birleştirir. Her iki tip de çıkış yapmış doğrulayıcılar için tam para çekimlerini destekler—gas gerekmez."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3883,12 +4185,6 @@
       "value": "Wagyu Key Gen GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Hoodi dokümanlarında Geth"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3911,6 +4207,20 @@
     {
       "type": 0,
       "value": "İşlem başarısız oldu"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Anahtarlarımı oluştururken kontrol ettiğim bir para çekme adresi belirlemem gerektiğini ve bunun daha sonra "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " anlıyorum."
     }
   ],
   "Mlc7Vr": [
@@ -4073,6 +4383,16 @@
       "value": "Ana Ağ"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": ", para çekme kimlik bilgisi tiplerini karıştırıyor. Para yatırma aracının tek bir çalıştırılmasıyla oluşturulduğu gibi, her doğrulayıcının aynı tipi kullandığı bir dosya yükleyin."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4127,6 +4447,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "Hiç bitmeyen bir döngüde, her bir doğrulayıcı hesabı uygun ETH para çekimleri (kısmi ve tam para çekimleri, aşağıda daha fazlası var) için sürekli olarak değerlendirilir. Doğrulayıcılar, başlangıçta 0'dan başlayarak indeks numarasına göre sırayla işlenir ve sonraki her teklif edici bir öncekinin kaldığı yerden devam eder."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4157,6 +4483,20 @@
     {
       "type": 0,
       "value": "Parçalama"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Bir para çekme adresi olmadan oluşturulan para yatırma verileri, Launchpad'in yeni doğrulayıcılar için artık kabul etmediği Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") kimlik bilgilerini kullanır. Hegotá ağ yükseltmesinden sonra bu para yatırma işlemleri atlanır ve fonlar kalıcı olarak kaybedilir."
     }
   ],
   "O4kYrf": [
@@ -4297,44 +4637,6 @@
     {
       "type": 0,
       "value": " doğrulayıcınızınızın her biri"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Benzer şekilde, doğrulayıcıların ağdan "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " işlemini ne kadar hızlı yapabileceğini sınırlayan bir "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": " da mevcuttur. Bu, güvenlik amaçlıdır. Her doğrulayıcı "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " maksimum etkin bakiyeyle sınırlıdır, dolayısıyla bu, ETH'nin büyük bölümlerinin potansiyel olarak bir saldırıda kullanılıp ardından ağdan aynı anda hızla çıkarılmasını önler."
     }
   ],
   "P+nziG": [
@@ -4489,10 +4791,58 @@
       "value": "pano"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": ", Launchpad'in yeni doğrulayıcılar için artık kabul etmediği Tip 0 (BLS) para çekme kimlik bilgilerini ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") kullanıyor. Hegotá ağ yükseltmesinden sonra ağ bu para yatırma işlemlerini atlar ve "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " kalıcı olarak kaybedilir. Buna, yükseltme etkinleştiğinde hala bekleyen para yatırma kuyruğunda olan yeni doğrulayıcılar için para yatırma işlemleri de dahildir. Tip 1 veya Tip 2 hesabı oluşturmak için bir para çekme adresiyle "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": ". "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Ethereum'un doğuşu 30 Temmuz 2015 tarihinde gerçekleşti. Zaman içinde boyutu genişleyen Ethereum, Danksharding'in de devreye alınmasıyla birlikte depolama, bellek ve bant genişliği gereksinimlerini de artıracaktır."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Anahtar oluşturma sırasında bir para çekme adresi girin. Mevcut sürümler hala boş bırakmanıza izin verir, bu da Tip 0 para yatırma verileri üretir. Alanı görmek için kurulum sırasında “Gelişmiş” seçeneğini işaretlemeniz gerekebilir."
     }
   ],
   "QKFeMq": [
@@ -4595,6 +4945,12 @@
       "value": "İşlem reddedildi"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Grandine hakkında daha fazlası"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4669,22 +5025,10 @@
       "value": "Hedef doğrulayıcı, mevcut cüzdanınızla ilişkili değil!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Doğrulayıcınız için bir para çekme adresi belirleme konusunda size rehberlik edeceğiz. Bu, en iyi uygulama olarak kabul edilir ve hem güvenlik hem de emniyet nedenleriyle şiddetle önerilir."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Düzenli para çekmeler"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Hoodi dokümanlarında Besu"
     }
   ],
   "Rr2lI/": [
@@ -4737,12 +5081,6 @@
       "value": " hava boşluklu bir makinede gerçekleştirilmelidir."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Henüz maksimum EB seviyesine ulaşmamış bir hesaba para ekleyerek doğrulayıcınızın hem ödülleri hem de cezaları hesaplamak için kullanılan etkin hisseleme bakiyesini artırabilirsiniz. Etkin bakiyeniz, gerçek bakiyeniz kullanılarak belirlenir ve tam sayı birimlerinde artar/azalır."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4767,16 +5105,10 @@
       "value": "Az önce indirdiğiniz dosyayı yürütün."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Yeni bakiye"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Bir kullanıcı "
+      "value": "Bir kullanıcının "
     },
     {
       "type": 1,
@@ -4784,7 +5116,21 @@
     },
     {
       "type": 0,
-      "value": " para çekme kimlik bilgilerine sahip olduğunda ve gönüllü bir çıkış yayınladığında, işlem tamamlanana kadar başka bir eylem yapılması gerekmediğini unutmayın."
+      "value": " veya "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " para çekme kimlik bilgileri olduğunda ve gönüllü bir çıkış yayınladığında, işlem tamamlanana kadar başka bir eylem gerekmediğini unutmayın."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Yeni bakiye"
     }
   ],
   "SaR1pU": [
@@ -4929,6 +5275,12 @@
     {
       "type": 0,
       "value": "'Eth1' ve 'Eth2' terimleri Birleşim üzerinden kullanımdan kaldırıldı. Birleşim üzerinden hisse ispatına başarılı bir şekilde geçiş yapıldığından bu yana iki farklı Ethereum ağı bulunmuyor; sadece Ethereum bulunuyor."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Daha fazla bilgi edinin"
     }
   ],
   "TfNuWP": [
@@ -5159,6 +5511,12 @@
       "value": "Önerilen"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "değiştirilemeyeceğini"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5315,6 +5673,12 @@
       "value": "İngilizce"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine, hız ve güvenliğe güçlü bir şekilde odaklanarak tasarlanmış, Rust ile oluşturulmuş yüksek performanslı bir Ethereum fikir birliği katmanı istemcisidir. Performans odaklı mimarisi, büyük kurumsal operatörlerden kaynak kısıtlı makinelerde çalışan bireysel ev staker'larına kadar geniş bir kullanıcı yelpazesi için uygun olmasını sağlar."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5455,6 +5819,12 @@
     {
       "type": 0,
       "value": "yaklaşık 25 dakika"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Hegotá yükseltmesinde Tip 0 doğrulayıcılar için neler değişiyor?"
     }
   ],
   "XjMz3s": [
@@ -5599,16 +5969,6 @@
       "value": " hizmetimi kurdum."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Bu yazılım, kullanıcıların anahtar oluşturma sırasında bir para çekme adresi sağlamasını gerektirecek şekilde güncellenmektedir. Bu arada, bir para çekme adresi girmek için kurulum sırasında \"Gelişmiş\" seçeneğini işaretlemeniz gerekebilir."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5711,6 +6071,12 @@
       "value": "Not: RTC (Gerçek Zamanlı Saat) saati, özellikle saati Windows üzerinde yapılandırılmış bir VM'de UTC yerine yerel saat diliminize ayarlanabilir."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Hoodi üzerinde Geth belgeleri"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5741,6 +6107,18 @@
     {
       "type": 0,
       "value": "Neden bir bekleme var?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Maksimum Etkin Bakiye / konsolidasyonlar"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Henüz maksimum etkin bakiyesine (EB) ulaşmamış bir hesaba fon ekleyerek, hem ödülleri hem de cezaları hesaplamak için kullanılan doğrulayıcınızın etkin stake bakiyesini artırabilirsiniz. Etkin bakiyeniz gerçek bakiyenizden belirlenir ve tam sayı birimlerinde artar/azalır."
     }
   ],
   "ZsXdlw": [
@@ -5919,6 +6297,20 @@
       "value": "Düğümünüzde bakım çalıştırana kadar sürücünüzde yeterli alan sağladığınızdan emin olun."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Tip 2 istisnası: 0x02 kimlik bilgilerini kullanan doğrulayıcılar, (a) "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH'den fazla tutmadıkça veya (b) para çekme adresi açıkça partialWithdraw() çağırmadıkça periyodik taramaya girmezler."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5973,6 +6365,12 @@
     {
       "type": 0,
       "value": "Şayet öyle değilse bir sonraki soruya geçin"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra, EIP-7002'yi ekler. Doğrulayıcınız zaten Tip 1 veya Tip 2 kimlik bilgilerine sahipse, bunun yerine para çekme adresinden bir yürütüm katmanı exitValidator() çağrısı gönderebilirsiniz; BLS anahtarı veya doğrulayıcı istemcisi etkileşimi gerekmez."
     }
   ],
   "bxU6sX": [
@@ -6045,6 +6443,12 @@
       "value": "Yürütüm hesabı"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine, yüksek performanslı bir Ethereum fikir birliği katmanı istemcisidir."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6073,6 +6477,28 @@
     {
       "type": 0,
       "value": "Ethereum, mutabakata ulaşmak için hisse ispatını kullanır."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "BLS kimlik bilgileri: Herhangi bir para çekme adresi verilmediğinde, ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": " formatındaki anımsatıcılar aracılığıyla türetilen "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " ile para çekme kimlik bilgileri oluşturur. v1.3.1'den itibaren, CLI bir para çekme adresi gerektirir ve artık bunları oluşturamaz. Bu format, İşaret Zinciri para çekme işlemleriyle uyumlu değildir ve para çekme işlemlerini etkinleştirmek için Ethereum adresi kimlik bilgileriyle güncellenmelidir. Launchpad artık Tip 0 kimlik bilgilerine sahip para yatırma verilerini kabul etmemektedir ve Hegotá yükseltmesinden sonra ağ artık yeni Tip 0 doğrulayıcıları oluşturmayacaktır."
     }
   ],
   "cZHvCU": [
@@ -6327,6 +6753,32 @@
     {
       "type": 0,
       "value": "Geçerli bir json dosyası yükleyin."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Aynı anahtar dosyası açık anahtarına sahip mükerrer para yatırma işlemleri, çifte para yatırma olarak kabul edilecektir. Bu bakiye, hesabınızın maksimum etkin bakiyesini ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ") aşarsa, fazlalık stake'inize sayılmaz. Fazlalık, bu dosyadaki adrese değil, doğrulayıcının zaten sahip olduğu para çekme kimlik bilgilerine çekilir. Mevcut doğrulayıcı Tip 0 ise, fazlalık bir BLSToExecutionChange mesajıyla dönüştürülene kadar kilitli kalır."
     }
   ],
   "dprf8W": [
@@ -6621,6 +7073,18 @@
       "value": "Yürütme istemcinizi senkronize etmek en kötü durumda birkaç gün sürer."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "bakiye yüklemelerini / manuel kısmi para çekme işlemlerini destekler"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(Tip 2 kimlik bilgilerini destekler)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6637,6 +7101,12 @@
     {
       "type": 0,
       "value": "Virtualenv hakkında daha fazlası"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Komutu görmek için yukarıya geçerli bir para çekme adresi girin. Adres olmadan, ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in kabul etmediği Tip 0 para yatırma verileri oluşturur."
     }
   ],
   "g8+DBf": [
@@ -6693,6 +7163,20 @@
       "value": "En Son Reth Kıyaslamaları"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Gelecekteki bir yükseltmede ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") kalan Tip 0 doğrulayıcılarını emekliye ayırma teklifi tartışılmaktadır. Henüz onaylanmamıştır."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6709,6 +7193,12 @@
     {
       "type": 0,
       "value": "EVET"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Bir para çekme adresi gereklidir. Adres olmadan, Wagyu Key Gen ve ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in artık yeni doğrulayıcılar için kabul etmediği Tip 0 (BLS) para çekme kimlik bilgileri oluşturur."
     }
   ],
   "gsuLMm": [
@@ -6903,26 +7393,10 @@
       "value": "Doğrulayıcımı çevrimiçi ve güncel tutmanın önemli olduğunu anlıyorum."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Geriye kalan "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " kilitli ve hisselenmiş durumda kaldığı için bunlara \"kısmi para çekme\" veya \"ödül ödemeleri\" de denir."
+      "value": "Grandine, Rust ile oluşturulmuştur ve GPL 3.0 Lisansı altında sunulmaktadır."
     }
   ],
   "iCpuph": [
@@ -7051,12 +7525,6 @@
       "value": " tutarın tamamını gönder"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Bu doğrulayıcılar için bir para çekme adresi belirlenmedi. Hisseleme yapılmış para ve ödüller, para çekme kimlik bilgileri sağlanana kadar kilitli kalacaktır."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7091,6 +7559,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Hoodi test ağını senkronize etmek için "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " kullanın."
     }
   ],
   "jVlgXS": [
@@ -7297,20 +7779,6 @@
       "value": "Bitirme zamanı"
     }
   ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Şanghay/Capella yükseltmesinden itibaren "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": "'nin eklenmesiyle İşaret Zincirinde para çekme işlemleri etkinleştirildi. Bu Ethereum İyileştirme Önerisi, ödüllerin otomatik olarak yürütüm katmanına çekilmesini sağlar ve aynı zamanda çıkış yapan doğrulayıcıların bakiyelerinin tamamının kilidini açmaları için bir olanak sağlar - gas gerektirmez."
-    }
-  ],
   "kTt/ND": [
     {
       "type": 0,
@@ -7456,7 +7924,7 @@
   "l4sDVJ": [
     {
       "type": 0,
-      "value": "sıradan çık"
+      "value": "çıkış kuyruğu"
     }
   ],
   "l5XCJW": [
@@ -7589,6 +8057,12 @@
       "value": " dizininizde bulunur."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(Tip 2 kimlik bilgilerini ve increaseValidatorBalance'ı destekler)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7643,7 +8117,7 @@
       "value": "Etkinleştirme Dönemi"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
       "value": "Hoodi test ağını senkronize etmek için "
@@ -7955,6 +8429,12 @@
       "value": " üzerinden destek bulabilirsiniz."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Pectra'da yeni: Para çekme adresi, çıkış yapmadan Tip 2 bir doğrulayıcıdan özel bir miktar çekmek için partialWithdraw(amount) çağırabilir."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8173,28 +8653,6 @@
       "value": " dosyası oluştur"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Etkin bakiye "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " maksimum seviyesine ulaştı mı?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8229,6 +8687,44 @@
     {
       "type": 0,
       "value": "Nimbus, doğrulayıcılar klasörünüzde anahtar depolarını arar."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Tip 2 doğrulayıcılar (0x02) için bakiye "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " değerine kadar bileşik olarak büyür. "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki fazlalık herhangi bir zamanda manuel olarak çekilebilir; bakiye "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " değerini aşarsa çekim otomatik olarak gerçekleşir."
     }
   ],
   "pqC+qt": [
@@ -8297,6 +8793,28 @@
       "value": "Para yatırma özeti"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Bakiyeniz henüz maksimum etkin bakiyesinde (\"maksimum EB\", stake'inize katkıda bulunabilecek miktar) olmadığı sürece, doğrulayıcı hesabınıza fon ekleme seçeneğiniz vardır. Doğrulayıcı hesabınız "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " çıkarma bakiyesine yakınsa, bunu bakiye yüklemesi yapmak için de kullanabilirsiniz."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8307,28 +8825,6 @@
     {
       "type": 0,
       "value": "Ek para kilitle"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "BLS kimlik bilgileri: Para yatırma CLI'si, varsayılan olarak "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": " biçimindeki anımsatıcılar aracılığıyla türetilen "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " ile para çekme kimlik bilgileri oluşturur. Bu biçim, İşaret Zinciri para çekme işlemleriyle uyumlu değildir ve para çekme işlemlerini etkinleştirmek için Ethereum adres kimlik bilgilerine güncellenmelidir."
     }
   ],
   "qA/iot": [
@@ -8577,24 +9073,16 @@
       "value": "Sizden, cüzdanınızla bir mesajı imzalamanız istenecektir. Çıkışların işlenmesi anında gerçekleşmez, bu yüzden tamamlanması için birkaç gün kadar bekleyebileceğinizin farkında olun."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "İlk para yatırma işlemimi yaparken bir para çekme adresi vermemem halinde paramın kilitli kalacağını ve anımsatıcımı girmenin paramı çekmek için "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " olduğunu anlıyorum."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Yazılım riskleri"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Uygulama istediğinde bir para çekme adresi girin. Alanı görmek için “Gelişmiş”i işaretlemeniz gerekebilir. Boş bırakmayın: Wagyu Key Gen, Launchpad'in kabul etmediği Tip 0 para yatırma verileri oluşturur."
     }
   ],
   "rswUPu": [
@@ -8669,20 +9157,6 @@
       "value": "Hız ve güvenliğe yoğun bir şekilde odaklanan bir mutabakat istemcisi. Ethereum Vakfı, Consensys ve özel şahıslarla birlikte Lighthouse'u finanse eden bir bilgi güvenliği ve yazılım mühendisliği firması olan Sigma Prime tarafından kurulmuştur."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Aksi halde, para çekme kimlik bilgilerimi güncellemek için BLS para çekme anahtarlarımla imzalanmış bir "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " mesajı gönderdim."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8695,10 +9169,92 @@
       "value": "CPU ve RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " doğrulayıcı"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " doğrulayıcı"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") para çekme kimlik bilgilerini kullanıyor"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Hisseleme yapanların manuel olarak para çekme talebinde bulunmaları için kullanılan yeni bir işlem türü yerine, hesaplar birkaç günde bir uygun fazla bakiye için otomatik olarak kontrol edilir. Tüm doğrulayıcılar sonsuz bir döngüde kontrol edilir ve mevcut ödüller veya çıkarılan paralar otomatik olarak sağlanan bir para çekme hesabına \"aktarılır\"."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Tip 0 (BLS) veya Tip 1 (düzenli para çekme işlemleri) para çekme kimlik bilgilerine sahip herhangi bir hesap için maksimum EB "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " olarak belirlenmiştir. Bu hesaplar "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki bakiyelerden yararlanmaz, ancak "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " değerine artırılmış maksimum EB'yi desteklemek için Tip 2 bileşik (compounding) hesaba yükseltilebilir."
     }
   ],
   "sgn0wo": [
@@ -8737,6 +9293,24 @@
     {
       "type": 0,
       "value": "Kontrol listesi"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " üzerindeki bakiye otomatik olarak stake edilecek, aktivasyon kuyruğu işlemesi ve bir gecikme gerektirecektir."
     }
   ],
   "sraQ3P": [
@@ -8949,86 +9523,6 @@
       "value": " etkinleştirme sırası kullanmasıdır."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Yürütüm kimlik bilgileri: Yürütüm cüzdanı adresinize para çekmek istiyorsanız, para yatırma CLI'yi çalıştırırken "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " kullanarak bir \"eth1 para çekme adresi\" belirleyebilirsiniz. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Bir "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": ", etkin bir doğrulayıcının "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " seviyesinde maksimuma ulaşmış etkin bakiyesi ve "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " üzerinde toplam bakiyesi olduğunda işleme alınır. Tek bir doğrulayıcı, "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " üzerindeki fazla bakiye için ödül alamaz ve bu nedenle bu hesapların her türlü fazladan bakiyesi otomatik olarak Ethereum adreslerine çekilir."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9075,6 +9569,28 @@
       "value": "Tip 0 kimlik bilgileriyle bir doğrulayıcıyı yükseltme hakkında daha fazla bilgi."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Tip 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") doğrulayıcıların para çekme adresi yoktur, bu nedenle burada bulunamazlar. Önce "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9093,16 +9609,28 @@
       "value": "Nimbus ile doğrulayıcı olun"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Yürütüm kimlik bilgileri: Yürütüm cüzdanı adresinize para çekmek istiyorsanız, para yatırma CLI'sini çalıştırırken "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " kullanarak bir “eth1 para çekme adresi” ayarlayabilirsiniz. Bu, yeni doğrulayıcılar için gereklidir. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": ".NET üzerine inşa edilmiş olan Nethermind Ethereum yürütüm istemcisi, senkronizasyon ve zincir uç noktası işleme alanlarında sektör lideri performans gösterir."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Hoodi üzerinde test etme"
     }
   ],
   "vBJ79e": [
@@ -9207,10 +9735,22 @@
       "value": "Bu, yaklaşık 27,3 saat süren çıkış döneminden 256 dönem sonra gerçekleşir."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Grandine belgeleri"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Uygulamayı başlatmak için aşağıdaki komutu çalıştırın."
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Hoodi üzerinde test etme"
     }
   ],
   "wIdVXZ": [
@@ -9259,10 +9799,52 @@
       "value": "Hisse ispatı hakkında daha fazlası"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Bu para yatırma işlemleri bir para çekme adresi içermez ve kullanılamaz. Geri dönün ve bir para çekme adresiyle oluşturulmuş para yatırma verilerini yükleyin."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Aşağıdaki komutları çalıştır:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Hoodi test ağını senkronize etmek için "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " kullanın."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Tip 0 doğrulayıcıların para çekme adresi yoktur. Kısmi para çekme işlemlerini, konsolidasyonu veya bir cüzdandan tetiklenen çıkışları kullanamazlar. Ayrıca, Hegotá yükseltmesi için planlanan ve yalnızca Tip 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") doğrulayıcıları kabul eden "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": " kapsamında kuantum sonrası bir anahtar kaydedemezler. Maksimum koruma ve kuantum hazırlığı için Tip 1'e dönüştürmek, ardından Tip 2'ye yükseltmek şiddetle tavsiye edilir."
     }
   ],
   "wtTeex": [
@@ -9339,6 +9921,26 @@
     {
       "type": 0,
       "value": "Doğrulayıcı çıkış sürecini tamamladı mı?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Anahtarlarını oluşturduğunuzda doğrulayıcınız için bir para çekme adresi ayarlamanız konusunda size rehberlik edeceğiz. Bir para çekme adresi gereklidir: ödüllerinizi ve para çekme işlemlerinizi alır ve ayarlandıktan sonra değiştirilemez."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Veya mevcut bir Tip 0 doğrulayıcı için, para çekme kimlik bilgilerimi güncellemek üzere BLS para çekme anahtarlarımla imzalanmış bir "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " mesajı gönderdim."
     }
   ],
   "xMOzv2": [
@@ -9419,6 +10021,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": ", geçerli para çekme işlemlerinin hedefini doğrulamak için başlangıçta para yatırma sırasında ayarlanan, her doğrulayıcıyla ilişkili 32 baytlık bir alandır. Üç tür para çekme kimlik bilgisi vardır: BLS kimlik bilgileri (Tip 0 veya "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), yürütüm (Ethereum adresi) kimlik bilgileri (Tip 1 veya "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") ve birleştirme kimlik bilgileri (Tip 2 veya "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 1,
@@ -9441,6 +10077,44 @@
     {
       "type": 0,
       "value": "Besu Java ile yazılmıştır ve Apache 2.0 Lisansı altında yayınlanmıştır."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Doğrulayıcının etkin bakiyesi maksimuma ulaştı mı? (Tip 1 için "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "; Tip 2 için "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " değerine kadar)"
     }
   ],
   "xrCRnH": [
@@ -9579,6 +10253,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Grandine'i Yapılandır"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9601,6 +10281,12 @@
     {
       "type": 0,
       "value": "Eski BLS para çekme kimlik bilgileriniz"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Doğrulayıcılarınızı dizine veya açık anahtara göre filtreleyin"
     }
   ],
   "z63I56": [
@@ -9737,32 +10423,6 @@
     {
       "type": 0,
       "value": " kullanılarak sağlanır. Bunlar, iki istemci katmanı arasında iletişim kurmak için kullanılabilecek bir dizi JSON RPC yöntemidir."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Aynı anahtar dosyası genel anahtarıyla tekraren yapılan para yatırma işlemleri çift para yatırma olarak değerlendirilir. Bu bakiyenin hesabınızın maksimum etkin bakiyesini ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ") aşması halinde fazlalık hissenize dahil edilmez. Bir para çekme adresi belirlendiği varsayılarak hesap etkinleştirildikten sonra bu para otomatik olarak yeniden dağıtılır. Herhangi bir para çekme adresi verilmemesi durumunda, bir para çekme adresi verilene kadar para kilitli kalır."
     }
   ]
 }

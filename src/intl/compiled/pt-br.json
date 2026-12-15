@@ -53,6 +53,12 @@
       "value": "migrar fundos para"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Saiba mais no Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Tempo de atividade do validador"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Compreendo que eu não poderei retirar os meus fundos se perder a minha frase mnemônica."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Espere ficar ativo"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "O Tipo 0 está sendo descontinuado. Após a atualização da rede Hegotá, depósitos que criariam um novo validador Tipo 0 são ignorados e o "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " é permanentemente perdido ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Os validadores Tipo 0 existentes continuam funcionando, mas a conversão para o Tipo 1, seguida de um upgrade para o Tipo 2, é fortemente recomendada para proteção máxima e prontidão quântica. Uma proposta para aposentar os validadores Tipo 0 restantes em uma atualização futura ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") está em discussão. Ela não foi confirmada."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Polonês"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Fundos bloqueados na beacon chain até que o endereço de execução dos saques seja fornecido"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Este validador deve permanecer online até que a época de saída seja atingida."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "Em uma repetição interminável, cada conta validadora é continuamente avaliada para saques ETH elegíveis (dos quais existem dois tipos, veja mais sobre isto abaixo). Os validadores são processados em ordem por número de índice, começando originalmente em 0, com cada proponente subsequente retomando de onde o último parou."
+      "value": "Torne-se um validador com Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Certifique-se de que você tenha controle sobre este endereço, pois isso não pode ser alterado. Não é recomendado fornecer uma conta de uma exchange centralizada. O armazenamento a frio é fortemente recomendado."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " usa um tipo de credencial de saque que o Launchpad não suporta. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " com credenciais de saque Tipo 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") ou Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +663,44 @@
       "value": "Se você não fornecer um endereço para seu cliente, não receberá taxas de transação quando seu validador propuser blocos."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Estes também são chamados de “saques parciais” ou “pagamentos de recompensas”, pois o saldo restante permanece bloqueado e em participação ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " para Tipo 1, variável até "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " para Tipo 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +773,36 @@
       "value": "Os pedidos de consolidação entram em uma fila separada com uma pequena taxa, mostrada como o valor de envio da transação. A taxa é mínima quando a fila é curta, com um pequeno buffer adicionado para evitar rejeições de picos súbitos de atividade."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Nota: O saldo acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " desaparecerá temporariamente do saldo mostrado acima enquanto é processado por uma fila de ativação. Veja "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " para detalhes."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +825,6 @@
     {
       "type": 0,
       "value": "Migrar e sair do validador"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Se um endereço de saque não estiver definido no momento do depósito, seus fundos ficarão bloqueados até que um seja fornecido. Suas chaves de saque padrão podem ser geradas a partir de sua frase mnemônica para autenticar uma alteração única e adicionar um endereço de saque. Lembre-se de "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Linha de comando com sinalizadores"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Você tem a opção de adicionar fundos à sua conta de validador, desde que seu saldo não esteja já em seu saldo efetivo máximo (“max EB”, o valor capaz de contribuir para sua participação). Você também pode usar isso para nos exceder se sua conta de validador estiver próxima do saldo de ejeção de "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Estas atualizações de terminologia apenas alteram as convenções de nomenclatura; isso não altera os objetivos ou o roteiro da Ethereum."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", programado para a atualização da rede Hegotá, impede a criação de novos validadores Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Após a atualização, a rede ignora qualquer depósito que criaria um novo validador Tipo 0, e o "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " permanece no contrato de depósito sem reembolso. Isso inclui depósitos feitos antes da atualização que ainda estão aguardando na fila de depósito quando ela é ativada. O Launchpad já rejeita dados de depósito com credenciais Tipo 0. Se você tiver dados de depósito gerados sem um endereço de saque, por exemplo, por uma versão mais antiga da ferramenta, não os use: gere novos dados de depósito com um endereço de saque."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " a cada 70 dias."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Tipo 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Seção 2 - Durante a configuração"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Adicione um endereço de saque com o guia BTEC"
     }
   ],
   "3zCA2i": [
@@ -1171,20 +1299,6 @@
     {
       "type": 0,
       "value": "Por que uma escala deslizante? Embora não entraremos em maiores detalhes aqui, a intuição básica é que precisa haver um número mínimo de validadores (e, portanto, uma quantidade mínima de ETH depositados) para que a rede funcione corretamente. Então, para incentivar a entrada de mais validadores, é importante que a taxa de juros permaneça alta até atingir esse número mínimo."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Se estiver se preparando para fazer um depósito para ativar um novo validador, você pode (e deve) fornecer um endereço de saque com seu depósito inicial. Isso é feito no momento da geração de chaves e, em seguida, é incluído no seu arquivo json de depósito de dados "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": ", que é enviado com sua transação de depósito de ETH."
     }
   ],
   "4hb+GK": [
@@ -1393,44 +1507,6 @@
       "value": "Ativo online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "O EB máximo para qualquer conta com credenciais de saque Tipo 0 (BLS) ou Tipo 1 (saques regulares) é "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Essas contas não se beneficiam de saldos acima de "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", mas podem ser atualizadas para uma conta de capitalização Tipo 2 para suportar um aumento no EF máximo de "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1461,6 +1537,12 @@
       "value": "Você pode melhorar o saldo efetivo deste validador com uma recarga"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Documentação do Besu no Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1485,44 +1567,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Use "
+      "value": "Insira "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " para sincronizar a rede de testes Holeski."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " é um campo de 32 bytes associado a cada validador, inicialmente definido durante o depósito, para verificar o destino de saques válidos. Atualmente, há dois tipos de credenciais de saque: credenciais BLS (Tipo 0, ou "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") e credenciais de execução (endereço Ethereum) (Tipo 1, ou "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " como o endereço de saque quando o aplicativo solicitar um. Você pode precisar marcar “Advanced” para ver o campo. Não o deixe em branco: o Wagyu Key Gen geraria dados de depósito Tipo 0, que o Launchpad não aceita."
     }
   ],
   "6z/+77": [
@@ -1591,6 +1647,12 @@
     {
       "type": 0,
       "value": "Dependendo de qual método você usa para gerar suas chaves:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Ver detalhes do validador e da fila no Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1787,6 +1849,36 @@
       "value": "Não desligue o validador até que essa época seja alcançada."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = “Tipo 2” = Conta de capitalização = O saldo pode crescer acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1875,6 +1967,36 @@
       "value": "Por segurança, recomendamos que você se desconecte da internet para concluir este passo."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Dados de depósito gerados sem um endereço de saque usam credenciais Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Após a atualização da rede Hegotá, depósitos que criariam um novo validador Tipo 0 são ignorados e o "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " é permanentemente perdido, portanto o Launchpad não aceita esses arquivos. Lembre-se de "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1887,6 +2009,12 @@
     {
       "type": 0,
       "value": " ETH de participação?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Prontidão pós-quântica para participantes"
     }
   ],
   "9JktQX": [
@@ -1997,6 +2125,12 @@
     {
       "type": 0,
       "value": "API Engine"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Fundos bloqueados na Beacon Chain até que o endereço de saque de execução seja fornecido. Novos validadores Tipo 0 não podem ser criados após a atualização Hegotá."
     }
   ],
   "9uOFF3": [
@@ -2123,12 +2257,6 @@
       "value": "Especificamente, ao iniciar o cliente validador Lighthouse, você pode apontá-lo para o diretório com seus keystores, o que importará seus keystores e perguntará interativamente por sua(s) senha(s). Se você não fornecer uma senha, Lighthouse a solicitará novamente cada vez que iniciar."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Se você não fornecer um endereço de saque antes do depósito, você terá que realizar uma etapa adicional para atualizar suas chaves e permitir saques. Enquanto isso, os fundos serão bloqueados."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2145,6 +2273,12 @@
     {
       "type": 0,
       "value": "Recarregar validador"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Documentação de instalação do Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2381,28 @@
       "value": "Saldo efetivo"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Se você está se preparando para fazer um depósito para ativar um novo validador, você deve fornecer um endereço de saque com seu depósito inicial. Isso é feito no momento da geração da chave e, em seguida, é incluído no seu arquivo json de dados de depósito "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " que é enviado com sua transação de depósito de ETH. Dados de depósito sem um endereço de saque usam credenciais Tipo 0, que o Launchpad não aceita mais. Após a atualização da rede Hegotá, a rede ignora depósitos que criariam um novo validador Tipo 0 e o "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " é permanentemente perdido."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2487,28 @@
     {
       "type": 0,
       "value": "Eu analisei a lista de verificação e compreendi como funcionam os saques."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Da mesma forma, há também uma "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", que limita a rapidez com que os validadores podem "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " da rede. Isso é por razões de segurança. A fila de saída impede que grandes porções do ETH sejam potencialmente usadas em um ataque e, em seguida, saiam rapidamente da rede de uma só vez."
     }
   ],
   "CT+gEC": [
@@ -2529,6 +2707,12 @@
       "value": "Os clientes oferecem suporte ao Prometheus e Grafana para ajudar você a visualizar métricas importantes em tempo real sobre o seu validador."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Gerar novos dados de depósito"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2623,20 +2807,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Use "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " para sincronizar a rede de testes Holeski."
     }
   ],
   "EPCHZV": [
@@ -2893,6 +3063,12 @@
       "value": "Termos de serviço"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2949,12 +3125,6 @@
     {
       "type": 0,
       "value": "Qual será a minha penalização por estar off-line?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Não é possível solicitar manualmente o saque de quantidades específicas de ETH"
     }
   ],
   "GUDhpC": [
@@ -3047,6 +3217,52 @@
       "value": "Adicionar fundos a um validador que ainda não atingiu seu saldo efetivo máximo pode aumentar recompensas e penalidades."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Os validadores Tipo 0 existentes continuam funcionando, e as recargas para eles ainda são processadas. A conversão para o Tipo 1 com uma mensagem "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", seguida de um upgrade para o Tipo 2, é fortemente recomendada para proteção máxima e prontidão quântica. O registro de chave pós-quântica ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") aceita apenas validadores Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "), e uma proposta para aposentar os validadores Tipo 0 restantes em uma atualização futura ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") está em discussão. Ela não foi confirmada. Veja "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " para saber mais sobre a prontidão pós-quântica."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3063,12 +3279,6 @@
     {
       "type": 0,
       "value": "Configure o seu cliente de execução"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Configurar um endereço de saque é considerado a melhor prática de segurança. Se isso não for fornecido agora, os fundos depositados permanecerão bloqueados na Beacon Chain até que seja fornecido um endereço. Para desbloquear, será necessário assinar uma mensagem com suas chaves de saque BLS, geradas a partir da sua frase de recuperação mnemônica (portanto, mantenha-a protegida)."
     }
   ],
   "HXvZ2L": [
@@ -3307,6 +3517,28 @@
       "value": "A Beacon Chain força saques como operações"
     }
   ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Para validadores Tipo 1 (0x01), qualquer saldo > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " é colocado na fila para varredura para o endereço de saque."
+    }
+  ],
   "IwrKbS": [
     {
       "type": 0,
@@ -3453,8 +3685,7 @@
       "value": "Leitura adicional"
     }
   ],
-  "JcQdD5": [
-  ],
+  "JcQdD5": [],
   "JhUYU3": [
     {
       "type": 0,
@@ -3601,6 +3832,12 @@
       "value": "entrar"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Saídas acionadas por EL e saque parcial"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3615,6 +3852,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Este endereço falha em sua soma de verificação, o que geralmente significa um erro de digitação. Verifique-o ou copie-o novamente da sua carteira."
     }
   ],
   "KgJB0t": [
@@ -3749,6 +3992,60 @@
       "value": "Obrigado por apoiar a rede Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "A partir das atualizações Shanghai/Capella (março de 2023) e Pectra (maio de 2025), os saques foram ativados na Beacon Chain, com a inclusão do "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " e "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". Para validadores Tipo 1 (0x01), as recompensas acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " são sacadas automaticamente para a camada de execução. Os validadores Tipo 2 (0x02) introduzidos pela Pectra capitalizam automaticamente as recompensas até "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Ambos os tipos suportam saques totais para validadores que saíram — sem necessidade de gás."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3879,12 +4176,6 @@
       "value": "GUI Wagyu Key Gen"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Documentação do Geth no Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3907,6 +4198,20 @@
     {
       "type": 0,
       "value": "Falha na transação"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Eu entendo que devo definir um endereço de saque que eu controlo ao gerar minhas chaves, e que ele "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " ser alterado posteriormente."
     }
   ],
   "Mlc7Vr": [
@@ -4069,6 +4374,16 @@
       "value": "Rede principal"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " mistura tipos de credenciais de saque. Carregue um arquivo onde cada validador usa o mesmo tipo, conforme gerado por uma única execução da ferramenta de depósito."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4123,6 +4438,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "Em um loop sem fim, cada conta de validador é avaliada continuamente para saques de ETH elegíveis (saques parciais e totais, mais sobre isso abaixo). Os validadores são processados em ordem por número de índice, começando originalmente em 0, com cada proponente subsequente continuando de onde o último parou."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4153,6 +4474,20 @@
     {
       "type": 0,
       "value": "Fragmentação"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Dados de depósito gerados sem um endereço de saque usam credenciais Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), que o Launchpad não aceita mais para novos validadores. Após a atualização da rede Hegotá, esses depósitos são ignorados e os fundos são permanentemente perdidos."
     }
   ],
   "O4kYrf": [
@@ -4209,8 +4544,7 @@
       "value": "TICKER_NAME"
     }
   ],
-  "OPrOVV": [
-  ],
+  "OPrOVV": [],
   "ORVjVH": [
     {
       "type": 0,
@@ -4289,44 +4623,6 @@
     {
       "type": 0,
       "value": " validadores"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Da mesma forma, há também um "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", que limita a rapidez com que os validadores podem "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " a rede, devido a motivos de segurança. Dado que cada validador é limitado a um saldo máximo efetivo de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", isso impede que grandes partes do ETH sejam potencialmente usadas em um ataque e, em seguida, saiam rapidamente da rede de uma vez."
     }
   ],
   "P+nziG": [
@@ -4481,10 +4777,58 @@
       "value": "área de transferência"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " usa credenciais de saque Tipo 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), que o Launchpad não aceita mais para novos validadores. Após a atualização da rede Hegotá, a rede ignora esses depósitos e o "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " é permanentemente perdido. Isso inclui depósitos para novos validadores que ainda estão na fila de depósitos pendentes quando a atualização é ativada. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " com um endereço de saque para criar uma conta Tipo 1 ou Tipo 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "O Ethereum nasceu no dia 30 de julho de 2015. Ele tem crescido ao longo do tempo e a introdução do Danksharding também aumentará os requisitos de armazenamento, memória e largura de banda."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Insira um endereço de saque durante a geração da chave. As versões atuais ainda permitem que você o deixe em branco, o que produz dados de depósito Tipo 0. Você pode ter que marcar “Advanced” durante a configuração para ver o campo."
     }
   ],
   "QKFeMq": [
@@ -4587,6 +4931,12 @@
       "value": "Transação rejeitada"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Mais sobre Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4661,22 +5011,10 @@
       "value": "O validador de destino não está associado à sua carteira atual!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Ajudaremos você a definir um endereço de saque para seu validador. Esta é considerada uma prática da melhor qualidade e altamente recomendada por razões de segurança."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Saques regulares"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Documentação do Besu sobre Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4729,12 +5067,6 @@
       "value": "."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Ao adicionar fundos a uma conta que ainda não atingiu seu EB máximo, você pode aumentar o saldo de staking efetivo do seu validador, que é usado para calcular tanto as recompensas quanto as penalidades. Seu saldo efetivo é determinado a partir do seu saldo real e incrementos/decrementos em unidades inteiras."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4759,16 +5091,10 @@
       "value": "Execute o arquivo que você acabou de baixar."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Novo saldo"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Observe que uma vez que um usuário tem credenciais de saque "
+      "value": "Note que uma vez que um usuário tenha credenciais de saque "
     },
     {
       "type": 1,
@@ -4776,7 +5102,21 @@
     },
     {
       "type": 0,
-      "value": " e transmitiu uma saída voluntária, nenhuma outra ação é necessária até que o processamento esteja concluído."
+      "value": " ou "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " e tenha transmitido uma saída voluntária, nenhuma ação adicional é necessária até que o processamento seja concluído."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Novo saldo"
     }
   ],
   "SaR1pU": [
@@ -4921,6 +5261,12 @@
     {
       "type": 0,
       "value": "Os termos \"Eth1\" e \"Eth2\" foram descontinuados na Fusão. Desde a transição bem-sucedida para a prova de participação por meio da Fusão, não existem mais duas redes Ethereum distintas; existe apenas o Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Saiba mais"
     }
   ],
   "TfNuWP": [
@@ -5147,6 +5493,12 @@
       "value": "Recomendado"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "não pode"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5303,6 +5655,12 @@
       "value": "Inglês"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine é um cliente da camada de consenso do Ethereum de alto desempenho construído em Rust, projetado com um forte foco em velocidade e segurança. Sua arquitetura orientada ao desempenho o torna adequado para uma ampla gama de usuários — desde grandes operadores institucionais até participantes domésticos individuais executando em máquinas com recursos limitados."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5447,6 +5805,12 @@
     {
       "type": 0,
       "value": "~25 minutos"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "O que muda para os validadores Tipo 0 na atualização Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5595,16 +5959,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": este software está sendo atualizado para exigir que os usuários forneçam um endereço de saque durante a geração de chave. Enquanto isso, você poderá ter que marcar “Avançado” durante a configuração para inserir um endereço de saque."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5707,6 +6061,12 @@
       "value": "Nota: a hora RTC (tempo real) pode ser definida como o seu fuso horário local ao invés de UTC, especialmente em uma VM que tem seu relógio configurado no Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Documentação do Geth no Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5733,6 +6093,18 @@
     {
       "type": 0,
       "value": "Por que há uma espera?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Saldo efetivo máximo / consolidações"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Ao adicionar fundos a uma conta que ainda não atingiu seu saldo efetivo máximo, você pode aumentar o saldo efetivo de participação do seu validador, que é usado para calcular tanto as recompensas quanto as penalidades. Seu saldo efetivo é determinado a partir do seu saldo real e aumenta/diminui em unidades inteiras."
     }
   ],
   "ZsXdlw": [
@@ -5838,7 +6210,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "sempre armazene sua frase mnemônica com segurança"
+      "value": "sempre armazenar sua frase mnemônica com segurança"
     }
   ],
   "aozN2h": [
@@ -5915,6 +6287,20 @@
       "value": "Certifique-se de reservar espaço suficiente na sua unidade até executar a manutenção no seu nó."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Exceção do Tipo 2: Validadores usando credenciais 0x02 não entram na varredura periódica a menos que (a) possuam mais de "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH ou (b) o endereço de saque chame explicitamente partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5969,6 +6355,12 @@
     {
       "type": 0,
       "value": "Caso contrário, passe para a próxima pergunta"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra adiciona EIP-7002. Se o seu validador já possui credenciais Tipo 1 ou Tipo 2, você pode, em vez disso, enviar uma chamada exitValidator() da camada de execução a partir do endereço de saque — nenhuma chave BLS ou interação com o cliente validador é necessária."
     }
   ],
   "bxU6sX": [
@@ -6041,6 +6433,12 @@
       "value": "Conta de execução"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine é um cliente da camada de consenso do Ethereum de alto desempenho."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6069,6 +6467,28 @@
     {
       "type": 0,
       "value": "O Ethereum usa a prova de participação para alcançar o consenso."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Credenciais BLS: Quando nenhum endereço de saque é fornecido, o ethstaker-deposit-cli v1.3.0 e anteriores geram credenciais de saque com a "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " derivada via mnemônicos no formato "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". A partir da v1.3.1, a CLI exige um endereço de saque e não pode mais criá-las. Este formato não é compatível com saques da Beacon Chain e deve ser atualizado para credenciais de endereço Ethereum para habilitar saques. O Launchpad não aceita mais dados de depósito com credenciais Tipo 0, e após a atualização Hegotá a rede não criará mais novos validadores Tipo 0."
     }
   ],
   "cZHvCU": [
@@ -6327,6 +6747,32 @@
     {
       "type": 0,
       "value": "Carregue um arquivo json válido."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Depósitos duplicados com a mesma chave pública do arquivo de chaves serão considerados como um depósito duplo. Se este saldo exceder o saldo efetivo máximo da sua conta ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), o extra não será contabilizado na sua participação. O extra é sacado para as credenciais de saque que o validador já possui, não para o endereço neste arquivo. Se o validador existente for Tipo 0, o extra permanece bloqueado até ser convertido com uma mensagem BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6625,6 +7071,18 @@
       "value": "Sincronizar seu cliente de execução pode levar alguns dias no pior cenário."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "suporta recargas / saques parciais manuais"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(suporta credenciais Tipo 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6641,6 +7099,12 @@
     {
       "type": 0,
       "value": "Mais sobre o virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Insira um endereço de saque válido acima para ver o comando. Sem um, o ethstaker-deposit-cli v1.3.0 e anteriores geram dados de depósito Tipo 0, que o Launchpad não aceita."
     }
   ],
   "g8+DBf": [
@@ -6697,6 +7161,20 @@
       "value": "Benchmarks do Reth mais recentes"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Uma proposta para aposentar os validadores Tipo 0 restantes em uma atualização futura ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") está em discussão. Ela não foi confirmada."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6713,6 +7191,12 @@
     {
       "type": 0,
       "value": "SIM"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Um endereço de saque é obrigatório. Sem um, o Wagyu Key Gen e o ethstaker-deposit-cli v1.3.0 e anteriores geram credenciais de saque Tipo 0 (BLS), que o Launchpad não aceita mais para novos validadores."
     }
   ],
   "gsuLMm": [
@@ -6915,26 +7399,10 @@
       "value": "Eu entendo que é importante manter meu validador on-line e atualizado."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Eles também são conhecidos como “saques parciais” ou “pagamentos de recompensa”, pois os "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " restantes permanecem bloqueados e em stake."
+      "value": "Grandine é construído em Rust e oferecido sob uma licença GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7063,12 +7531,6 @@
       "value": " depósitos"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Não foi definido um endereço de saque para esses validadores. Os fundos em stake e as recompensas permanecerão bloqueados até que sejam fornecidas credenciais de saque."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7103,6 +7565,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Use "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " para sincronizar a rede de teste Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7307,20 +7783,6 @@
     {
       "type": 0,
       "value": "Tempo para concluir"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "A partir da atualização Shanghai/Capella, os saques foram habilitados na Beacon Chain, com a inclusão de "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Essa proposta de melhoria do Ethereum permite que as recompensas sejam automaticamente sacadas para a camada de execução, e também fornece uma maneira de os validadores que tenham saído desbloquearem todo o seu saldo, sem necessidade de gás."
     }
   ],
   "kTt/ND": [
@@ -7605,6 +8067,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(suporta credenciais Tipo 2 e increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7659,10 +8127,10 @@
       "value": "Época de ativação"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
-      "value": "Use a "
+      "value": "Use "
     },
     {
       "type": 1,
@@ -7670,7 +8138,7 @@
     },
     {
       "type": 0,
-      "value": " para sincronizar a rede de testes do Hoodi."
+      "value": " para sincronizar a rede de teste Hoodi."
     }
   ],
   "mAZHi2": [
@@ -7975,6 +8443,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Novo em Pectra: O endereço de saque pode chamar partialWithdraw(amount) para retirar uma quantia personalizada de um validador Tipo 2 sem sair."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8193,28 +8667,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "O saldo efetivo está no limite máximo de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8249,6 +8701,44 @@
     {
       "type": 0,
       "value": "O Nimbus procura por keystores na sua pasta de validadores."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Para validadores Tipo 2 (0x02), o saldo capitaliza até "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". O excedente acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " pode ser sacado manualmente a qualquer momento, e ocorrerá automaticamente se exceder "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8317,6 +8807,28 @@
       "value": "Resumo do depósito"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Você tem a opção de adicionar fundos à sua conta de validador, desde que seu saldo ainda não esteja no seu saldo efetivo máximo (\"max EB\", a quantia capaz de contribuir para sua participação). Você também pode usar isso para recarregar se a sua conta de validador estiver próxima do saldo de ejeção de "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8327,28 +8839,6 @@
     {
       "type": 0,
       "value": "Colocar fundos adicionais em stake"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Credenciais BLS: por padrão, a CLI de depósito geraria credenciais de saque com a "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " derivada por meio de frases mnemônicas no formato "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Esse formato não é compatível com saques da Beacon Chain e deve ser atualizado para credenciais de endereço Ethereum para permitir saques."
     }
   ],
   "qA/iot": [
@@ -8593,24 +9083,16 @@
       "value": "Você será solicitado a assinar uma mensagem com sua carteira. O processamento das saídas não é imediato, por isso, considere até vários dias antes da conclusão."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Eu entendo que não fornecer um endereço de saque com meu depósito inicial deixa meus fundos bloqueados e a "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " de sacar meus fundos requer minha frase mnemônica."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Riscos de software"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Insira um endereço de saque quando o aplicativo solicitar um. Você pode precisar marcar “Advanced” para ver o campo. Não o deixe em branco: o Wagyu Key Gen geraria dados de depósito Tipo 0, que o Launchpad não aceita."
     }
   ],
   "rswUPu": [
@@ -8685,20 +9167,6 @@
       "value": "Um cliente de consenso com foco pesado na velocidade e segurança. Criado por Sigma Prime, uma empresa de segurança da informação e engenharia de software que financiou a Lighthouse juntamente com a Ethereum Foundation, Consensys e indivíduos privados."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Se não for o caso, enviei uma mensagem "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " assinada com minhas chaves de saque BLS para atualizar minhas credenciais de saque."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8711,10 +9179,92 @@
       "value": "CPU e RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validador usa"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validadores usam"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " credenciais de saque Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Em vez de os stakers usarem um novo tipo de transação para solicitar saques manualmente, as contas são automaticamente verificadas por saldo excedente qualificado em intervalos de poucos dias. Todos os validadores são verificados em um loop infinito, e todas as recompensas ou fundos disponíveis são automaticamente “empurrados” para uma conta de saque fornecida."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "O saldo efetivo máximo para qualquer conta com credenciais de saque Tipo 0 (BLS) ou Tipo 1 (saques regulares) é "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Essas contas não se beneficiam de saldos acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", mas podem ser atualizadas para uma conta de capitalização Tipo 2 para suportar um saldo efetivo máximo aumentado de "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8753,6 +9303,28 @@
     {
       "type": 0,
       "value": "Lista de verificação"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "O saldo acima de "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " será automaticamente colocado em participação, exigindo processamento na fila de ativação e um atraso."
     }
   ],
   "sraQ3P": [
@@ -8965,86 +9537,6 @@
       "value": " na rede."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Credenciais de execução: Se você quiser sacar para o seu endereço de carteira de execução, pode definir um “endereço de saque eth1” usando "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " ao executar a CLI de depósito. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Um "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " é processado quando um validador ativo tem um saldo efetivo máximo de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", e tem um saldo total superior a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Um único validador não pode obter recompensas sobre o saldo excedente acima de "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Portanto, essas contas terão seu saldo extra retirado automaticamente para o endereço Ethereum."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9091,6 +9583,28 @@
       "value": "Saiba mais sobre como fazer upgrade de um validador com credenciais Tipo 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Validadores Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") não têm endereço de saque, então não podem ser encontrados aqui. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": " primeiro."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9109,16 +9623,28 @@
       "value": "Torne-se um validador com Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Credenciais de execução: Se você deseja sacar para o endereço da sua carteira de execução, você pode definir um \"endereço de saque eth1\" usando "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " ao executar a CLI de depósito. Isso é obrigatório para novos validadores. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "O cliente de execução Nethermind Ethereum, compilado em .NET, oferece desempenho líder da indústria em sincronização e processamento de ponta da cadeia."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testando no Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9227,10 +9753,22 @@
       "value": "Isso ocorre 256 épocas após a época de saída, que leva cerca de 27,3 horas."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Documentação do Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Execute o seguinte comando para iniciar o aplicativo"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testando no Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9279,10 +9817,52 @@
       "value": "Mais sobre proof-of-stake"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Estes depósitos não incluem um endereço de saque e não podem ser usados. Volte e carregue dados de depósito gerados com um endereço de saque."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Execute o seguinte comando:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Use "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " para sincronizar a rede de teste Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Validadores Tipo 0 não têm endereço de saque. Eles não podem usar saques parciais, consolidação ou saídas acionadas a partir de uma carteira. Eles também não podem registrar uma chave pós-quântica sob a "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", planejada para a atualização Hegotá: essa EIP aceita apenas validadores Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Converter para Tipo 1, e depois atualizar para Tipo 2, é fortemente recomendado para proteção máxima e prontidão quântica."
     }
   ],
   "wtTeex": [
@@ -9351,6 +9931,26 @@
     {
       "type": 0,
       "value": "O validador já concluiu o processo de saída?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Nós guiaremos você na configuração de um endereço de saque para o seu validador quando você gerar suas chaves. Um endereço de saque é obrigatório: ele recebe suas recompensas e saques, e não pode ser alterado depois de definido."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Ou, para um validador Tipo 0 existente, eu enviei uma mensagem "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " assinada com minhas chaves de saque BLS para atualizar minhas credenciais de saque."
     }
   ],
   "xMOzv2": [
@@ -9435,6 +10035,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " é um campo de 32 bytes associado a cada validador, inicialmente definido durante o depósito, para verificar o destino de saques válidos. Existem três tipos de credenciais de saque: credenciais BLS (Tipo 0, ou "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), credenciais de execução (endereço Ethereum) (Tipo 1, ou "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") e credenciais de capitalização (Tipo 2, ou "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9461,6 +10095,44 @@
     {
       "type": 0,
       "value": "Besu está escrito em Java e publicado sob a licença Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "O saldo efetivo do validador está no máximo? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " para Tipo 1; até "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " para Tipo 2)"
     }
   ],
   "xrCRnH": [
@@ -9599,6 +10271,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Configurar Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9621,6 +10299,12 @@
     {
       "type": 0,
       "value": "Suas credenciais de saque BLS antigas"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtre seus validadores por índice ou chave pública"
     }
   ],
   "z63I56": [
@@ -9761,32 +10445,6 @@
     {
       "type": 0,
       "value": ". Trata-se de um novo conjunto de métodos RPC JSON que podem ser usados para comunicação entre as duas camadas do cliente."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Depósitos duplicados com a mesma chave pública do keyfile serão considerados um depósito duplo. Se este saldo exceder o saldo máximo efetivo da sua conta ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), o extra não será contado para a sua participação. Supondo que um endereço de saque tenha sido definido, esses fundos serão automaticamente redistribuídos após a conta ser ativada. Se nenhum endereço de saque foi fornecido, os fundos permanecerão bloqueados até que um endereço de saque seja fornecido."
     }
   ]
 }

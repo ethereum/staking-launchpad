@@ -50,7 +50,12 @@ export const Instructions = ({
         </TextSelectionBox>
       </div>
       <div>
-        {chosenTool === keysTool.GUI && <Option2 os={optionProps.os} />}
+        {chosenTool === keysTool.GUI && (
+          <Option2
+            os={optionProps.os}
+            withdrawalAddress={optionProps.withdrawalAddress}
+          />
+        )}
         {chosenTool === keysTool.CLI && <Option1 {...optionProps} />}
         {chosenTool === keysTool.CLISOURCE && <Option3 {...optionProps} />}
       </div>

@@ -53,6 +53,12 @@
       "value": "prenesite sredstva na"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Več o Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Čas delovanja validatorja"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Razumem, da ne bom mogel/-la opraviti dviga svojih sredstev, če izgubim svojo mnemonično frazo."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Počakajte, da postanete aktivni"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Tip 0 se ukinja. Po nadgradnji omrežja Hegotá bodo pologi, ki bi ustvarili nov validator tipa 0, preskočeni in "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bo trajno izgubljen ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Obstoječi validatorji tipa 0 bodo še naprej delovali, vendar toplo priporočamo pretvorbo v tip 1 in nato nadgradnjo v tip 2 za maksimalno zaščito in kvantno pripravljenost. Predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") je v razpravi. Še ni bil potrjen."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Poljščina"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Sredstva so zaklenjena na oddajniški verigi, dokler ni naveden naslov za izvršitev dviga."
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Ta validator mora ostati povezan, dokler ni dosežena epoha za izstop."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "V neskončni zanki se vsak posamezen račun validatorja nenehno ocenjuje za primerne dvige ETH (obstajata dve vrsti, več o tem spodaj). Validatorji se obdelujejo po vrstnem redu glede na številko indeksa, ki se prvotno začne pri 0, pri čemer vsak naslednji predlagatelj nadaljuje tam, kjer je končal zadnji."
+      "value": "Postanite validator z Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Poskrbite, da boste imeli nadzor nad tem naslovom, ker ga ne bo mogoče spremeniti. Uporaba računa s centralizirane borze ni priporočljiva. Priporočamo hladno shranjevanje."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " uporablja vrsto poverilnic za dvig, ki je Launchpad ne podpira. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " s poverilnicami za dvig tipa 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") ali tipa 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -621,6 +679,44 @@
       "value": "Če svoji stranki ne posredujete naslova, ne boste prejeli provizije transakcije, ko vaš validator predlaga bloke."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Ti se imenujejo tudi »delni dvigi« ali »izplačila nagrad«, saj preostalo stanje ostane zaklenjeno in zastavljeno ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " za tip 1, spremenljivo do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " za tip 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -693,6 +789,36 @@
       "value": "Zahtevki za izstop vstopajo v ločeno čakalno vrsto z majhno pristojbino, ki je prikazana kot znesek pošiljanja transakcije. Pristojbina je minimalna, ko je čakalna vrsta kratka, z dodanim majhnim zneskom, ki preprečuje zavrnitve zaradi nenadnih skokov aktivnosti."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Opomba: Stanje nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bo začasno izginilo iz zgoraj prikazanega stanja, medtem ko se obdeluje v čakalni vrsti za aktivacijo. Za podrobnosti glejte "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -715,20 +841,6 @@
     {
       "type": 0,
       "value": "Prenesite in zapustite validator"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Če naslov za izvršitev dviga ob pologu ni nastavljen, bodo vaša sredstva blokirana, dokler ne bo zagotovljen. Vaše privzete ključe za dvig je mogoče ustvariti iz vaše mnemonične fraze za preverjanje pristnosti enkratne spremembe za dodajanje naslova za dvig. Ne pozabite "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -991,28 +1103,6 @@
       "value": "Ukazna vrstica z zastavicami"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Imate možnost dodati sredstva na svoj račun validatorja, če vaše stanje še ni doseglo največjega učinkovitega stanja (»max EV«, znesek, ki lahko prispeva k vašemu deležu). To lahko uporabite tudi za dopolnitev, če se stanje vašega računa validatorja približuje izločitvenemu stanju "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1037,6 +1127,32 @@
       "value": "Te posodobitve terminologije spreminjajo samo konvencije o poimenovanju; ne spreminjajo ciljev ali načrta Ethereuma."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", načrtovan za nadgradnjo omrežja Hegotá, preprečuje ustvarjanje novih validatorjev tipa 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po nadgradnji omrežje preskoči vsak polog, ki bi ustvaril nov validator tipa 0, in "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " ostane v pogodbi za polog brez vračila. To vključuje pologe, opravljene pred nadgradnjo, ki ob njeni aktivaciji še vedno čakajo v čakalni vrsti za polog. Launchpad že zavrača podatke o pogodbi s poverilnicami tipa 0. Če imate podatke o pogodbi, ustvarjene brez naslova za dvig, na primer s starejšo različico orodja, jih ne uporabite: ustvarite nove podatke o pogodbi z naslovom za dvig."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1055,6 +1171,12 @@
     {
       "type": 0,
       "value": " blokiral predlog vsakih 70 dni."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Tip 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1079,6 +1201,12 @@
     {
       "type": 0,
       "value": "Razdelek 2 – Med namestitvijo"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Dodajte naslov za dvig z vodnikom BTEC"
     }
   ],
   "3zCA2i": [
@@ -1187,20 +1315,6 @@
     {
       "type": 0,
       "value": "Zakaj drsna lestvica? Ne bomo se spuščali v podrobnosti, vendar je osnovna slutnja ta, da je potrebno najmanjše število validatorjev (in s tem tudi najmanjša vsota zastavljenega ETH) za pravilno delovanje omrežja. Zato je pomembno, da obrestna mera ostane visoka, dokler to število ne bo doseženo, da bi spodbudili več validatorjev k pridružitvi."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Če se pripravljate na polog za aktivacijo novega validatorja, lahko (in bi morali) ob začetnem pologu navedete naslov za izvršitev dviga. To se izvede ob ustvarjanju ključa in se nato vključi v vašo datoteko JSON podatkov o pologu "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": ", ki se predloži z vašo transakcijo pologa ETH."
     }
   ],
   "4hb+GK": [
@@ -1409,44 +1523,6 @@
       "value": "Aktivno na spletu"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Največje učinkovito stanje za račune s poverilnicami za dvig tipa 0 (BLS) ali tipa 1 (navadni dvigi) znaša "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Ti računi nimajo koristi od stanj nad "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", vendar jih je mogoče nadgraditi na račun s kapitalizacijo nagrad tipa 2, ki omogoča povečano največje učinkovito stanje v višini "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1477,6 +1553,12 @@
       "value": "Dejansko stanje tega validatorja lahko izboljšate z dopolnitvijo"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Dokumentacija za Besu na Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1501,44 +1583,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Uporabite "
+      "value": "Vnesite "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " za sinhronizacijo testnega omrežja Hoodi."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " je 32-bajtno polje, povezano z vsakim validatorjem, ki se nastavi ob pologu, za preverjanje cilja veljavnih dvigov. Trenutno obstajata dve vrsti poverilnic za dvig: poverilnice BLS (tip 0 ali "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") in poverilnice za izvedbo (naslov Ethereum) (tip 1 ali "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " kot naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali označiti »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pogodbi tipa 0, ki jih Launchpad ne sprejema."
     }
   ],
   "6z/+77": [
@@ -1611,6 +1667,12 @@
     {
       "type": 0,
       "value": "Odvisno od metode, ki jo uporabljate za ustvarjanje ključev:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Oglejte si podrobnosti o validatorju in čakalni vrsti na Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1807,6 +1869,36 @@
       "value": "Ne izklopite validatorja, dokler ni dosežena ta epoha."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = »Tip 2« = Račun za nalaganje donosov = Stanje lahko zraste nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1895,6 +1987,36 @@
       "value": "Zaradi varnosti priporočamo, da izklopite internetno povezavo pri izvedbi tega koraka."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Podatki o pogodbi, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po nadgradnji omrežja Hegotá bodo pologi, ki bi ustvarili nov validator tipa 0, preskočeni in "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bo trajno izgubljen, zato Launchpad teh datotek ne sprejema. Ne pozabite na "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1907,6 +2029,12 @@
     {
       "type": 0,
       "value": " ETH kakšno prednost?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Postkvantna pripravljenost za zastavljavce"
     }
   ],
   "9JktQX": [
@@ -2017,6 +2145,12 @@
     {
       "type": 0,
       "value": "API brskalnika"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Sredstva so zaklenjena na Beacon Chain, dokler ni naveden izvedbeni naslov za dvig. Novih validatorjev tipa 0 po nadgradnji Hegotá ni mogoče ustvariti."
     }
   ],
   "9uOFF3": [
@@ -2143,12 +2277,6 @@
       "value": "Izrecno lahko svoj odjemalec za validacijo Lighthouse pri zagonu usmerite v mapo z vašimi shrambami ključev, ta pa bo uvozil vaše shrambe ključev in vas interaktivno povprašal po geslih. Če ne navedete gesla, vas bo Lighthouse ob vsakem zagonu ponovno povprašal po njem."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Če pred nakazilom ne navedete naslova za dvig, boste morali opraviti dodaten korak, da posodobite svoje ključe in omogočite dvige. Sredstva bodo medtem zaklenjena."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2165,6 +2293,12 @@
     {
       "type": 0,
       "value": "Dopolnite validatorja"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Dokumentacija za namestitev Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2267,6 +2401,28 @@
       "value": "Dejansko stanje"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Če se pripravljate na polog za aktivacijo novega validatorja, morate ob začetnem pologu navesti naslov za dvig. To se izvede v času ustvarjanja ključev in se nato vključi v vašo json datoteko s podatki o pogodbi "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": ", ki se predloži z vašo transakcijo pologa ETH. Podatki o pogodbi brez naslova za dvig uporabljajo poverilnice tipa 0, ki jih Launchpad ne sprejema več. Po nadgradnji omrežja Hegotá omrežje preskoči pologe, ki bi ustvarili nov validator tipa 0, in "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " je trajno izgubljen."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2351,6 +2507,28 @@
     {
       "type": 0,
       "value": "Pregledal/a sem kontrolni seznam in razumem, kako potekajo dvigi."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Podobno obstaja tudi "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", ki omejuje, kako hitro lahko validatorji "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " omrežje. To je iz varnostnih razlogov. Čakalna vrsta za izhod preprečuje, da bi se veliki deli ETH potencialno uporabili v napadu in nato hitro naenkrat zapustili omrežje."
     }
   ],
   "CT+gEC": [
@@ -2545,6 +2723,12 @@
       "value": "Odjemalci podpirajo orodji Prometheus in Grafana, da vam pomagajo pri vizualizaciji pomembnih metrik o svojem validatorju v realnem času."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Ustvari nove podatke o pogodbi"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2639,20 +2823,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Uporabite "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " za sinhronizacijo testnega omrežja Hoodi."
     }
   ],
   "EPCHZV": [
@@ -2905,6 +3075,12 @@
       "value": "Pogoji storitve"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2961,12 +3137,6 @@
     {
       "type": 0,
       "value": "Kako visoka bo kazen za prekinitev povezave?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Ni mogoče ročno zahtevati dviga določenih zneskov ETH"
     }
   ],
   "GUDhpC": [
@@ -3059,6 +3229,52 @@
       "value": "Dodajanje sredstev validatorju, ki še ni dosegel svojega največjega učinkovitega stanja, lahko poveča nagrade in kazni."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Obstoječi validatorji tipa 0 še naprej delujejo in dopolnitve zanje se še vedno obdelujejo. Toplo priporočamo pretvorbo v tip 1 s sporočilom "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " in nato nadgradnjo v tip 2 za maksimalno zaščito in kvantno pripravljenost. Postkvantna registracija ključev ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") sprejema samo validatorje tipa 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "), predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") pa je v razpravi. Še ni bil potrjen. Glejte "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " za več o postkvantni pripravljenosti."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3075,12 +3291,6 @@
     {
       "type": 0,
       "value": "Konfigurirajte svojega odjemalca za izvajanje"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Nastavitev naslova za dvig velja za najboljšo varnostno prakso. Če ta naslov zdaj ni določen, bodo vaša naložena sredstva ostala zaklenjena na vozlišču, dokler naslov ne bo določen. Odklepanje bo zahtevalo podpisovanje sporočila z vašimi ključi za dvig BLS, ki so bili ustvarjeni iz vaše mnemonične semenske fraze (zato jo varno hranite)."
     }
   ],
   "HXvZ2L": [
@@ -3313,6 +3523,28 @@
     {
       "type": 0,
       "value": "Oddajniška veriga potisni dvigi kot postopki"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Za validatorje tipa 1 (0x01) se vsako stanje > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " postavi v čakalno vrsto za prenos na naslov za dvig."
     }
   ],
   "IwrKbS": [
@@ -3613,6 +3845,12 @@
       "value": "združi"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Izhodi in delni dvigi, ki jih sproži EL"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3627,6 +3865,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Ta naslov ne prestane preverjanja kontrolne vsote, kar običajno pomeni tipkarsko napako. Preverite ga ali ga znova kopirajte iz svoje denarnice."
     }
   ],
   "KgJB0t": [
@@ -3761,6 +4005,60 @@
       "value": "Hvala, ker podpirate omrežje Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Od nadgradenj Shanghai/Capella (marec 2023) in Pectra (maj 2025) so dvigi omogočeni na Beacon Chain z vključitvijo "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " in "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". Za validatorje tipa 1 (0x01) se nagrade nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " samodejno dvignejo na izvedbeno plast. Validatorji tipa 2 (0x02), ki jih je uvedla Pectra, samodejno nalagajo donose do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Oba tipa podpirata celotne dvige za validatorje, ki so izstopili – plin ni potreben."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3891,12 +4189,6 @@
       "value": "Wagyu Key Gen GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Geth na dokumentaciji omrežja Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3919,6 +4211,20 @@
     {
       "type": 0,
       "value": "Transakcija ni uspela"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Razumem, da moram pri ustvarjanju svojih ključev nastaviti naslov za dvig, ki ga nadzorujem, in da ga pozneje "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " spremeniti."
     }
   ],
   "Mlc7Vr": [
@@ -4077,6 +4383,16 @@
       "value": "Glavno omrežje"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " meša vrste poverilnic za dvig. Naložite datoteko, v kateri vsak validator uporablja isto vrsto, kot jo ustvari en sam zagon orodja za polog."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4131,6 +4447,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "V neskončni zanki se vsak posamezen validatorski račun nenehno ocenjuje glede upravičenih dvigov ETH (delni in celotni dvigi, več o tem spodaj). Validatorji se obdelujejo po vrstnem redu glede na indeksno številko, ki se prvotno začne pri 0, pri čemer vsak naslednji predlagatelj nadaljuje tam, kjer je prejšnji končal."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4161,6 +4483,20 @@
     {
       "type": 0,
       "value": "Razdrobitev"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Podatki o pogodbi, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), ki jih Launchpad ne sprejema več za nove validatorje. Po nadgradnji omrežja Hegotá so ti pologi preskočeni in sredstva so trajno izgubljena."
     }
   ],
   "O4kYrf": [
@@ -4297,44 +4633,6 @@
     {
       "type": 0,
       "value": " validatorjev"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Obstaja tudi "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", ki omejuje, kako hitro lahko validatorji "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " omrežje, in sicer iz varnostnih razlogov. Glede na to, da je vsak validator omejen na največje učinkovito stanje "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", to preprečuje, da bi se velike količine ETH morda uporabile v napadu, nato pa naenkrat vse hitro izstopile iz omrežja."
     }
   ],
   "P+nziG": [
@@ -4489,10 +4787,58 @@
       "value": "odložišče"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " uporablja poverilnice za dvig tipa 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), ki jih Launchpad ne sprejema več za nove validatorje. Po nadgradnji omrežja Hegotá omrežje preskoči te pologe in "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " je trajno izgubljen. To vključuje pologe za nove validatorje, ki so ob aktivaciji nadgradnje še vedno v čakalni vrsti za polog. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " z naslovom za dvig, da ustvarite račun tipa 1 ali tipa 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Omrežje Ethereum je zaživelo 30. julija 2015. Njegova velikost se sčasoma povečuje, z uvedbo Dankshardinga pa se bodo povečale zahteve glede shranjevanja, pomnilnika in pasovne širine."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Med ustvarjanjem ključev vnesite naslov za dvig. Trenutne različice vam še vedno omogočajo, da ga pustite praznega, kar ustvari podatke o pogodbi tipa 0. Morda boste morali med nastavitvijo označiti »Napredno«, da boste videli polje."
     }
   ],
   "QKFeMq": [
@@ -4595,6 +4941,12 @@
       "value": "Transakcija je zavrnjena"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Več o Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4669,22 +5021,10 @@
       "value": "Ciljni validator ni povezan z vašo trenutno denarnico!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Predstavili vam bomo nastavitev naslova za dvig za vaš validator. Velja za najboljšo prakso in je zelo priporočljiva zaradi varnosti."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Redni dvigi"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Besu na dokumentaciji omrežja Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4737,12 +5077,6 @@
       "value": " stroju z zračno režo."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Z dodajanjem sredstev na račun, ki še ni dosegel svojega največjega učinkovitega stanja, lahko povečate učinkovito stanje zastavljenih sredstev svojega validatorja, ki se uporablja za izračun nagrad in kazni. Vaše učinkovito stanje se določi iz vašega dejanskega stanja in se povečuje/zmanjšuje v celih enotah."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4767,16 +5101,10 @@
       "value": "Izvedite datoteko, ki ste jo pravkar prenesli."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Novo stanje"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Upoštevajte, da ko ima uporabnik poverilnice za umik "
+      "value": "Upoštevajte, da ko ima uporabnik poverilnice za dvig "
     },
     {
       "type": 1,
@@ -4784,7 +5112,21 @@
     },
     {
       "type": 0,
-      "value": " in odda prostovoljni izstop, ni potrebno nobeno nadaljnje dejanje, dokler obdelava ni končana."
+      "value": " ali "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " in je oddal prostovoljni izstop, ni potrebno nobeno nadaljnje ukrepanje, dokler obdelava ni končana."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Novo stanje"
     }
   ],
   "SaR1pU": [
@@ -4929,6 +5271,12 @@
     {
       "type": 0,
       "value": "Izraza 'Eth1' in 'Eth2' sta bila opuščena s spojitvijo. Od uspešnega prehoda na dokaz o deležu prek spojitve ni več dveh ločenih omrežij Ethereum; obstaja samo Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Več o tem"
     }
   ],
   "TfNuWP": [
@@ -5155,6 +5503,12 @@
       "value": "Priporočeno"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "ni mogoče"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5311,6 +5665,12 @@
       "value": "Angleščina"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine je visoko zmogljiv odjemalec konsenzne plasti Ethereum, zgrajen v jeziku Rust, zasnovan z močnim poudarkom na hitrosti in varnosti. Zaradi v zmogljivost usmerjene arhitekture je zelo primeren za širok krog uporabnikov – od velikih institucionalnih operaterjev do posameznih domačih zastavljavcev, ki delujejo na strojih z omejenimi viri."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5461,6 +5821,12 @@
       "value": "~25 minut"
     }
   ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Kaj se spremeni za validatorje tipa 0 v nadgradnji Hegotá?"
+    }
+  ],
   "XjMz3s": [
     {
       "type": 0,
@@ -5607,16 +5973,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Ta programska oprema se posodablja tako, da od uporabnikov zahteva, da med ustvarjanjem ključa navedejo naslov za dvig. Med nastavitvijo boste morda morali označiti »Napredno«, da vnesete naslov za dvig."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5711,6 +6067,12 @@
       "value": "Opomba: čas RTC (ura v vaši napravi) lahko namesto UTC nastavite na svoj lokalni časovni pas, še posebej v virtualnem računalniku, katerega ura je konfigurirana v operacijskem sistemu Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Dokumentacija za Geth na Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5737,6 +6099,18 @@
     {
       "type": 0,
       "value": "Zakaj je potrebno čakati?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Največje dejansko stanje / konsolidacije"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Z dodajanjem sredstev na račun, ki še ni dosegel svojega največjega dejanskega stanja (EB), lahko povečate dejansko stanje zastavljanja vašega validatorja, ki se uporablja za izračun nagrad in kazni. Vaše dejansko stanje se določi na podlagi vašega pravega stanja in se povečuje/zmanjšuje v celih številih."
     }
   ],
   "ZsXdlw": [
@@ -5919,6 +6293,20 @@
       "value": "Ne pozabite upoštevati, da na pogonu potrebujete dovolj prostora, dokler ne opravite vzdrževanja na vozlišču."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Izjema za tip 2: Validatorji, ki uporabljajo poverilnice 0x02, ne vstopijo v redno pregledovanje, razen če (a) imajo več kot "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH ali (b) naslov za dvig izrecno pokliče partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5969,6 +6357,12 @@
     {
       "type": 0,
       "value": "Če ni tako, pojdite na naslednje vprašanje"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra dodaja EIP-7002. Če ima vaš validator že poverilnice tipa 1 ali tipa 2, lahko namesto tega pošljete klic exitValidator() na izvedbeni plasti z naslova za dvig – interakcija z BLS ključem ali odjemalcem validatorja ni potrebna."
     }
   ],
   "bxU6sX": [
@@ -6041,6 +6435,12 @@
       "value": "Izvršni račun"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine je visoko zmogljiv odjemalec konsenzne plasti Ethereum."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6069,6 +6469,28 @@
     {
       "type": 0,
       "value": "Ethereum za doseganje soglasja uporablja dokazilo o deležu."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "BLS poverilnice: Ko ni podan naslov za dvig, ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo poverilnice za dvig z "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": ", izpeljanim prek mnemoničnih besed v formatu "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". Od različice v1.3.1 naprej CLI zahteva naslov za dvig in teh ne more več ustvariti. Ta format ni združljiv z dvigi na oddajniški verigi in ga je treba posodobiti na poverilnice z Ethereum naslovom, da se omogočijo dvigi. Zagonska platforma ne sprejema več podatkov o pogodbi s poverilnicami tipa 0 in po nadgradnji Hegotá omrežje ne bo več ustvarjalo novih validatorjev tipa 0."
     }
   ],
   "cZHvCU": [
@@ -6327,6 +6749,32 @@
     {
       "type": 0,
       "value": "Naložite veljavno datoteko json."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Podvojeni pologi z istim javnim ključem iz datoteke s ključi bodo obravnavani kot dvojni polog. Če to stanje presega največje dejansko stanje vašega računa ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), presežek ne bo upoštevan pri vašem zastavljanju. Presežek se dvigne na poverilnice za dvig, ki jih validator že ima, in ne na naslov v tej datoteki. Če je obstoječi validator tipa 0, ostane presežek zaklenjen, dokler ni pretvorjen s sporočilom BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6625,6 +7073,18 @@
       "value": "Sinhronizacija vašega odjemalca za izvajanje lahko v najslabšem primeru traja nekaj dni."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "podpira dopolnitve / ročne delne dvige"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(podpira poverilnice tipa 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6641,6 +7101,12 @@
     {
       "type": 0,
       "value": "Več o virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Zgoraj vnesite veljaven naslov za dvig, da vidite ukaz. Brez njega ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo podatke o pogodbi tipa 0, ki jih zagonska platforma ne sprejema."
     }
   ],
   "g8+DBf": [
@@ -6697,6 +7163,20 @@
       "value": "Najnovejše primerjalne meritve Reth"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") je v razpravi. Še ni bil potrjen."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6713,6 +7193,12 @@
     {
       "type": 0,
       "value": "DA"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Naslov za dvig je obvezen. Brez njega Wagyu Key Gen in ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo poverilnice za dvig tipa 0 (BLS), ki jih zagonska platforma ne sprejema več za nove validatorje."
     }
   ],
   "gsuLMm": [
@@ -6915,26 +7401,10 @@
       "value": "Razumem, da je pomembno zagotoviti, da moj validator ostane povezan s spletom in posodobljen."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Ti se imenujejo tudi »delni dvigi« ali »plačila nagrade«, ker preostali "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " ostajajo zaklenjeni in zastavljeni."
+      "value": "Grandine je zgrajen v jeziku Rust in na voljo pod licenco GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7059,12 +7529,6 @@
       "value": "totalTxCount"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Za te validatorje ni bil nastavljen naslov za dvig. Zastavljena sredstva in nagrade bodo ostali zaklenjeni, dokler ne zagotovite poverilnic za dvig."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7099,6 +7563,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Uporabite "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " za sinhronizacijo testnega omrežja Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7303,20 +7781,6 @@
     {
       "type": 0,
       "value": "Čas za dokončanje"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Od nadgradnje Shanghai/Capella so bili dvigi omogočeni v oddajniški verigi, vključno z "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Ta predlog za izboljšavo Ethereuma omogoča samodejni odvzem nagrad v sloj za izvedbo in zagotavlja tudi način za izstopljene validatorje, da odklenejo svoje celotno stanje – plin ni potreben."
     }
   ],
   "kTt/ND": [
@@ -7597,6 +8061,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(podpira poverilnice tipa 2 in increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7651,7 +8121,7 @@
       "value": "Epoha za aktivacijo"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
       "value": "Uporabite "
@@ -7967,6 +8437,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Novo v nadgradnji Pectra: Naslov za dvig lahko pokliče partialWithdraw(amount), da potegne poljuben znesek iz validatorja tipa 2, ne da bi ga zapustil."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8185,28 +8661,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Ali je največje učinkovito stanje doseženo pri "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8241,6 +8695,44 @@
     {
       "type": 0,
       "value": "Nimbus shrambe ključev išče v mapah vaših validatorjev."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Za validatorje tipa 2 (0x02) se donosi nalagajo do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Presežek nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " je mogoče kadar koli ročno dvigniti in se bo izvedel samodejno, če preseže "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8309,6 +8801,28 @@
       "value": "Povzetek pologa"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Imate možnost dodati sredstva na vaš validatorski račun, dokler vaše stanje še ni doseglo največjega dejanskega stanja (\"največji EB\", znesek, ki lahko prispeva k vašemu zastavljanju). To lahko uporabite tudi za dopolnitev, če je vaš validatorski račun blizu stanja za izključitev, ki znaša "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8319,28 +8833,6 @@
     {
       "type": 0,
       "value": "Zastavite dodatna sredstva"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Poverilnice BLS: orodje CLI za polog bi ustvarilo poverilnice za dvig z "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": ", izpeljanim prek mnemoničnih fraz v formatu "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Ta format ni združljiv z dvigi oddajniške verige in ga je treba posodobiti na poverilnice z naslovom Ethereum, da se omogočijo dvigi."
     }
   ],
   "qA/iot": [
@@ -8581,24 +9073,16 @@
       "value": "Pozvani boste, da s svojo denarnico podpišete sporočilo. Obdelava izstopov ni takojšnja, zato upoštevajte, da lahko traja nekaj dni, preden bo proces zaključen."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Razumem, da če pri začetnem pologu ne navedem naslova za dvig, so moja sredstva zaklenjena in za dvig svojih sredstev "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " potrebujem svojo mnemonično frazo."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Tveganja programske opreme"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Vnesite naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali obkljukati »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pogodbi tipa 0, ki jih zagonska platforma ne sprejema."
     }
   ],
   "rswUPu": [
@@ -8673,20 +9157,6 @@
       "value": "Odjemalec za soglasje, ki je močno osredotočen na hitrost in varnost. Razvilo ga je podjetje Sigma Prime, ki se ukvarja z informacijsko varnostjo in inženiringom programske opremo, skupaj z ustanovo Ethereum Foundation, podjetjem ConsenSys in zasebnimi posamezniki pa so financirali odjemalec Lighthouse."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "V nasprotnem primeru pošljem "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " sporočilo, podpisano z mojimi ključi za dvig BLS, da posodobim svoje poverilnice za dvig."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8699,10 +9169,92 @@
       "value": "CPE in RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validator uporablja"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatorjev uporablja"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " poverilnice za dvig tipa 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Namesto nove vrste transakcije, ki se uporablja za vlagatelje, da ročno zahtevajo dvige, se na računih vsakih nekaj dni samodejno preveri primerno presežno stanje. Vsi validatorji se preverjajo v neskončni zanki in vse razpoložljive nagrade ali izstopna sredstva se samodejno »potisnejo« na predvideni račun za dvig."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Največji EB za kateri koli račun s poverilnicami za dvig tipa 0 (BLS) ali tipa 1 (redni dvigi) je "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Ti računi nimajo koristi od stanj nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", vendar jih je mogoče nadgraditi v račun tipa 2 za nalaganje donosov, da podpirajo povečan največji EB v višini "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8741,6 +9293,28 @@
     {
       "type": 0,
       "value": "Kontrolni seznam"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Stanje nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bo samodejno zastavljeno, kar zahteva obdelavo v čakalni vrsti za aktivacijo in zamik."
     }
   ],
   "sraQ3P": [
@@ -8953,86 +9527,6 @@
       "value": " omrežju."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Poverilnice za izvršitev: Če želite dvigniti na naslov svoje denarnice za izvršitev, lahko nastavite »naslov za dvig eth1« z uporabo "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": ", ko izvajate CLI pologa. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Do obdelave "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " pride, ko ima aktivni validator največje učinkovito stanje "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", skupno stanje pa nad "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". En sam validator ne more prejemati nagrad za presežek stanja nad "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", zato se bo pri teh računih samodejno izvršil dvig vsakega dodatnega stanja na njihov naslov Ethereuma."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9079,6 +9573,28 @@
       "value": "Več o nadgradnji validatorja s poverilnicami tipa 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Validatorji tipa 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") nimajo naslova za dvig, zato jih tukaj ni mogoče najti. Najprej "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9097,16 +9613,28 @@
       "value": "Postanite validator z odjemalcem Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Izvedbene poverilnice: Če želite dvigniti na naslov vaše izvedbene denarnice, lahko nastavite »eth1 naslov za dvig« z uporabo "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " pri zagonu CLI za polog. To je obvezno za nove validatorje. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Ethereumov odjemalec za izvajanje Nethermind, zgrajen na .NET, omogoča vrhunsko zmogljivost pri sinhronizaciji in obdelavi blokov na vrhu verige."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testiranje na omrežju Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9215,10 +9743,22 @@
       "value": "To se zgodi 256 epoh po izhodni epohi, ki traja približno 27,3 ure."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Dokumentacija za Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Zaženite naslednji ukaz za zagon aplikacije"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testiranje na omrežju Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9267,10 +9807,52 @@
       "value": "Več o dokazu o deležu"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Ti pologi ne vključujejo naslova za dvig in jih ni mogoče uporabiti. Pojdite nazaj in naložite podatke o pogodbi, ustvarjene z naslovom za dvig."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Zaženite naslednji ukaz:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Uporabite "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " za sinhronizacijo testnega omrežja Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Validatorji tipa 0 nimajo naslova za dvig. Ne morejo uporabljati delnih dvigov, konsolidacije ali izhodov, sproženih iz denarnice. Prav tako ne morejo registrirati post-kvantnega ključa v okviru "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", načrtovanega za nadgradnjo Hegotá, ki sprejema samo validatorje tipa 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Pretvorba v tip 1 in nato nadgradnja v tip 2 je toplo priporočljiva za največjo zaščito in kvantno pripravljenost."
     }
   ],
   "wtTeex": [
@@ -9339,6 +9921,26 @@
     {
       "type": 0,
       "value": "Ali je validator zaključil postopek izstopa?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Vodili vas bomo skozi nastavitev naslova za dvig za vaš validator, ko boste ustvarili njegove ključe. Naslov za dvig je obvezen: prejema vaše nagrade in dvige ter ga po nastavitvi ni mogoče spremeniti."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Ali pa sem za obstoječi validator tipa 0 poslal sporočilo "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", podpisano z mojimi BLS ključi za dvig, da posodobim svoje poverilnice za dvig."
     }
   ],
   "xMOzv2": [
@@ -9423,6 +10025,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " je 32-bajtno polje, povezano z vsakim validatorjem, ki se prvotno nastavi med pologom, za preverjanje cilja veljavnih dvigov. Obstajajo tri vrste poverilnic za dvig: BLS poverilnice (tip 0 ali "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), izvedbene (Ethereum naslov) poverilnice (tip 1 ali "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") in poverilnice za nalaganje donosov (tip 2 ali "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9449,6 +10085,44 @@
     {
       "type": 0,
       "value": "Besu je napisan v jeziku Java in izdan pod licenco Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Ali je dejansko stanje validatorja doseglo maksimum? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " za tip 1; do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " za tip 2)"
     }
   ],
   "xrCRnH": [
@@ -9587,6 +10261,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Konfigurirajte Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9609,6 +10289,12 @@
     {
       "type": 0,
       "value": "Vaše stare poverilnice za dvig BLS"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtrirajte vaše validatorje po indeksu ali javnem ključu"
     }
   ],
   "z63I56": [
@@ -9749,32 +10435,6 @@
     {
       "type": 0,
       "value": ". To je zdaj nov nabor metod JSON RPC, ki se lahko uporabljajo za komunikacijo med obema slojema odjemalca."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Podvojeni pologi z istim javnim ključem datoteke s ključi bodo obravnavani kot dvojni polog. Če to stanje preseže največje učinkovito stanje vašega računa ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), presežek ne bo upoštevan pri vašem deležu. Ob predpostavki, da je bil nastavljen naslov za izplačilo, bodo ta sredstva samodejno prerazporejena, ko bo račun aktiviran. Če naslov za izplačilo ni bil naveden, bodo sredstva ostala zaklenjena, dokler naslov za izplačilo ne bo zagotovljen."
     }
   ]
 }

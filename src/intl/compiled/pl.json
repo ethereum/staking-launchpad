@@ -53,6 +53,12 @@
       "value": "przenieś środki do"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Dowiedz się więcej na Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Czas pracy walidatora"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Rozumiem, że nie będzie można wypłacić środków, jeśli zgubię frazę mnemoniczną."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Poczekaj na aktywację"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Typ 0 jest wycofywany. Po aktualizacji sieci Hegotá depozyty, które utworzyłyby nowego walidatora typu 0, są pomijane, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zostaje bezpowrotnie utracony ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Istniejący walidatorzy typu 0 nadal działają, ale zdecydowanie zaleca się konwersję na Typ 1, a następnie aktualizację do Typu 2, w celu zapewnienia maksymalnej ochrony i gotowości na komputery kwantowe. Propozycja wycofania pozostałych walidatorów typu 0 w przyszłej aktualizacji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") jest w trakcie dyskusji. Nie została ona potwierdzona."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Polski"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Środki zablokowane w łańcuchu śledzącym do momentu dostarczenia adresu wykonawczego do wycofania środków"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Ten walidator powinien pozostać online, dopóki nie zostanie osiągnięta epoka wyjścia."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "W niekończącej się pętli każde konto walidatora jest stale oceniane pod kątem kwalifikujących się wypłat ETH (których istnieją dwa typy, więcej informacji poniżej). Walidatory są przetwarzane według numeru indeksu, zaczynając od 0, przy czym każdy kolejny proponujący rozpoczyna tam, gdzie skończył ostatni."
+      "value": "Zostań walidatorem z Grandine"
     }
   ],
   "/OAba6": [
@@ -217,6 +241,40 @@
     {
       "type": 0,
       "value": "Upewnij się, że masz kontrolę nad tym adresem, ponieważ nie można go zmienić. Podawanie konta z centrali nie jest zalecane. Zdecydowanie zaleca się „zimne” przechowywanie."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " używa typu poświadczeń do wycofywania środków, którego Launchpad nie obsługuje. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " z poświadczeniami do wycofywania środków typu 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") lub typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -609,6 +667,44 @@
       "value": "Jeśli nie podasz adresu klientowi, nie otrzymasz opłat transakcyjnych, gdy walidator zaproponuje bloki."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Są one również nazywane „częściowymi wypłatami” lub „wypłatami nagród”, ponieważ pozostałe saldo pozostaje zablokowane i postawione ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " dla Typu 1, zmienne do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " dla Typu 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -681,6 +777,36 @@
       "value": "Żądania konsolidacji trafiają do osobnej kolejki z niewielką opłatą, pokazaną jako kwota wysłania transakcji. Opłata jest minimalna, gdy kolejka jest krótka, z dodanym małym buforem, aby zapobiec odrzuceniom z powodu nagłych skoków aktywności."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Uwaga: Saldo powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " tymczasowo zniknie z salda pokazanego powyżej, podczas gdy będzie przetwarzane w kolejce aktywacyjnej. Zobacz "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": ", aby uzyskać szczegóły."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -703,20 +829,6 @@
     {
       "type": 0,
       "value": "Przenieść i opuść walidatora"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Jeśli adres do wycofania środków nie jest ustawiony w momencie wpłaty, Twoje środki będą zablokowane, dopóki nie zostanie on podany. Twoje domyślne klucze do wycofania środków mogą zostać wygenerowane z Twojej mnemoniki, aby uwierzytelnić jednorazową zmianę w celu dodania adresu do wycofania środków. Pamiętaj, aby "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Wiersz polecenia z flagami"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Masz możliwość dodania środków do swojego konta walidatora, o ile Twoje saldo nie osiągnęło już maksymalnego efektywnego salda („maksymalne EB”, kwota zdolna do wniesienia wkładu do Twoich funduszy). Możesz również użyć tej opcji, aby doładować konto, jeśli saldo konta walidatora jest bliskie saldu wyrzucenia "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Ta terminologia aktualizuje tylko konwencje nazewnictwa; nie zmienia to celów ani harmonogramu Ethereum."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", zaplanowany dla aktualizacji sieci Hegotá, zatrzymuje tworzenie nowych walidatorów typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po aktualizacji sieć pomija każdy depozyt, który utworzyłby nowego walidatora typu 0, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pozostaje w kontrakcie depozytowym bez zwrotu. Obejmuje to depozyty dokonane przed aktualizacją, które wciąż czekają w kolejce depozytów w momencie jej aktywacji. Launchpad już odrzuca dane depozytu z poświadczeniami typu 0. Jeśli masz dane depozytu wygenerowane bez adresu do wycofywania środków, na przykład przez starszą wersję narzędzia, nie używaj ich: wygeneruj nowe dane depozytu z adresem do wycofywania środków."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " co 70 dni."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Typ 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Sekcja 2 - Podczas konfiguracji"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Dodaj adres do wycofywania środków za pomocą przewodnika BTEC"
     }
   ],
   "3zCA2i": [
@@ -1171,20 +1299,6 @@
     {
       "type": 0,
       "value": "Dlaczego skala przesuwna? Nie będziemy tutaj wchodzić w szczegóły, ale podstawowa intencja jest taka, że musi istnieć minimalna liczba walidatorów (a co za tym idzie, minimalna ilość ETH w stakach), aby sieć funkcjonowała prawidłowo. Tak więc, aby zachęcić więcej walidatorów do przyłączenia się, ważne jest, aby stopa procentowa pozostała wysoka, dopóki ta minimalna liczba nie zostanie osiągnięta."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Przygotowując się do dokonania wpłaty i aktywowania nowego walidatora, można (i należy) podać adres do wycofywania środków przy początkowej wpłacie. Odbywa się to w chwili generowania klucza, a następnie jest on uwzględniany w pliku json danych wpłaty "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": " przesyłanym z transakcją wpłaty ETH."
     }
   ],
   "4hb+GK": [
@@ -1393,44 +1507,6 @@
       "value": "Aktywne online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Maksymalne EB dla dowolnego konta z poświadczeniami wycofania środków Typu 0 (BLS) lub Typu 1 (regularne wycofania) wynosi "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Te konta nie odnoszą korzyści z salda powyżej "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", ale mogą być uaktualnione do konta składanego Typu 2, aby obsłużyć zwiększone maksymalne EF "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1461,6 +1537,12 @@
       "value": "Możesz zwiększyć efektywne saldo tego walidatora poprzez dofinansowanie"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Dokumentacja Besu na Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1485,44 +1567,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Użyj "
+      "value": "Wprowadź "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": ", aby zsynchronizować sieć testową Hoodi."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " to 32-bajtowe pole związane z każdym walidatorem, początkowo ustawione podczas wpłaty, do weryfikacji miejsca przeznaczenia prawidłowych wycofań środków. Obecnie istnieją dwa rodzaje danych uwierzytelniających dla wycofywania środków: dane uwierzytelniające BLS (Typ 0 lub "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") oraz dane uwierzytelniające wykonywania (adres Ethereum) (Typ 1 lub "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " jako adres do wycofywania środków, gdy aplikacja o to poprosi. Może być konieczne zaznaczenie opcji „Zaawansowane”, aby zobaczyć to pole. Nie zostawiaj go pustego: Wagyu Key Gen wygenerowałby dane depozytu typu 0, których Launchpad nie akceptuje."
     }
   ],
   "6z/+77": [
@@ -1591,6 +1647,12 @@
     {
       "type": 0,
       "value": "W zależności od metody generowania kluczy:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Wyświetl szczegóły walidatora i kolejki na Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1787,6 +1849,36 @@
       "value": "Nie wyłączaj walidatora do chwili osiągnięcia tej epoki."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = „Typ 2” = Konto składkowe = Saldo może wzrosnąć powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1875,6 +1967,36 @@
       "value": "Ze względów bezpieczeństwa zalecamy odłączenie się od Internetu w celu wykonania tego kroku."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Dane depozytu wygenerowane bez adresu do wycofywania środków używają poświadczeń typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po aktualizacji sieci Hegotá depozyty, które utworzyłyby nowego walidatora typu 0, są pomijane, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zostaje bezpowrotnie utracony, dlatego Launchpad nie akceptuje tych plików. Pamiętaj, aby "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1887,6 +2009,12 @@
     {
       "type": 0,
       "value": " ETH?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Gotowość postkwantowa dla stakerów"
     }
   ],
   "9JktQX": [
@@ -1997,6 +2125,12 @@
     {
       "type": 0,
       "value": "Interfejs API mechanizmu"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Środki zablokowane w Beacon Chain do momentu podania adresu do wycofywania środków w warstwie wykonawczej. Nowi walidatorzy typu 0 nie mogą być tworzeni po aktualizacji Hegotá."
     }
   ],
   "9uOFF3": [
@@ -2123,12 +2257,6 @@
       "value": "W szczególności, gdy uruchamiasz klienta walidatora Lighthouse, możesz wskazać go w katalogu z magazynami kluczy, a zaimportuje je i interaktywnie poprosi o hasło(a). Jeśli nie podasz hasła, lighthouse poprosi o nie ponownie przy każdym uruchomieniu."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Jeśli nie podasz adresu do wycofywania środków przed wpłatą, konieczne będzie wykonanie dodatkowego kroku w celu zaktualizowania kluczy i umożliwienia wycofywania środków."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2145,6 +2273,12 @@
     {
       "type": 0,
       "value": "Dokonaj wpłaty na rzecz walidatora"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Dokumentacja instalacji Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2381,28 @@
       "value": "Efektywne saldo"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Jeśli przygotowujesz się do złożenia depozytu w celu aktywacji nowego walidatora, musisz podać adres do wycofywania środków przy początkowym depozycie. Robi się to w momencie generowania kluczy, a następnie jest to dołączane do pliku json z danymi depozytu "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": ", który jest przesyłany wraz z transakcją depozytu ETH. Dane depozytu bez adresu do wycofywania środków używają poświadczeń typu 0, których Launchpad już nie akceptuje. Po aktualizacji sieci Hegotá sieć pomija depozyty, które utworzyłyby nowego walidatora typu 0, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zostaje bezpowrotnie utracony."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2487,28 @@
     {
       "type": 0,
       "value": "Potwierdzam zapoznanie się z listą kontrolną i zrozumienie sposobu działania wypłat."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Podobnie istnieje również "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", która ogranicza, jak szybko walidatorzy mogą "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " sieć. Wynika to ze względów bezpieczeństwa. Kolejka wyjścia zapobiega potencjalnemu wykorzystaniu dużych części ETH w ataku, a następnie szybkiemu opuszczeniu sieci w tym samym czasie."
     }
   ],
   "CT+gEC": [
@@ -2529,6 +2707,12 @@
       "value": "Klienci wspierają Prometheus i Grafana, aby pomóc Ci wizualizować ważne dane w czasie rzeczywistym dotyczące Twojego walidatora."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Wygeneruj nowe dane depozytu"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2623,20 +2807,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Użyj "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": ", aby zsynchronizować sieć testową Hoodi."
     }
   ],
   "EPCHZV": [
@@ -2889,6 +3059,12 @@
       "value": "Warunki usługi"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2945,12 +3121,6 @@
     {
       "type": 0,
       "value": "Jak surowe są kary za bycie offline?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Nie jest możliwe ręczne żądanie wypłaty określonych kwot ETH"
     }
   ],
   "GUDhpC": [
@@ -3043,6 +3213,52 @@
       "value": "Dodanie środków do walidatora, który nie osiągnął jeszcze swojego maksymalnego efektywnego salda, może zwiększyć nagrody i kary."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Istniejący walidatorzy typu 0 nadal działają, a doładowania dla nich są nadal przetwarzane. Zdecydowanie zaleca się konwersję na Typ 1 za pomocą wiadomości "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", a następnie aktualizację do Typu 2, w celu zapewnienia maksymalnej ochrony i gotowości na komputery kwantowe. Rejestracja kluczy postkwantowych ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") akceptuje tylko walidatorów typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "), a propozycja wycofania pozostałych walidatorów typu 0 w przyszłej aktualizacji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") jest w trakcie dyskusji. Nie została ona potwierdzona. Zobacz "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": ", aby dowiedzieć się więcej o gotowości postkwantowej."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3059,12 +3275,6 @@
     {
       "type": 0,
       "value": "Skonfiguruj swojego klienta wykonania"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Ustawienie adresu do wycofywania środków jest uważane za najlepszą praktykę bezpieczeństwa. Jeśli nie zostanie podany teraz, wpłacone środki pozostaną zablokowane w łańcuchu śledzącym do chwili podania adresu. Odblokowanie będzie wymagało podpisania komunikatu kluczami do wycofywania środków, wygenerowanymi z frazy ziarna mnemoniki (dlatego należy ją chronić)."
     }
   ],
   "HXvZ2L": [
@@ -3301,6 +3511,28 @@
     {
       "type": 0,
       "value": "Wypłaty push z łańcucha śledzącego jako operacje"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Dla walidatorów typu 1 (0x01) każde saldo > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " jest kolejkowane do przesłania na adres do wycofywania środków."
     }
   ],
   "IwrKbS": [
@@ -3601,6 +3833,12 @@
       "value": "połącz"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Wyjścia wyzwalane przez EL i częściowe wypłaty"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3615,6 +3853,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Ten adres nie przechodzi weryfikacji sumy kontrolnej, co zazwyczaj oznacza literówkę. Sprawdź go lub skopiuj ponownie ze swojego portfela."
     }
   ],
   "KgJB0t": [
@@ -3749,6 +3993,60 @@
       "value": "Dziękujemy za wsparcie sieci Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Począwszy od aktualizacji Shanghai/Capella (marzec 2023) i Pectra (maj 2025), wypłaty zostały włączone w Beacon Chain, wraz z włączeniem "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " i "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". W przypadku walidatorów typu 1 (0x01) nagrody powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " są automatycznie wypłacane do warstwy wykonawczej. Walidatorzy typu 2 (0x02) wprowadzeni przez Pectra automatycznie kapitalizują nagrody do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Oba typy obsługują pełne wypłaty dla walidatorów, którzy wyszli — nie jest wymagany gaz."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3879,12 +4177,6 @@
       "value": "Graficzny interfejs użytkownika Wagyu Key Gen GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Dokumentacja Geth na Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3907,6 +4199,20 @@
     {
       "type": 0,
       "value": "Transakcja nieudana"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Rozumiem, że muszę ustawić adres do wycofywania środków, który kontroluję, podczas generowania moich kluczy, i że "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " on zostać później zmieniony."
     }
   ],
   "Mlc7Vr": [
@@ -4069,6 +4375,16 @@
       "value": "Sieć główna"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " miesza typy poświadczeń do wycofywania środków. Prześlij plik, w którym każdy walidator używa tego samego typu, wygenerowany przez pojedyncze uruchomienie narzędzia depozytowego."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4123,6 +4439,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "W niekończącej się pętli każde konto walidatora jest stale oceniane pod kątem kwalifikujących się wypłat ETH (częściowych i pełnych wypłat, więcej na ten temat poniżej). Walidatorzy są przetwarzani w kolejności według numeru indeksu, początkowo zaczynając od 0, a każdy kolejny proponujący zaczyna tam, gdzie skończył poprzedni."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4153,6 +4475,20 @@
     {
       "type": 0,
       "value": "Sharding"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Dane depozytu wygenerowane bez adresu do wycofywania środków używają poświadczeń typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), których Launchpad już nie akceptuje dla nowych walidatorów. Po aktualizacji sieci Hegotá te depozyty są pomijane, a środki zostają bezpowrotnie utracone."
     }
   ],
   "O4kYrf": [
@@ -4293,44 +4629,6 @@
     {
       "type": 0,
       "value": " walidatorów"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Podobnie istnieje także "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", która ogranicza sposób szybkiego "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " walidatorów z sieci. Wynika to ze względów bezpieczeństwa. Ponieważ każdy walidator jest ograniczony do maks. efektywnego salda "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", co zapobiega potencjalnemu wykorzystaniu dużych ilości ETH do ataku, a następnie szybkiego i jednoczesnego wyjścia z sieci."
     }
   ],
   "P+nziG": [
@@ -4485,10 +4783,58 @@
       "value": "schowek"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " używa poświadczeń do wycofywania środków typu 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), których Launchpad już nie akceptuje dla nowych walidatorów. Po aktualizacji sieci Hegotá sieć pomija te depozyty, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zostaje bezpowrotnie utracony. Obejmuje to depozyty dla nowych walidatorów, które wciąż znajdują się w kolejce oczekujących depozytów w momencie aktywacji aktualizacji. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " z adresem do wycofywania środków, aby utworzyć konto typu 1 lub typu 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Sieć Ethereum powstała 30 czerwca 2015 roku. Z biegiem czasu jej rozmiar rośnie, a wprowadzenie Dankshardingu zwiększy również wymagania dotyczące wielkości pamięci masowej, pamięci operacyjnej i przepustowości."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Wprowadź adres do wycofywania środków podczas generowania kluczy. Obecne wersje nadal pozwalają na pozostawienie go pustego, co generuje dane depozytu typu 0. Może być konieczne zaznaczenie opcji „Zaawansowane” podczas konfiguracji, aby zobaczyć to pole."
     }
   ],
   "QKFeMq": [
@@ -4591,6 +4937,12 @@
       "value": "Transakcja odrzucona"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Więcej o Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4665,22 +5017,10 @@
       "value": "Docelowy walidator nie jest powiązany z Twoim bieżącym portfelem!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Przeprowadzimy Cię przez proces ustawiania adresu do wycofania środków dla Twojego walidatora. Jest to uważane za najlepszą praktykę i zdecydowanie zalecane ze względów bezpieczeństwa i ochrony."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Regularne wypłaty"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Dokumentacja Besu na Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4733,12 +5073,6 @@
       "value": "."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Dodając środki do konta, które nie osiągnęło jeszcze maksymalnego EB, możesz zwiększyć efektywne saldo stakowania swojego walidatora, które jest używane do obliczania zarówno nagród, jak i kar. Twoje efektywne saldo jest określane na podstawie rzeczywistego salda i zwiększane/zmniejszane w całkowitych jednostkach."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4763,16 +5097,10 @@
       "value": "Wykonaj właśnie pobrany plik."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Nowe saldo"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Należy zauważyć, że jeśli użytkownik ma poświadczenia do wycofywania środków "
+      "value": "Zauważ, że gdy użytkownik ma poświadczenia do wycofywania środków "
     },
     {
       "type": 1,
@@ -4780,7 +5108,21 @@
     },
     {
       "type": 0,
-      "value": " i nadał komunikat dobrowolnego wyjścia, żadne dalsze działania nie są wymagane do chwili zakończenia przetwarzania."
+      "value": " lub "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " i rozgłosił dobrowolne wyjście, nie są wymagane żadne dalsze działania, dopóki przetwarzanie nie zostanie zakończone."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Nowe saldo"
     }
   ],
   "SaR1pU": [
@@ -4925,6 +5267,12 @@
     {
       "type": 0,
       "value": "Od czasu połączenia terminy „Eth1” i „Eth2” wyszły z użycia. Po przejściu do zastosowania dowodu stawki, co udało się dzięki połączeniu, nie ma już dwóch odrębnych sieci Ethereum; jest tylko Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Dowiedz się więcej"
     }
   ],
   "TfNuWP": [
@@ -5151,6 +5499,12 @@
       "value": "Rekomendowane"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "nie może"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5307,6 +5661,12 @@
       "value": "Angielski"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine to wysokowydajny klient warstwy konsensusu Ethereum zbudowany w języku Rust, zaprojektowany z silnym naciskiem na szybkość i bezpieczeństwo. Jego architektura zorientowana na wydajność sprawia, że jest on dobrze przystosowany dla szerokiego grona użytkowników — od dużych operatorów instytucjonalnych po indywidualnych stakerów domowych działających na maszynach o ograniczonych zasobach."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5451,6 +5811,12 @@
     {
       "type": 0,
       "value": "~25 minut"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Co zmienia się dla walidatorów typu 0 w aktualizacji Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5599,16 +5965,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Po aktualizacji to oprogramowanie będzie wymagało podania adresu do wycofywania środków podczas generowania klucza. W międzyczasie w celu wprowadzenia adresu do wycofywania środków może być konieczne sprawdzenie opcji „Zaawansowane” podczas konfiguracji."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5711,6 +6067,12 @@
       "value": "Uwaga: czas RTC (zegar czasu rzeczywistego) może być ustawiony na lokalną strefę czasową zamiast UTC, szczególnie w maszynie wirtualnej, która ma skonfigurowany zegar w systemie Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Dokumentacja Geth na Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5737,6 +6099,18 @@
     {
       "type": 0,
       "value": "Dlaczego trzeba czekać?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Maksymalne efektywne saldo / konsolidacje"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Dodając środki do konta, które nie osiągnęło jeszcze maksymalnego efektywnego salda (EB), możesz zwiększyć efektywne saldo stawki swojego walidatora, które jest używane do obliczania zarówno nagród, jak i kar. Twoje efektywne saldo jest określane na podstawie rzeczywistego salda i rośnie/maleje w pełnych jednostkach całkowitych."
     }
   ],
   "ZsXdlw": [
@@ -5919,6 +6293,20 @@
       "value": "Pamiętaj, aby uwzględnić wystarczającą ilość miejsca na dysku, dopóki nie uruchomisz konserwacji w węźle."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Wyjątek dla Typu 2: Walidatorzy używający poświadczeń 0x02 nie biorą udziału w okresowym omiataniu, chyba że (a) posiadają więcej niż "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH lub (b) adres do wycofywania środków jawnie wywoła partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5969,6 +6357,12 @@
     {
       "type": 0,
       "value": "Jeśli nie, przejdź do następnego pytania"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra dodaje EIP-7002. Jeśli twój walidator ma już poświadczenia Typu 1 lub Typu 2, możesz zamiast tego wysłać wywołanie exitValidator() w warstwie wykonawczej z adresu do wycofywania środków — nie jest wymagany klucz BLS ani interakcja z klientem walidatora."
     }
   ],
   "bxU6sX": [
@@ -6041,6 +6435,12 @@
       "value": "Konto wykonania"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine to wysokowydajny klient warstwy konsensusu Ethereum."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6069,6 +6469,28 @@
     {
       "type": 0,
       "value": "Ethereum wykorzystuje dowód stawki, aby osiągnąć konsensus."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Poświadczenia BLS: Gdy nie podano adresu do wycofywania środków, ethstaker-deposit-cli w wersji 1.3.0 i starszych generuje poświadczenia do wycofywania środków z "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " wyprowadzonym przez mnemoniki w formacie "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". Począwszy od wersji 1.3.1, CLI wymaga adresu do wycofywania środków i nie może już ich tworzyć. Ten format nie jest kompatybilny z wypłatami w Beacon Chain i musi zostać zaktualizowany do poświadczeń adresu Ethereum, aby umożliwić wypłaty. Launchpad nie akceptuje już danych depozytu z poświadczeniami Typu 0, a po aktualizacji Hegotá sieć nie będzie już tworzyć nowych walidatorów Typu 0."
     }
   ],
   "cZHvCU": [
@@ -6319,6 +6741,32 @@
     {
       "type": 0,
       "value": "Prześlij prawidłowy plik json."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Zduplikowane depozyty z tym samym kluczem publicznym pliku klucza będą traktowane jako podwójny depozyt. Jeśli to saldo przekroczy maksymalne efektywne saldo twojego konta ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), nadwyżka nie zostanie wliczona do twojej stawki. Nadwyżka jest wypłacana na poświadczenia do wycofywania środków, które walidator już posiada, a nie na adres w tym pliku. Jeśli istniejący walidator to Typ 0, nadwyżka pozostaje zablokowana, dopóki nie zostanie przekonwertowana za pomocą wiadomości BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6617,6 +7065,18 @@
       "value": "Synchronizacja klienta wykonania może potrwać w najgorszym przypadku kilka dni."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "obsługuje doładowania / ręczne częściowe wypłaty"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(obsługuje poświadczenia Typu 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6633,6 +7093,12 @@
     {
       "type": 0,
       "value": "Więcej na temat wirtualnego środowiska"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Wprowadź powyżej prawidłowy adres do wycofywania środków, aby zobaczyć polecenie. Bez niego ethstaker-deposit-cli w wersji 1.3.0 i starszych generuje dane depozytu Typu 0, których Launchpad nie akceptuje."
     }
   ],
   "g8+DBf": [
@@ -6689,6 +7155,20 @@
       "value": "Najnowsze benchmarki Reth"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Propozycja wycofania pozostałych walidatorów Typu 0 w przyszłej aktualizacji ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") jest w trakcie dyskusji. Nie została ona potwierdzona."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6705,6 +7185,12 @@
     {
       "type": 0,
       "value": "TAK"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Adres do wycofywania środków jest wymagany. Bez niego Wagyu Key Gen i ethstaker-deposit-cli w wersji 1.3.0 i starszych generują poświadczenia do wycofywania środków Typu 0 (BLS), których Launchpad nie akceptuje już dla nowych walidatorów."
     }
   ],
   "gsuLMm": [
@@ -6907,26 +7393,10 @@
       "value": "Rozumiem, że ważne jest, aby mój walidator był online i aktualizowany."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Są one określane także jako „wypłaty częściowe” lub „płatności z tytułu nagród”, podczas gdy pozostałe "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " ETH pozostaje zablokowane i w stakingu."
+      "value": "Grandine jest zbudowany w języku Rust i oferowany na licencji GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7051,12 +7521,6 @@
       "value": "totalTxCount"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Adres do wycofywania środków nie został ustawiony dla tych walidatorów. Środki w stakingu i nagrody pozostaną zablokowane do chwili podania poświadczeń do wycofywania środków."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7091,6 +7555,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Użyj "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": ", aby zsynchronizować sieć testową Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7295,20 +7773,6 @@
     {
       "type": 0,
       "value": "Czas ukończenia"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Z chwilą uaktualnienia Shanghai/Capella włączono wypłaty w łańcuchu śledzącym, z włączeniem "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Ta propozycja ulepszenia Ethereum umożliwia automatyczne wypłacanie nagród do warstwy wykonania, a także umożliwia wychodzącym walidatorom odblokowanie całości salda — nie potrzeba gazu."
     }
   ],
   "kTt/ND": [
@@ -7585,6 +8049,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(obsługuje poświadczenia Typu 2 i increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7639,7 +8109,7 @@
       "value": "Epoka aktywacji"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
       "value": "Użyj "
@@ -7951,6 +8421,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Nowość w Pectra: Adres do wycofywania środków może wywołać partialWithdraw(amount), aby pobrać niestandardową kwotę z walidatora Typu 2 bez wychodzenia."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8169,28 +8645,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Czy efektywne saldo jest maksymalne przy "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8225,6 +8679,44 @@
     {
       "type": 0,
       "value": "Nimbus szuka magazynów kluczy w twoim folderze walidatorów."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Dla walidatorów Typu 2 (0x02) saldo jest składkowe do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Nadwyżkę powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " można wypłacić ręcznie w dowolnym momencie, a wypłata nastąpi automatycznie, jeśli przekroczy "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8293,6 +8785,28 @@
       "value": "Podsumowanie wpłaty"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Masz opcję dodania środków do swojego konta walidatora, o ile twoje saldo nie osiągnęło jeszcze maksymalnego efektywnego salda („max EB”, kwota mogąca przyczynić się do twojej stawki). Możesz również użyć tego do doładowania, jeśli twoje konto walidatora jest bliskie salda wyrzucenia wynoszącego "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8303,28 +8817,6 @@
     {
       "type": 0,
       "value": "Stakuj dodatkowe środki"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Poświadczenia BLS: domyślnie CLI wpłaty generowałoby poświadczenia wycofania środków z "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " uzyskanym za pomocą mnemoniki w formacie "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Ten format nie jest kompatybilny z wycofaniem środków łańcucha śledzącego i musi zostać zaktualizowany do poświadczeń adresu Ethereum, aby umożliwić wypłaty."
     }
   ],
   "qA/iot": [
@@ -8569,24 +9061,16 @@
       "value": "Zostaniesz poproszony o podpisanie komunikatu za pomocą swojego portfela. Przetwarzanie wyjść nie jest natychmiastowe, więc uwzględnij do kilku dni przed zakończeniem."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Rozumiem, że niepodanie adresu do wycofania środków przy mojej początkowej wpłacie spowoduje zablokowanie środków, a "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " na wypłatę moich środków wymaga użycia mojej mnemoniki."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Ryzyko związane z oprogramowaniem"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Wprowadź adres do wycofywania środków, gdy aplikacja o to poprosi. Może być konieczne zaznaczenie opcji „Zaawansowane”, aby zobaczyć to pole. Nie zostawiaj go pustego: Wagyu Key Gen wygenerowałby dane depozytu Typu 0, których Launchpad nie akceptuje."
     }
   ],
   "rswUPu": [
@@ -8661,20 +9145,6 @@
       "value": "Klient konsensusu z dużym naciskiem na szybkość i bezpieczeństwo. Zbudowany przez Sigma Prime, firmę zajmującą się bezpieczeństwem informacji i inżynierią oprogramowania, która sfinansowała Lighthouse wraz z Fundacją Ethereum, Consensys i osobami prywatnymi."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Jeśli nie, przesyłam komunikat "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " podpisany moimi kluczami do wycofania środków BLS, aby zaktualizować poświadczenia do wycofywania środków."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8687,10 +9157,92 @@
       "value": "Procesory CPU i RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " walidator używa"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " walidatorów używa"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " poświadczeń do wycofywania środków Typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Zamiast używania nowego typu transakcji do ręcznego żądania wypłat przez stakerów, konta są automatycznie sprawdzane pod kątem kwalifikującego się nadmiarowego salda co kilka dni. Wszyscy walidatorzy są sprawdzani w ciągłej pętli, a dostępne nagrody lub wycofywane środki są automatycznie „wypychane” na podane konto do wycofywania środków."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Maksymalne efektywne saldo (max EB) dla dowolnego konta z poświadczeniami do wycofywania środków Typu 0 (BLS) lub Typu 1 (zwykłe wypłaty) wynosi "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Te konta nie czerpią korzyści z sald powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", ale mogą zostać zaktualizowane do konta składkowego Typu 2, aby obsługiwać zwiększone max EB w wysokości "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8729,6 +9281,28 @@
     {
       "type": 0,
       "value": "Lista kontrolna"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Saldo powyżej "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zostanie automatycznie postawione, co wymaga przetworzenia kolejki aktywacji i opóźnienia."
     }
   ],
   "sraQ3P": [
@@ -8941,86 +9515,6 @@
       "value": " do sieci."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Poświadczenia wykonawcze: jeśli chcesz wypłacić środki na adres portfela wykonawczego, możesz ustawić „adres do wycofania eth1” za pomocą "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " podczas wykonywania wpłaty CLI. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Operacja "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " jest przetwarzana, gdy aktywny walidator ma maksymalne efektywne saldo "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", i całkowite saldo powyżej "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Pojedynczy walidator nie może otrzymywać nagród do nadmiarowego salda powyżej "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", dlatego dodatkowe saldo tych kont będzie automatycznie wycofywane na jego adres Ethereum."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9067,6 +9561,28 @@
       "value": "Więcej na temat uaktualniania walidatora z poświadczeniami typu 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Walidatorzy Typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") nie mają adresu do wycofywania środków, więc nie można ich tutaj znaleźć. Najpierw "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9085,16 +9601,28 @@
       "value": "Zostań walidatorem z Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Poświadczenia wykonania: Jeśli chcesz wypłacić środki na adres swojego portfela wykonawczego, możesz ustawić „adres do wycofywania środków eth1” za pomocą "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " podczas uruchamiania CLI depozytu. Jest to wymagane dla nowych walidatorów. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Klient wykonawczy Ethereum Nethermind, zbudowany na .NET, zapewnia wiodącą w branży wydajność w synchronizacji i przetwarzaniu tip-of-chain."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testowanie na Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9203,10 +9731,22 @@
       "value": "Nastąpi to 256 epok po epoce wyjścia, co trwa ~27,3 godziny."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Dokumentacja Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Uruchom następujące polecenie, aby uruchomić aplikację"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testowanie w Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9255,10 +9795,52 @@
       "value": "Więcej o dowodzie stawki (proof of stake)"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Te depozyty nie zawierają adresu do wycofywania środków i nie mogą zostać użyte. Wróć i prześlij dane depozytu wygenerowane z adresem do wycofywania środków."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Uruchom następujące polecenie:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Użyj "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": ", aby zsynchronizować sieć testową Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Walidatorzy Typu 0 nie mają adresu do wycofywania środków. Nie mogą korzystać z częściowych wypłat, konsolidacji ani wyjść inicjowanych z portfela. Nie mogą również zarejestrować klucza postkwantowego w ramach "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", planowanego na aktualizację Hegotá, która akceptuje tylko walidatorów Typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Konwersja na Typ 1, a następnie aktualizacja do Typu 2, jest zdecydowanie zalecana w celu zapewnienia maksymalnej ochrony i gotowości kwantowej."
     }
   ],
   "wtTeex": [
@@ -9327,6 +9909,26 @@
     {
       "type": 0,
       "value": "Czy walidator zakończył proces wyjścia?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Przeprowadzimy cię przez proces ustawiania adresu do wycofywania środków dla twojego walidatora podczas generowania jego kluczy. Adres do wycofywania środków jest wymagany: otrzymuje on twoje nagrody i wypłaty, i nie może zostać zmieniony po ustawieniu."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Albo, w przypadku istniejącego walidatora Typu 0, przesłałem wiadomość "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " podpisaną moimi kluczami wycofania BLS, aby zaktualizować moje poświadczenia do wycofywania środków."
     }
   ],
   "xMOzv2": [
@@ -9411,6 +10013,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " to 32-bajtowe pole powiązane z każdym walidatorem, początkowo ustawiane podczas depozytu, służące do weryfikacji miejsca docelowego prawidłowych wypłat. Istnieją trzy typy poświadczeń do wycofywania środków: poświadczenia BLS (Typ 0, lub "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), poświadczenia wykonania (adres Ethereum) (Typ 1, lub "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") oraz poświadczenia składkowe (Typ 2, lub "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9437,6 +10073,44 @@
     {
       "type": 0,
       "value": "Besu jest napisany w Java i wydawany na licencji Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Czy efektywne saldo walidatora osiągnęło maksimum? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " dla Typu 1; do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " dla Typu 2)"
     }
   ],
   "xrCRnH": [
@@ -9575,6 +10249,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Skonfiguruj Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9597,6 +10277,12 @@
     {
       "type": 0,
       "value": "Twoje stare poświadczenia do wycofywania środków BLS"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtruj swoich walidatorów według indeksu lub klucza publicznego"
     }
   ],
   "z63I56": [
@@ -9737,32 +10423,6 @@
     {
       "type": 0,
       "value": ". Jest to zestaw metod JSON-RPC, które mogą być używane do komunikacji między dwoma warstwami klienckimi."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Zduplikowane wpłaty z tym samym kluczem publicznym pliku klucza będą traktowane jako podwójne wpłaty. Jeśli to saldo przekracza maksymalne efektywne saldo Twojego konta ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), nadwyżka nie będzie uwzględniana w Twoich funduszach. Jeśli ustawiono adres do wycofania środków, te środki zostaną automatycznie przeniesione po aktywacji konta. Jeśli nie podano adresu do wycofania środków, środki pozostaną zablokowane, dopóki nie zostanie podany adres do wycofania środków."
     }
   ]
 }

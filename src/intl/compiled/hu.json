@@ -53,6 +53,12 @@
       "value": "pénzeszközök áttelepítése ide"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Tudjon meg többet a Pectrified oldalon"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Validátor-üzemidő"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Tudomásul veszem, hogy nem fogom tudni kivenni a pénzemet, ha elvesztem a mnemonikus emlékeztetőmet."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Várjon az aktiválásig"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "A 0. típus kivezetés alatt áll. A Hegotá hálózati frissítés után azokat a letéteket, amelyek új 0. típusú validátort hoznának létre, a rendszer kihagyja, és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " véglegesen elvész ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). A meglévő 0. típusú validátorok továbbra is működnek, de a maximális védelem és a kvantumkészenlét érdekében erősen javasolt az 1. típusra való átalakítás, majd a 2. típusra való frissítés. Egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok kivezetésére vonatkozó javaslat ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") megvitatás alatt áll. Még nem erősítették meg."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Lengyel"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "A pénzeszközök a Beacon-láncon vannak zárolva, amíg meg nem adják a kivétel-végrehajtási címet"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Ennek a validátornak online kell maradnia, amíg el nem érkezik a kilépési korszak."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "Az egyes validátor fiókokat folyamatosan, véget nem érő ciklusban értékeljük a jogosult ETH-kivételek szempontjából (amelyeknek két típusa van, erről bővebben alább). A validátorok feldolgozása indexszám szerint történik, ami 0-nál kezdődik, és minden következő javaslattevő ott folytatja, ahol az előző abbahagyta."
+      "value": "Váljon validátorrá a Grandine segítségével"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,44 @@
     {
       "type": 0,
       "value": "Győződjön meg arról, hogy ellenőrzése alatt tartja ezt a címet, mivel ez nem módosítható. Nem ajánlott a központosított tőzsdéről megadni fiókot, ehelyett inkább hideg tárhelyet használjon."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " olyan kivételi hitelesítő adatok típusát használja, amelyet az Indítópult nem támogat. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " 1. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") vagy 2. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") kivételi hitelesítő adatokkal."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +667,44 @@
       "value": "Ha nem biztosít címet a kliense számára, akkor nem kap majd tranzakciós díjat, amikor a validátora blokkol."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Ezeket „részleges kivételeknek” vagy „jutalomkifizetéseknek” is nevezik, mivel a fennmaradó egyenleg zárolt és letétbe helyezett marad ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " az 1. típus esetében, változó, legfeljebb "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " a 2. típus esetében)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +777,36 @@
       "value": "A konszolidációs kérelmek egy külön sorba kerülnek egy minimális díjjal, amely a tranzakció küldési összegeként jelenik meg. A díj akkor a legalacsonyabb, amikor a sor rövid, és némi puffert is tartalmaz, amely megakadályozza a hirtelen aktivitási csúcsok miatti esetleges elutasítást."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Megjegyzés: A(z) "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " feletti egyenleg ideiglenesen eltűnik a fent látható egyenlegből, amíg egy aktiválási soron halad keresztül. A részletekért lásd: "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +829,6 @@
     {
       "type": 0,
       "value": "Áttelepítés és kilépés a validátorból"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Ha a kivételi cím nincs beállítva a befizetés időpontjában, a pénzeszközei zárolva lesznek, amíg meg nem ad egy címet. Az alapértelmezett kivételi kulcsok a mnemonikából generálhatók, hogy hitelesítsen egy egyszeri módosítást a kivételi cím hozzáadására. Ne felejtsen el: "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -983,28 +1099,6 @@
       "value": "Parancssor jelzőkkel"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Lehetősége van pénzt hozzáadni a validátorfiókjához, amennyiben az egyenlege még nem érte el a maximális hatékony egyenleget („max. EB”, az az összeg, amely képes hozzájárulni a letétjéhez). Ezt akkor is használhatja, ha a validátorfiók közel van a "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " kizárási egyenlegéhez."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1029,6 +1123,36 @@
       "value": "Ezek a terminológiai módosítások csak az elnevezési szabályokat változtatják meg; ez nem változtat az Ethereum céljain vagy ütemtervén."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 0,
+      "value": "A Hegotá hálózati frissítésre ütemezett "
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": " leállítja az új 0. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") validátorok létrehozását. A frissítés után a hálózat kihagy minden olyan letétet, amely új 0. típusú validátort hozna létre, és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " a letéti okosszerződésben marad visszatérítés nélkül. Ez magában foglalja a frissítés előtt elhelyezett letéteket is, amelyek az aktiváláskor még a letéti sorban várakoznak. Az Indítópult már elutasítja a 0. típusú hitelesítő adatokkal rendelkező letéti adatokat. Ha kivételi cím nélkül generált letéti adatokkal rendelkezik, például egy régebbi eszközverzióval létrehozottakkal, ne használja azokat: hozzon létre új letéti adatokat egy kivételi címmel."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1047,6 +1171,12 @@
     {
       "type": 0,
       "value": " 70 naponta tesz egy blokkjavaslatot."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "0. típus (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1071,6 +1201,12 @@
     {
       "type": 0,
       "value": "2. szakasz – A beállítás során"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Adjon hozzá egy kivételi címet a BTEC útmutató segítségével"
     }
   ],
   "3zCA2i": [
@@ -1179,20 +1315,6 @@
     {
       "type": 0,
       "value": "Miért csúszó léptékű díjak? Bár itt nem térünk ki a részletekre, alapvetően a hálózat megfelelő működéséhez szükség van minimális számú validátorra (és ennélfogva minimális mennyiségű ETH-ra). Tehát ahhoz, hogy további validátorokat ösztönözzenek a csatlakozásra, fontos, hogy a kamatláb magas maradjon, amíg el nem érjük ezt a minimális számot."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Ha letétbe helyezésre készül egy új validátor aktiválásához, akkor a kezdeti letéttel együtt megadhatja (és meg is kell adnia) a kivételi címet. Ez a kulcsgeneráláskor történik, és ezután szerepel a letéti adat json-fájljában ("
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": "), amely az ETH letéti tranzakcióval együtt kerül benyújtásra."
     }
   ],
   "4hb+GK": [
@@ -1401,44 +1523,6 @@
       "value": "Aktív online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "A max. EB "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " bármely fióknál, amely 0. típusú (BLS) vagy 1. típusú (rendszeres kivétel) hitelesítő adatokkal rendelkezik. Ezen fiókok számára nem jelent előnyt a(z) "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " feletti egyenleg, de frissíthetők 2. típusú összetett fiókra, hogy támogassák a növelt maximális EF-et, ami "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1469,6 +1553,12 @@
       "value": "Ennek a validátornak a hatékony egyenlegét feltöltéssel javíthatja"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Besu dokumentáció a Hoodi hálózathoz"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1497,48 +1587,18 @@
       "value": " értékre való növelése érdekében"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Használja a "
+      "value": "Adja meg a(z) "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " hálózatot a Hoodi tesztelő hálózat szinkronizálásához."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 0,
-      "value": "A(z) "
-    },
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " az érvényes kivételek célhelyének ellenőrzésére szolgáló, 32 bájtos mező minden validátorhoz társítva, kezdetben a befizetés során beállítva. Jelenleg kétféle kivételi hitelesítő adat létezik: BLS-hitelesítő adatok (0. típus vagy "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") és végrehajtási (Ethereum-cím) hitelesítő adatok (1. típus vagy "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " címet kivételi címként, amikor az alkalmazás kéri. Előfordulhat, hogy a mező megjelenítéséhez be kell jelölnie a „Speciális” lehetőséget. Ne hagyja üresen: a Wagyu Key Gen 0. típusú letéti adatokat generálna, amelyeket az Indítópult nem fogad el."
     }
   ],
   "6z/+77": [
@@ -1615,6 +1675,12 @@
     {
       "type": 0,
       "value": "Attól függően, hogy milyen módszert használ a kulcsok generálásához:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Tekintse meg a validátor és a sor részleteit a Pectrified oldalon"
     }
   ],
   "7Iz3JI": [
@@ -1811,6 +1877,36 @@
       "value": "Ne kapcsolja ki a validátort a korszak végéig."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = „2. típus” = Összetett fiók = Az egyenleg "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " fölé nőhet: "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1899,6 +1995,36 @@
       "value": "A biztonság érdekében javasoljuk, hogy ennek a lépésnek a végrehajtásához szakítsa meg az internetkapcsolatát."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "A kivételi cím nélkül generált letéti adatok 0. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") hitelesítő adatokat használnak. A Hegotá hálózati frissítés után azokat a letéteket, amelyek új 0. típusú validátort hoznának létre, a rendszer kihagyja, és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " véglegesen elvész, ezért az Indítópult nem fogadja el ezeket a fájlokat. Ne feledje: "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1911,6 +2037,12 @@
     {
       "type": 0,
       "value": " ETH van letétben?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Kvantum utáni készenlét a letétbe helyezők számára"
     }
   ],
   "9JktQX": [
@@ -2021,6 +2153,12 @@
     {
       "type": 0,
       "value": "Engine API"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "A pénzeszközök a Beacon láncon vannak zárolva, amíg a végrehajtási kivételi cím megadásra nem kerül. A Hegotá frissítés után nem hozhatók létre új 0. típusú validátorok."
     }
   ],
   "9uOFF3": [
@@ -2147,12 +2285,6 @@
       "value": "Pontosabban, amikor elindítja a lighthouse validátorklienst, a kulcstárolóival a könyvtárra irányíthatja, és importálni fogja a kulcstárolóit és interaktív módon megkérdezi a jelszavát. Ha nem adja meg a jelszavát, a lighthouse minden indításkor újra meg fogja kérdezni."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Ha nem ad meg kivételi címet a letétbe helyezés előtt, egy további lépés elvégzésére lesz szükség a kulcsok frissítése és a kivételek lehetővé tétele érdekében. Ez idő alatt a pénzeszközök zárolva maradnak."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2169,6 +2301,12 @@
     {
       "type": 0,
       "value": "Validátor feltöltése"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Grandine telepítési dokumentáció"
     }
   ],
   "BCsPjJ": [
@@ -2271,6 +2409,28 @@
       "value": "Hatékony egyenleg"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Ha letét elhelyezésére készül egy új validátor aktiválásához, a kezdeti letéttel együtt meg kell adnia egy kivételi címet. Ez a kulcsgeneráláskor történik, majd bekerül a "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " letéti adat json fájlba, amelyet az ETH letéti tranzakcióval együtt küld be. A kivételi cím nélküli letéti adatok 0. típusú hitelesítő adatokat használnak, amelyeket az Indítópult már nem fogad el. A Hegotá hálózati frissítés után a hálózat kihagyja azokat a letéteket, amelyek új 0. típusú validátort hoznának létre, és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " véglegesen elvész."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2355,6 +2515,28 @@
     {
       "type": 0,
       "value": "Tanulmányoztam az ellenőrzőlistát, és megértettem, hogyan működik a kivétel."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Hasonlóképpen létezik egy "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": " is, amely korlátozza, hogy a validátorok milyen gyorsan "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " a hálózatot. Ennek biztonsági okai vannak. A kilépési sor megakadályozza, hogy az ETH nagy részét potenciálisan egy támadásban használják fel, majd egyszerre, gyorsan kivonják a hálózatból."
     }
   ],
   "CT+gEC": [
@@ -2557,6 +2739,12 @@
       "value": "A kliensek támogatják a Prometheust és a Grafanát, hogy segítsenek a validátora fontos, valós idejű mutatóinak megjelenítésében."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Új letéti adatok generálása"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2651,20 +2839,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Használja a "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " hálózatot a Hoodi tesztelő hálózat szinkronizálásához."
     }
   ],
   "EPCHZV": [
@@ -2921,6 +3095,12 @@
       "value": "Szolgáltatási feltételek"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2981,12 +3161,6 @@
     {
       "type": 0,
       "value": "Mennyire leszek megbüntetve az offline állapot miatt?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Nem lehetséges manuálisan kérvényezni bizonyos mennyiségű ETH kivételét"
     }
   ],
   "GUDhpC": [
@@ -3083,6 +3257,52 @@
       "value": "Azon validátorok esetében, amelyek még nem érték el a maximális hatékony egyenlegüket, a pénzeszközök hozzáadása növelheti a jutalmakat és a büntetéseket."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "A meglévő 0. típusú validátorok továbbra is működnek, és a feltöltések feldolgozása is folytatódik. A maximális védelem és a kvantumkészenlét érdekében erősen javasolt az 1. típusra való átalakítás egy "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " üzenettel, majd a 2. típusra való frissítés. A kvantum utáni kulcsregisztráció ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") csak a 2. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") validátorokat fogadja el, és egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok kivezetésére vonatkozó javaslat ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") megvitatás alatt áll. Még nem erősítették meg. A kvantum utáni készenlétről bővebben a(z) "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " oldalon olvashat."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3099,12 +3319,6 @@
     {
       "type": 0,
       "value": "Konfigurálja a végrehajtásos kliensét"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "A kivételi cím beállítása számít a legjobb biztonsági gyakorlatnak. Ha ezt most nem adja meg, akkor a letétbe helyezett pénzösszegek a Beacon-láncon maradnak zárolva, amíg meg nem ad címet. A feloldáshoz egy üzenetet kell aláírnia a kivételi kulccsal, amelyet a mnemonikus kulcsmondatból generált (ezért tartsa biztonságban)."
     }
   ],
   "HXvZ2L": [
@@ -3333,6 +3547,28 @@
     {
       "type": 0,
       "value": "Beacon lánc push kivételek mint műveletek"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Az 1. típusú validátorok (0x01) esetében minden "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " feletti egyenleg sorba kerül a kivételi címre történő átutaláshoz."
     }
   ],
   "IwrKbS": [
@@ -3633,6 +3869,12 @@
       "value": "csatlakozni"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - EL által indított kilépések és részleges kivételek"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3647,6 +3889,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Ez a cím nem felel meg az ellenőrző összegnek, ami általában elírást jelent. Ellenőrizze, vagy másolja ki újra a tárcájából."
     }
   ],
   "KgJB0t": [
@@ -3779,6 +4027,60 @@
     {
       "type": 0,
       "value": "Köszönjük, hogy támogatja az Ethereum hálózatot!"
+    }
+  ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "A Shanghai/Capella (2023. március) és a Pectra (2025. május) frissítések óta a kivételek engedélyezve vannak a Beacon láncon, a(z) "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": " beépítésével. Az 1. típusú (0x01) validátorok esetében a(z) "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " feletti jutalmak automatikusan kivételre kerülnek a végrehajtási rétegbe. A Pectra által bevezetett 2. típusú (0x02) validátoroknál a jutalmak automatikusan hozzáadódnak a letéthez (összetett kamatozás) legfeljebb "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " értékig. Mindkét típus támogatja a teljes kivételeket a kilépett validátorok esetében – gázdíj nélkül."
     }
   ],
   "LmBip5": [
@@ -3915,12 +4217,6 @@
       "value": "Wagyu Key Gen GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "A Geth dokumentációja a Hoodi tesztelő hálózathoz"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3943,6 +4239,20 @@
     {
       "type": 0,
       "value": "Sikertelen tranzakció"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Megértettem, hogy a kulcsok generálásakor be kell állítanom egy általam ellenőrzött kivételi címet, és hogy ezt később "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " megváltoztatni."
     }
   ],
   "Mlc7Vr": [
@@ -4109,6 +4419,20 @@
       "value": "Főhálózat"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " keveri a kivételi hitelesítő adatok típusait. Töltsön fel egy olyan fájlt, amelyben minden validátor ugyanazt a típust használja, ahogyan azt a letéti eszköz egyetlen futtatása generálta."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4163,6 +4487,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "Egy véget nem érő ciklusban minden egyes validátorfiók folyamatosan értékelésre kerül a jogosult ETH kivételek szempontjából (részleges és teljes kivételek, erről bővebben alább). A validátorok feldolgozása indexszám szerint sorrendben történik, eredetileg 0-tól kezdve, és minden egyes következő javaslattevő ott folytatja, ahol az előző abbahagyta."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4193,6 +4523,20 @@
     {
       "type": 0,
       "value": "Szilánkosítás"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "A kivételi cím nélkül generált letéti adatok 0. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") hitelesítő adatokat használnak, amelyeket az Indítópult már nem fogad el új validátorokhoz. A Hegotá hálózati frissítés után ezeket a letéteket a rendszer kihagyja, és a pénzeszközök véglegesen elvesznek."
     }
   ],
   "O4kYrf": [
@@ -4337,44 +4681,6 @@
     {
       "type": 0,
       "value": " validátorának mindegyike"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Hasonlóképpen van egy "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": " is, amely korlátozza, hogy a validátorok milyen gyorsan "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " a hálózatot. Ez biztonsági okokból történik. Tekintettel arra, hogy minden validátor maximum "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " hatékony egyenlegre van korlátozva, ez megakadályozza, hogy az ETH nagy részét potenciálisan felhasználják egy támadásban, majd egyszerre gyorsan kilépjenek a hálózatból."
     }
   ],
   "P+nziG": [
@@ -4529,10 +4835,62 @@
       "value": "vágólap"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 0,
+      "value": "A(z) "
+    },
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " 0. típusú (BLS) kivételi hitelesítő adatokat ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") használ, amelyeket az Indítópult már nem fogad el új validátorokhoz. A Hegotá hálózati frissítés után a hálózat kihagyja ezeket a letéteket, és a(z) "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " véglegesen elvész. Ez magában foglalja az új validátorok letéteit is, amelyek a frissítés aktiválásakor még a függőben lévő letéti sorban vannak. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " egy kivételi címmel 1. vagy 2. típusú fiók létrehozásához. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Az Ethereum 2015. július 30-án keletkezett. Idővel nő a mérete, és a danksharding bevezetése növelni fogja a tárhely-, a memória- és a sávszélességi követelményeket is."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Adjon meg egy kivételi címet a kulcsgenerálás során. A jelenlegi verziók még mindig lehetővé teszik, hogy üresen hagyja, ami 0. típusú letéti adatokat eredményez. Előfordulhat, hogy a beállítás során be kell jelölnie a „Speciális” lehetőséget a mező megjelenítéséhez."
     }
   ],
   "QKFeMq": [
@@ -4639,6 +4997,12 @@
       "value": "A tranzakció elutasítva"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Bővebben a Grandine-ról"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4713,22 +5077,10 @@
       "value": "A célvalidátor nincs társítva az aktuális tárcájával!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Végigvezetjük Önt a validátor kivételi címének beállításán. Ez bevált gyakorlatnak számít, és biztonsági és védelmi okokból is erősen ajánlott."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Rendszeres kivétek"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "A Besu dokumentációja a Hoodi tesztelő hálózathoz"
     }
   ],
   "Rr2lI/": [
@@ -4781,12 +5133,6 @@
       "value": " légréses gépen kell elvégezni."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Ha olyan fiókhoz ad pénzeszközöket, amely még nem érte el a max. EB-t, növelheti a validátora hatékony letétbe helyezési egyenlegét, amelyet mind a jutalmak, mind a büntetések kiszámítására használnak. A hatékony egyenlegét a valós egyenlegéből határozzuk meg, és egész szám egységekben növekszik vagy csökken."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4811,16 +5157,10 @@
       "value": "Futtassa az imént letöltött fájlt."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Új egyenleg"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Kérjük, vegye figyelembe, hogy ha egy felhasználó rendelkezik "
+      "value": "Vegye figyelembe, hogy miután egy felhasználó rendelkezik "
     },
     {
       "type": 1,
@@ -4828,7 +5168,21 @@
     },
     {
       "type": 0,
-      "value": " kivételi hitelesítő adatokkal, és önkéntes kilépést jelentett be, a feldolgozás befejezéséig nincs szükség további lépésekre."
+      "value": " vagy "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " kivételi hitelesítő adatokkal, és sugárzott egy önkéntes kilépést, nincs szükség további műveletre a feldolgozás befejezéséig."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Új egyenleg"
     }
   ],
   "SaR1pU": [
@@ -4977,6 +5331,12 @@
     {
       "type": 0,
       "value": "Az „Eth1” és „Eth2” kifejezéseket kivezettük a beolvadással. Mivel a beolvadáson keresztül megvalósult a tét igazolására való áttérés, a továbbiakban már nincs két különálló Ethereum-hálózat – csak az Ethereum van."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Tudjon meg többet"
     }
   ],
   "TfNuWP": [
@@ -5207,6 +5567,12 @@
       "value": "Ajánlott"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "nem lehet"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5363,6 +5729,12 @@
       "value": "Angol"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "A Grandine egy nagy teljesítményű, Rust nyelven írt Ethereum konszenzusréteg-kliens, amelyet a sebességre és a biztonságra összpontosítva terveztek. Teljesítményorientált architektúrája miatt a felhasználók széles köre számára alkalmas – a nagy intézményi üzemeltetőktől az erőforrás-korlátos gépeken futtató egyéni otthoni letétbe helyezőkig."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5507,6 +5879,12 @@
     {
       "type": 0,
       "value": "kb. 25 perc"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Mi változik a 0. típusú validátorok esetében a Hegotá frissítésben?"
     }
   ],
   "XjMz3s": [
@@ -5655,16 +6033,6 @@
       "value": " szolgáltatásomat."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": A szoftver éppen frissítés alatt áll, amely után a kulcsgenerálás során a felhasználóknak meg kell adniuk a kivételi címet. Addig is előfordulhat, hogy a beállítás során be kell jelölnie a „Haladó” lehetőséget a kivételi cím megadásához."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5763,6 +6131,12 @@
       "value": "Megjegyzés: Az RTC (valós idejű óra) idő beállítható a helyi időzónára az UTC helyett, különösen egy olyan virtuális gépben, amelynek órája Windowson van konfigurálva."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Geth dokumentáció a Hoodi hálózathoz"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5793,6 +6167,18 @@
     {
       "type": 0,
       "value": "Miért van várakozás?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Maximális hatékony egyenleg / konszolidációk"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Ha olyan fiókhoz ad hozzá pénzeszközöket, amely még nem érte el a maximális hatékony egyenlegét, növelheti a validátora hatékony letéti egyenlegét, amelyet a jutalmak és a büntetések kiszámításához használnak. A hatékony egyenlegét a tényleges egyenlegéből határozzák meg, és egész számú egységekben növekszik/csökken."
     }
   ],
   "ZsXdlw": [
@@ -5975,6 +6361,20 @@
       "value": "Ügyeljen arra, hogy elegendő hely legyen a meghajtón, amíg karbantartást nem futtat a csomópontodon."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "2. típusú kivétel: A 0x02 hitelesítő adatokat használó validátorok nem vesznek részt az időszakos söprésben, kivéve, ha (a) több mint "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH-val rendelkeznek, vagy (b) a kivételi cím kifejezetten meghívja a partialWithdraw() függvényt."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -6029,6 +6429,12 @@
     {
       "type": 0,
       "value": "Ha nem, ugorjon a következő kérdésre"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "A Pectra hozzáadja az EIP-7002-t. Ha a validátora már rendelkezik 1. vagy 2. típusú hitelesítő adatokkal, akkor ehelyett küldhet egy végrehajtási rétegbeli exitValidator() hívást a kivételi címről – nincs szükség BLS kulcsra vagy validátorkliens-interakcióra."
     }
   ],
   "bxU6sX": [
@@ -6101,6 +6507,12 @@
       "value": "Végrehajtási fiók"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "A Grandine egy nagy teljesítményű Ethereum konszenzusréteg-kliens."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6129,6 +6541,28 @@
     {
       "type": 0,
       "value": "Az Ethereum proof-of-stake módszert használ a konszenzus eléréséhez."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "BLS hitelesítő adatok: Ha nincs megadva kivételi cím, az ethstaker-deposit-cli v1.3.0 és korábbi verziói a "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": " formátumú mnemonikokból származtatott "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " segítségével generálnak kivételi hitelesítő adatokat. A v1.3.1-től kezdve a CLI megköveteli a kivételi címet, és már nem tud ilyet létrehozni. Ez a formátum nem kompatibilis a Beacon lánc kivételeivel, és a kivételek engedélyezéséhez frissíteni kell Ethereum-cím hitelesítő adatokra. Az Indítópult már nem fogad el 0. típusú hitelesítő adatokkal rendelkező letéti adatokat, és a Hegotá frissítés után a hálózat már nem hoz létre új 0. típusú validátorokat."
     }
   ],
   "cZHvCU": [
@@ -6387,6 +6821,32 @@
     {
       "type": 0,
       "value": "Töltsön fel egy érvényes json-fájlt."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Az azonos kulcsfájl nyilvános kulccsal rendelkező ismétlődő letétek dupla letétnek minősülnek. Ha ez az egyenleg meghaladja a fiókja maximális hatékony egyenlegét ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), a többlet nem számít bele a letétjébe. A többlet a validátor meglévő kivételi hitelesítő adataiban szereplő címre kerül kifizetésre, nem pedig az ebben a fájlban szereplő címre. Ha a meglévő validátor 0. típusú, a többlet zárolva marad, amíg át nem alakítják egy BLSToExecutionChange üzenettel."
     }
   ],
   "dprf8W": [
@@ -6689,6 +7149,18 @@
       "value": "A végrehajtásos kliense szinkronizálása a legrosszabb esetben néhány napot is igénybe vehet."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "támogatja a feltöltéseket / manuális részleges kivételeket"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(támogatja a 2. típusú hitelesítő adatokat)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6705,6 +7177,12 @@
     {
       "type": 0,
       "value": "További információ a virtualenvről"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Adjon meg egy érvényes kivételi címet fent a parancs megtekintéséhez. Enélkül az ethstaker-deposit-cli v1.3.0 és korábbi verziói 0. típusú letéti adatokat generálnak, amelyeket az Indítópult nem fogad el."
     }
   ],
   "g8+DBf": [
@@ -6761,6 +7239,20 @@
       "value": "Legújabb Reth-benchmarkok"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "A fennmaradó 0. típusú validátorok egy jövőbeli frissítésben történő kivezetésére vonatkozó javaslat ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") megvitatás alatt áll. Még nem erősítették meg."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6777,6 +7269,12 @@
     {
       "type": 0,
       "value": "IGEN"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Kivételi cím megadása kötelező. Enélkül a Wagyu Key Gen és az ethstaker-deposit-cli v1.3.0 és korábbi verziói 0. típusú (BLS) kivételi hitelesítő adatokat generálnak, amelyeket az Indítópult már nem fogad el új validátorokhoz."
     }
   ],
   "gsuLMm": [
@@ -6979,26 +7477,10 @@
       "value": "Megértettem, hogy fontos, hogy a validátorom online és naprakész legyen."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Ezekre „részleges kivételként” vagy „jutalomkifizetésként” is hivatkozunk, mivel a fennmaradó "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " továbbra is zárolva és letétbe helyezve marad."
+      "value": "A Grandine Rust nyelven készült, és GPL 3.0 licenc alatt érhető el."
     }
   ],
   "iCpuph": [
@@ -7127,12 +7609,6 @@
       "value": " letétet"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Ezeknek a validátoroknak nincs beállított kivételi címe. A letétbe helyezett összegek és jutalmak zárolás alatt maradnak a kivételi hitelesítő adatok megadásáig zárolás alatt maradnak."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7167,6 +7643,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Használja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
     }
   ],
   "jVlgXS": [
@@ -7375,20 +7865,6 @@
     {
       "type": 0,
       "value": "A befejezéshez szükséges idő"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "A Shanghai/Capella frissítéstől kezdve engedélyezték a kivételeket a Beacon láncon, az "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": " bevonásával. Ez az Ethereum fejlesztési javaslat lehetővé teszi a jutalmak automatikus kivételét a végrehajtási rétegbe, valamint módot biztosít a kilépett validátorok számára, hogy feloldják a teljes egyenlegüket – üzemanyag nélkül."
     }
   ],
   "kTt/ND": [
@@ -7677,6 +8153,12 @@
       "value": " könyvtárában található."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(támogatja a 2. típusú hitelesítő adatokat és az increaseValidatorBalance-t)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7731,10 +8213,10 @@
       "value": "Aktiválási korszak"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
-      "value": "Használja a "
+      "value": "Használja a(z) "
     },
     {
       "type": 1,
@@ -7742,7 +8224,7 @@
     },
     {
       "type": 0,
-      "value": " hálózatot a Hoodi tesztelő hálózat szinkronizálásához."
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
     }
   ],
   "mAZHi2": [
@@ -8051,6 +8533,12 @@
       "value": "en talál segítséget."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Újdonság a Pectrában: A kivételi cím meghívhatja a partialWithdraw(amount) függvényt, hogy egyedi összeget vegyen ki egy 2. típusú validátorból anélkül, hogy a validátor kilépne."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8269,28 +8757,6 @@
       "value": " fájl létrehozása"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "A hatékony egyenleg elérte a maximumot "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " értéknél?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8325,6 +8791,44 @@
     {
       "type": 0,
       "value": "A Nimbus kulcstárolókat keres a validátora mappájában."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "A 2. típusú validátorok (0x02) esetében az egyenleg legfeljebb "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " értékig automatikusan növekszik (összetett kamatozás). A "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " feletti többlet bármikor manuálisan kivehető, és automatikusan megtörténik, ha meghaladja a "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " értéket."
     }
   ],
   "pqC+qt": [
@@ -8393,6 +8897,28 @@
       "value": "Letéti összefoglaló"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Lehetősége van pénzeszközöket hozzáadni a validátorfiókjához, feltéve, hogy az egyenlege még nem érte el a maximális hatékony egyenlegét („max EB”, az az összeg, amely hozzájárulhat a letétjéhez). Ezt feltöltésre is használhatja, ha a validátorfiókja közel van a "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " kilökési egyenleghez."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8403,28 +8929,6 @@
     {
       "type": 0,
       "value": "További pénzeszközök letétbe helyezése"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "BLS hitelesítő adatok: Alapértelmezés szerint a letétbe helyezési CLI létrehozná a kivételi hitelesítő adatokat a "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " segítségével, amelyet a mnemonikákból "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": " formátumban származtatnak. Ez a formátum nem kompatibilis a Beacon-lánc kivételekkel, és frissíteni kell az Ethereum cím hitelesítő adataira a kivétek engedélyezéséhez."
     }
   ],
   "qA/iot": [
@@ -8669,24 +9173,16 @@
       "value": "Megkéri a rendszer, hogy írjon alá egy üzenetet a tárcájával. A kilépések feldolgozása nem azonnali, a befejezéshez akár több nap is szükséges lehet."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Megértem, hogy ha nem adok meg egy kivételi címet az első befizetésemnél, akkor a pénzeszközeim zárolva maradnak, és az "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": ", ahogy a pénzemet ki lehet venni, a mnemonikus kódom használatát igényli."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Szoftverrel kapcsolatos kockázatok"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Adjon meg egy kivételi címet, amikor az alkalmazás kéri. Lehet, hogy be kell jelölnie a „Speciális” lehetőséget a mező megtekintéséhez. Ne hagyja üresen: a Wagyu Key Gen 0. típusú letéti adatokat generálna, amelyeket az Indítópult nem fogad el."
     }
   ],
   "rswUPu": [
@@ -8761,20 +9257,6 @@
       "value": "Egy konszenzusos kliens, amely nagy hangsúlyt fektet a sebességre és a biztonságra. A Sigma Prime információbiztonsági és szoftverfejlesztő cég építette, amely az Ethereum Alapítvánnyal, a Consensys vállalattal és magánszemélyekkel együtt alapította a Lighthouse-t."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Ha nem, küldtem egy "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " üzenetet a BLS kivételi kulcsaimmal aláírva, hogy frissítsem a kivételi jogosultságaimat."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8787,10 +9269,92 @@
       "value": "CPU és RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátor használ"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátor használ"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " 0. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") kivételi hitelesítő adatokat"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Ahelyett, hogy egy új tranzakciótípust használnának a kivételek kézi igénylésére, a fiókokat néhány naponta automatikusan ellenőrzik a jogosult egyenlegtöbbletek tekintetében. Minden validátor végtelenített ciklusban ellenőrzést végez, és a rendelkezésre álló jutalmakat vagy a kilépett pénzeszközöket automatikusan „betolják” egy megadott kivételi fiókba."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "A 0. típusú (BLS) vagy 1. típusú (rendszeres kivételek) kivételi hitelesítő adatokkal rendelkező fiókok maximális EB-je "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Ezek a fiókok nem részesülnek a "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " feletti egyenlegekből, de frissíthetők egy 2. típusú összetett fiókká, hogy támogassák a megnövelt "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " maximális EB-t."
     }
   ],
   "sgn0wo": [
@@ -8829,6 +9393,28 @@
     {
       "type": 0,
       "value": "Ellenőrzőlista"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "A "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " feletti egyenleg automatikusan letétbe kerül, ami aktiválási sor feldolgozását és késedelmet igényel."
     }
   ],
   "sraQ3P": [
@@ -9041,86 +9627,6 @@
       "value": " a hálózathoz."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Végrehajtási hitelesítő adatok: Ha a végrehajtási tárca címére szeretne kivenni, beállíthat egy „eth1 kivételi címet” a(z) "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " használatával a deposit CLI futtatásakor. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "A "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " akkor kerül feldolgozásra, ha egy aktív validátor hatékony egyenlege "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "-nél nagyobb, és a teljes egyenlege meghaladja a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "-t. Egyetlen validátor nem kaphat jutalmat a(z) "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " feletti többletegyenlegre, ezért ezeknél a fiókoknál a többletegyenleg automatikusan kivételre kerül az Ethereum-címükre."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9167,6 +9673,28 @@
       "value": "További információk a 0. típusú hitelesítő adatokkal rendelkező validátor frissítéséről."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "A 0. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") validátoroknak nincs kivételi címük, így itt nem találhatók meg. Először: "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9185,16 +9713,28 @@
       "value": "Legyen validátor a Nimbus segítségével"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Végrehajtási hitelesítő adatok: Ha a végrehajtási tárcacímére szeretne kivételt végrehajtani, beállíthat egy „eth1 kivételi címet” a "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " használatával a letéti CLI futtatásakor. Ez kötelező az új validátorok számára. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "A .NET-re épülő Nethermind Ethereum végrehajtási kliens iparágvezető teljesítményt nyújt a szinkronizálás és a láncvégi feldolgozás terén."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Tesztelés a Hoodi hálózaton"
     }
   ],
   "vBJ79e": [
@@ -9303,10 +9843,22 @@
       "value": "Ez 256 korszakkal a kilépési korszak után történik, ami körülbelül 27,3 órát vesz igénybe."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Grandine dokumentáció"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Futtassa a következő parancsot az alkalmazás elindításához"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Tesztelés a Hoodi hálózaton"
     }
   ],
   "wIdVXZ": [
@@ -9355,10 +9907,52 @@
       "value": "További információ a tét igazolásáról"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Ezek a letétek nem tartalmaznak kivételi címet, és nem használhatók. Menjen vissza, és töltsön fel olyan letéti adatokat, amelyeket kivételi címmel generáltak."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Futtassa a következő parancsot:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Használja a(z) "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "A 0. típusú validátoroknak nincs kivételi címük. Nem használhatnak részleges kivételeket, konszolidációt vagy tárcából indított kilépéseket. Nem regisztrálhatnak kvantum utáni kulcsot sem a(z) "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": " alapján, amelyet a Hegotá frissítésre terveznek, és amely csak 2. típusú ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") validátorokat fogad el. Az 1. típusra való átalakítás, majd a 2. típusra való frissítés erősen ajánlott a maximális védelem és a kvantumkészenlét érdekében."
     }
   ],
   "wtTeex": [
@@ -9435,6 +10029,26 @@
     {
       "type": 0,
       "value": "Befejezte a validátor a kilépési folyamatot?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Végigvezetjük Önt a validátora kivételi címének beállításán a kulcsok generálásakor. A kivételi cím megadása kötelező: ez fogadja a jutalmakat és a kivételeket, és a beállítás után nem módosítható."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Vagy egy meglévő 0. típusú validátor esetében benyújtottam egy "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " üzenetet, amelyet a BLS kivételi kulcsaimmal írtam alá a kivételi hitelesítő adataim frissítéséhez."
     }
   ],
   "xMOzv2": [
@@ -9515,6 +10129,44 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 0,
+      "value": "A "
+    },
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " egy 32 bájtos mező, amely minden validátorhoz társítva van, és kezdetben a letétbe helyezés során van beállítva az érvényes kivételek céljának ellenőrzésére. Háromféle kivételi hitelesítő adat létezik: BLS hitelesítő adatok (0. típus, vagy "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), végrehajtási (Ethereum-cím) hitelesítő adatok (1. típus, vagy "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") és összetett hitelesítő adatok (2. típus, vagy "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9541,6 +10193,44 @@
     {
       "type": 0,
       "value": "A Besu a Java nyelven íródott, és Apache 2.0-licenc alatt jelent meg."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "A validátor hatékony egyenlege elérte a maximumot? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " az 1. típusnál; legfeljebb "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " a 2. típusnál)"
     }
   ],
   "xrCRnH": [
@@ -9679,6 +10369,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "A Grandine konfigurálása"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9701,6 +10397,12 @@
     {
       "type": 0,
       "value": "Az Ön régi BLS-pénzfelvételi hozzáférési adatai"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Szűrje a validátorait index vagy nyilvános kulcs alapján"
     }
   ],
   "z63I56": [
@@ -9841,32 +10543,6 @@
     {
       "type": 0,
       "value": " segítségével történik. Ez egy JSON RPC-metóduskészlet, amely a két kliensréteg közötti kommunikációra használható."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Az ugyanazzal a kulcsfájlos nyilvános kulccsal végzett duplikált befizetéseket dupla befizetésnek fogják tekinteni. Ha ez az egyenleg meghaladja a fiókja maximális hatékony egyenlegét ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), a többletet nem számítják be a letétbe. Feltételezve, hogy meg lett adva egy kivételi cím, ezek az összegek automatikusan újraelosztásra kerülnek a fiók aktiválása után. Ha nem lett megadva kivételi cím, a pénzeszközök zárolva maradnak, amíg a kivételi címet meg nem adják."
     }
   ]
 }

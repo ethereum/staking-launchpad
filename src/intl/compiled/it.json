@@ -53,6 +53,12 @@
       "value": "migrare i fondi"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Scopri di più su Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Tempo d'attività del validatore"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Comprendo che non potrò prelevare i miei fondi se dovessi perdere la mia frase mnemonica."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Attendi di diventare attivo"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Il Tipo 0 è in fase di eliminazione. Dopo l'aggiornamento della rete Hegotá, i depositi che creerebbero un nuovo validatore di Tipo 0 vengono ignorati e gli "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " vengono persi permanentemente ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). I validatori di Tipo 0 esistenti continuano a funzionare, ma la conversione al Tipo 1, seguita dall'aggiornamento al Tipo 2, è fortemente raccomandata per la massima protezione e la preparazione quantistica. Una proposta per ritirare i validatori di Tipo 0 rimanenti in un aggiornamento futuro ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") è in discussione. Non è stata confermata."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Polacco"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Fondi bloccati nella beacon chain fino a che non verrà fornito un indirizzo di prelievo di esecuzione"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Questo validatore deve rimanere online fino a che non verrà raggiunta l'epoca di uscita."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "In un ciclo infinito, il conto di ogni singolo validatore viene valutato di continuo per i prelievi di ETH idonei (ne esistono di due tipi, come vedremo più avanti). I validatori vengono elaborati in ordine per numero di indice, che inizia da 0, e ogni proponente successivo riprende da dove ha lasciato l'ultimo."
+      "value": "Diventa un validatore con Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Assicurati di poter disporre di quest'indirizzo dato che non può essere modificato. Fornire un conto presso un exchange centralizzato è sconsigliato. È fortemente raccomandato il cold storage."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " utilizza un tipo di credenziali di prelievo che il Launchpad non supporta. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " con credenziali di prelievo di Tipo 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") o di Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +663,44 @@
       "value": "Se non dai un indirizzo al tuo client, non riceverai le commissioni sulle transazioni quando il tuo validatore propone dei blocchi."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Questi sono anche definiti \"prelievi parziali\" o \"pagamenti delle ricompense\" poiché il saldo rimanente rimane bloccato e in staking ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " per il Tipo 1, variabile fino a "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " per il Tipo 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +773,36 @@
       "value": "Le richieste di consolidamento vengono inserite in una coda apposita con una piccola commissione presentata come l'importo inviato tramite la transazione. Quando la coda è breve la commissione è minima, con l'aggiunta di un piccolo buffer per prevenire rifiuti a causa di improvvisi picchi di attività."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Nota: il saldo superiore a "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " scomparirà temporaneamente dal saldo mostrato sopra mentre viene elaborato attraverso una coda di attivazione. Vedi "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " per i dettagli."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +825,6 @@
     {
       "type": 0,
       "value": "Migra e fai uscire validatore"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Se al momento del deposito non risulta configurato un indirizzo di prelievo, i tuoi fondi verranno bloccati fino a che non ne avrai fornito uno. Per aggiungere un indirizzo di prelievo puoi generare le tue chiavi di prelievo di default a partire dal tuo mnemonico per autenticare una modifica singola. Ricordati di "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Riga di comando con flag"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Puoi aggiungere fondi al tuo conto validatore fintanto che il tuo saldo effettivo non ha raggiunto il proprio limite massimo (\"saldo effettivo max\", l'importo in grado di contribuire alla tua quota). Puoi anche utilizzarlo per ricaricare se il tuo conto validatore è vicino al saldo di espulsione di "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Questi aggiornamenti di terminologia cambiano solo le convenzioni di nomenclatura, senza alterare gli obiettivi né la tabella di marcia di Ethereum."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", programmato per l'aggiornamento della rete Hegotá, impedisce la creazione di nuovi validatori di Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Dopo l'aggiornamento, la rete ignora qualsiasi deposito che creerebbe un nuovo validatore di Tipo 0 e gli "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " rimangono nel contratto di deposito senza alcun rimborso. Questo include i depositi effettuati prima dell'aggiornamento che sono ancora in attesa nella coda di deposito quando si attiva. Il Launchpad rifiuta già i dati di deposito con credenziali di Tipo 0. Se hai dati di deposito generati senza un indirizzo di prelievo, ad esempio da una versione precedente dello strumento, non usarli: genera nuovi dati di deposito con un indirizzo di prelievo."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " un blocco ogni 70 giorni."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Tipo 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Sezione 2 - Durante la configurazione"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Aggiungi un indirizzo di prelievo con la guida BTEC"
     }
   ],
   "3zCA2i": [
@@ -1171,20 +1299,6 @@
     {
       "type": 0,
       "value": "Perché una scala mobile? Non entreremo nei dettagli in questa sede, ma il motivo principale è che ci deve essere un numero minimo di validatori (e quindi una quantità minima di ETH coinvolti) affinché la rete funzioni correttamente. Quindi, per incentivare più validatori a partecipare, è importante che il tasso di interesse rimanga alto fino al raggiungimento del numero minimo."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Se stai per effettuare un deposito per attivare un nuovo validatore, puoi (e dovresti) fornire un indirizzo di prelievo per il tuo deposito iniziale. Questa operazione viene effettuata al momento della generazione della chiave; l'indirizzo viene poi incluso nel tuo file JSON con i dati sui depositi "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": ", inviato insieme alla tua transazione di deposito di ETH."
     }
   ],
   "4hb+GK": [
@@ -1393,48 +1507,10 @@
       "value": "Attivo online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Il saldo effettivo max per qualsiasi conto con credenziali di tipo 0 (BLS) o 1 (prelievi periodici) è "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Tali conti non possono avere saldi superiori a "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", ma possono essere aggiornati a un conto composto di tipo 2 per consentire un saldo effettivo max più elevato pari a "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
-      "value": "abbandona"
+      "value": "abbandonare"
     }
   ],
   "6NyPVb": [
@@ -1461,6 +1537,12 @@
       "value": "Puoi migliorare il saldo effettivo di questo validatore ricaricando"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Documentazione di Besu su Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1485,44 +1567,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Utilizza la "
+      "value": "Inserisci "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " per sincronizzare la rete di test Hoodi."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " è un campo da 32 byte associato a ciascun validatore configurato inizialmente nel corso del deposito per verificare la destinazione dei prelievi validi. Al momento esistono due tipi di credenziali di prelievo: BLS (di tipo 0 o "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") e di esecuzione (indirizzi Ethereum, di tipo 1 o "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " come indirizzo di prelievo quando l'app te lo chiede. Potrebbe essere necessario selezionare \"Avanzate\" per vedere il campo. Non lasciarlo vuoto: Wagyu Key Gen genererebbe dati di deposito di Tipo 0, che il Launchpad non accetta."
     }
   ],
   "6z/+77": [
@@ -1591,6 +1647,12 @@
     {
       "type": 0,
       "value": "A seconda del metodo utilizzato per generare le chiavi:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Visualizza i dettagli del validatore e della coda su Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1787,6 +1849,36 @@
       "value": "Non spegnere il validatore fino a quando non si raggiunge questa epoca."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = \"Tipo 2\" = conto composto = il saldo può crescere oltre "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1875,6 +1967,36 @@
       "value": "Per motivi di sicurezza, si consiglia di disconnettersi da Internet per completare questo passaggio."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "I dati di deposito generati senza un indirizzo di prelievo utilizzano credenziali di Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Dopo l'aggiornamento della rete Hegotá, i depositi che creerebbero un nuovo validatore di Tipo 0 vengono ignorati e gli "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " vengono persi permanentemente, quindi il Launchpad non accetta questi file. Ricorda di "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1887,6 +2009,12 @@
     {
       "type": 0,
       "value": " ETH in gioco?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Preparazione post-quantistica per gli staker"
     }
   ],
   "9JktQX": [
@@ -1997,6 +2125,12 @@
     {
       "type": 0,
       "value": "Engine API"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Fondi bloccati sulla beacon chain finché non viene fornito l'indirizzo di prelievo di esecuzione. Non è possibile creare nuovi validatori di Tipo 0 dopo l'aggiornamento Hegotá."
     }
   ],
   "9uOFF3": [
@@ -2123,12 +2257,6 @@
       "value": "In particolare, quando avvii il client validatore Lighthouse, puoi indicare la directory in cui si trovano i tuoi archivi delle chiavi. In questo modo, questi ultimi verranno importati e ti verranno chieste le password in modo interattivo. Se non specifichi una password, Lighthouse la richiederà a ogni avvio."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Se non fornisci un indirizzo di prelievo prima di effettuare il deposito, dovrai effettuare un passaggio aggiuntivo per aggiornare le chiavi e abilitare i prelievi. I fondi nel frattempo saranno bloccati."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2145,6 +2273,12 @@
     {
       "type": 0,
       "value": "Ricarica il validatore"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Documentazione di installazione di Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2381,28 @@
       "value": "Saldo effettivo"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Se ti stai preparando a effettuare un deposito per attivare un nuovo validatore, devi fornire un indirizzo di prelievo con il tuo deposito iniziale. Questo viene fatto al momento della generazione delle chiavi e viene poi incluso nel tuo file json dei dati di deposito "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " che viene inviato con la tua transazione di deposito di ETH. I dati di deposito senza un indirizzo di prelievo utilizzano credenziali di Tipo 0, che il Launchpad non accetta più. Dopo l'aggiornamento della rete Hegotá, la rete ignora i depositi che creerebbero un nuovo validatore di Tipo 0 e gli "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " vengono persi permanentemente."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2487,28 @@
     {
       "type": 0,
       "value": "Ho esaminato l'elenco di controllo e comprendo le modalità di funzionamento dei prelievi."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Allo stesso modo, c'è anche una "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", che limita la velocità con cui i validatori possono "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " la rete. Questo per motivi di sicurezza. La coda di uscita impedisce che grandi porzioni di ETH possano essere potenzialmente utilizzate in un attacco per poi uscire rapidamente dalla rete tutte in una volta."
     }
   ],
   "CT+gEC": [
@@ -2529,6 +2707,12 @@
       "value": "I client supportano Prometheus e Grafana per aiutarti a visualizzare importanti metriche in tempo reale sul tuo validatore."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Genera nuovi dati di deposito"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2623,20 +2807,6 @@
     {
       "type": 1,
       "value": "deposit"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Utilizza la "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " per sincronizzare la rete di test Hoodi."
     }
   ],
   "EPCHZV": [
@@ -2893,6 +3063,12 @@
       "value": "Termini del servizio"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2949,12 +3125,6 @@
     {
       "type": 0,
       "value": "Qual è la penalizzazione per essere offline?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Non è possibile richiedere manualmente importi specifici di ETH da prelevare"
     }
   ],
   "GUDhpC": [
@@ -3047,6 +3217,52 @@
       "value": "Aggiungere fondi a un validatore non ancora al proprio saldo effettivo massimo può incrementare ricompense e penalità."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "I validatori di Tipo 0 esistenti continuano a funzionare e le ricariche ad essi vengono ancora elaborate. La conversione al Tipo 1 con un messaggio "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", seguita dall'aggiornamento al Tipo 2, è fortemente raccomandata per la massima protezione e la preparazione quantistica. La registrazione delle chiavi post-quantistiche ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") accetta solo validatori di Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") e una proposta per ritirare i validatori di Tipo 0 rimanenti in un aggiornamento futuro ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") è in discussione. Non è stata confermata. Vedi "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " per maggiori informazioni sulla preparazione post-quantistica."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3063,12 +3279,6 @@
     {
       "type": 0,
       "value": "Configura il tuo client d'esecuzione"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "La configurazione di un indirizzo di prelievo è considerata la migliore prassi in termini di sicurezza. Se non lo fornisci ora i tuoi fondi depositati rimarranno bloccati nella beacon chain fino a che non ne fornirai uno. Per sbloccarli dovrai firmare un messaggio con le tue chiavi di prelievo BLS, generate a partire dalla tua seed phrase mnemonica (quindi tienila al sicuro)."
     }
   ],
   "HXvZ2L": [
@@ -3305,6 +3515,28 @@
     {
       "type": 0,
       "value": "Beacon chain spinge i prelievi come operazioni"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Per i validatori di Tipo 1 (0x01) qualsiasi saldo > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " viene messo in coda per il trasferimento all'indirizzo di prelievo."
     }
   ],
   "IwrKbS": [
@@ -3597,6 +3829,12 @@
       "value": "entrare"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Uscite attivate dall'EL e prelievi parziali"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3611,6 +3849,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Questo indirizzo non supera il checksum, il che di solito significa un errore di battitura. Controllalo o copialo di nuovo dal tuo portafoglio."
     }
   ],
   "KgJB0t": [
@@ -3745,6 +3989,60 @@
       "value": "Grazie per aver supportato la rete di Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "A partire dagli aggiornamenti Shanghai/Capella (marzo 2023) e Pectra (maggio 2025), i prelievi sono stati abilitati sulla Beacon Chain, con l'inclusione di "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " e "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". Per i validatori di Tipo 1 (0x01), le ricompense superiori a "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " vengono prelevate automaticamente al livello di esecuzione. I validatori di Tipo 2 (0x02) introdotti da Pectra capitalizzano automaticamente le ricompense fino a "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Entrambi i tipi supportano prelievi completi per i validatori usciti, senza richiedere gas."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3875,12 +4173,6 @@
       "value": "GUI Wagyu Key Gen"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Geth su documentazione Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3903,6 +4195,20 @@
     {
       "type": 0,
       "value": "Transazione non riuscita"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Comprendo che devo impostare un indirizzo di prelievo che controllo quando genero le mie chiavi e che "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " essere modificato in seguito."
     }
   ],
   "Mlc7Vr": [
@@ -4065,6 +4371,16 @@
       "value": "Rete principale"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " mescola tipi di credenziali di prelievo. Carica un file in cui ogni validatore utilizza lo stesso tipo, come generato da una singola esecuzione dello strumento di deposito."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4119,6 +4435,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "In un ciclo infinito, ogni singolo conto validatore viene continuamente valutato per i prelievi di ETH idonei (prelievi parziali e completi, maggiori informazioni di seguito). I validatori vengono elaborati in ordine per numero di indice, partendo originariamente da 0, con ogni proponente successivo che riprende da dove si era interrotto l'ultimo."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4149,6 +4471,20 @@
     {
       "type": 0,
       "value": "Sharding"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "I dati di deposito generati senza un indirizzo di prelievo utilizzano credenziali di Tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), che il Launchpad non accetta più per i nuovi validatori. Dopo l'aggiornamento della rete Hegotá, questi depositi vengono ignorati e i fondi vengono persi permanentemente."
     }
   ],
   "O4kYrf": [
@@ -4289,44 +4625,6 @@
     {
       "type": 0,
       "value": " validatori"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Analogamente, esiste anche una "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", che limita quanto rapidamente i validatori possono "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " la rete per motivi di sicurezza. Poiché il saldo effettivo massimo di ciascun validatore è pari a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", ciò impedisce che grandi porzioni di ETH vengano utilizzate in un attacco ed escano quindi dalla rete in un'unica volta."
     }
   ],
   "P+nziG": [
@@ -4481,10 +4779,58 @@
       "value": "Appunti"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " utilizza credenziali di prelievo di Tipo 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), che il Launchpad non accetta più per i nuovi validatori. Dopo l'aggiornamento della rete Hegotá, la rete ignora questi depositi e gli "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " vengono persi permanentemente. Questo include i depositi per i nuovi validatori che sono ancora nella coda dei depositi in sospeso quando l'aggiornamento si attiva. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " con un indirizzo di prelievo per creare un conto di Tipo 1 o di Tipo 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Ethereum ha avuto origine il 30 luglio 2015. Le sue dimensioni continuano a crescere nel tempo, e l'introduzione del Danksharding incrementerà anche i requisiti di archiviazione, memoria e larghezza di banda."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Inserisci un indirizzo di prelievo durante la generazione delle chiavi. Le versioni attuali ti permettono ancora di lasciarlo vuoto, il che produce dati di deposito di Tipo 0. Potrebbe essere necessario selezionare \"Avanzate\" durante la configurazione per vedere il campo."
     }
   ],
   "QKFeMq": [
@@ -4587,6 +4933,12 @@
       "value": "Transazione rifiutata"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Maggiori informazioni su Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4661,22 +5013,10 @@
       "value": "Il validatore target non è associato al tuo attuale portafoglio."
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Ti guideremo attraverso i passaggi per configurare un indirizzo di prelievo per il tuo validatore. Si tratta della migliore prassi, fortemente raccomandata per motivi di sicurezza."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Prelievi periodici"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Besu su documentazione Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4729,12 +5069,6 @@
       "value": "."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Aggiungendo fondi a un conto che non ha ancora raggiunto il saldo effettivo max, puoi incrementare il saldo effettivo in staking del tuo validatore utilizzato per calcolare sia ricompense che penalità. Il tuo saldo effettivo è calcolato a partire dal tuo saldo reale e aumenta/diminuisce di unità intere."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4759,16 +5093,10 @@
       "value": "Esegui il file che hai appena scaricato."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Nuovo saldo"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Tieni presente che, una volta che un utente possiede credenziali di prelievo "
+      "value": "Nota che una volta che un utente ha credenziali di prelievo di "
     },
     {
       "type": 1,
@@ -4776,7 +5104,21 @@
     },
     {
       "type": 0,
-      "value": " e ha trasmesso un'uscita volontaria, non sono necessarie ulteriori azioni fino al completamento dell'elaborazione."
+      "value": " o "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " e ha trasmesso un'uscita volontaria, non è richiesta alcuna ulteriore azione fino al completamento dell'elaborazione."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Nuovo saldo"
     }
   ],
   "SaR1pU": [
@@ -4921,6 +5263,12 @@
     {
       "type": 0,
       "value": "La Fusione rende obsoleti i termini 'Eth1' e 'Eth2'. Dal momento in cui avviene la corretta transizione al proof-of-stake tramite la Fusione, non esistono più due reti di Ethereum distinte: esiste un solo Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Scopri di più"
     }
   ],
   "TfNuWP": [
@@ -5147,6 +5495,12 @@
       "value": "Consigliato"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "non può"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5303,6 +5657,12 @@
       "value": "Inglese"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine è un client del livello di consenso di Ethereum ad alte prestazioni scritto in Rust, progettato con una forte attenzione alla velocità e alla sicurezza. La sua architettura orientata alle prestazioni lo rende adatto a un'ampia gamma di utenti, dai grandi operatori istituzionali ai singoli staker domestici che operano su macchine con risorse limitate."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5447,6 +5807,12 @@
     {
       "type": 0,
       "value": "~25 minuti"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Cosa cambia per i validatori di Tipo 0 nell'aggiornamento Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5595,16 +5961,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": questo software viene aggiornato per richiedere agli utenti di fornire un indirizzo di prelievo durante la generazione di chiavi. Nel frattempo, potrebbe essere necessario controllare “Avanzate” durante la configurazione per inserire un indirizzo di prelievo."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5707,6 +6063,12 @@
       "value": "Nota: l'ora RTC (orologio in tempo reale) potrebbe essere impostata sul fuso orario locale anziché su UTC, specialmente con una VM con l'orologio configurato in Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Documentazione di Geth su Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5737,6 +6099,18 @@
     {
       "type": 0,
       "value": "Perché c'è un'attesa?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Saldo effettivo massimo / consolidamenti"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Aggiungendo fondi a un conto che non ha ancora raggiunto il suo saldo effettivo massimo, puoi aumentare il saldo effettivo di staking del tuo validatore, che viene utilizzato per calcolare sia le ricompense che le penalità. Il tuo saldo effettivo è determinato dal tuo saldo reale e aumenta/diminuisce in unità intere."
     }
   ],
   "ZsXdlw": [
@@ -5842,7 +6216,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "archivia sempre il tuo mnemonico in maniera sicura"
+      "value": "archiviare sempre il tuo mnemonico in maniera sicura"
     }
   ],
   "aozN2h": [
@@ -5919,6 +6293,20 @@
       "value": "Assicurati di avere spazio sufficiente sul disco fino a quando eseguirai la manutenzione sul nodo."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Eccezione di tipo 2: i validatori che utilizzano credenziali 0x02 non entrano nello sweep periodico a meno che (a) non detengano più di "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH o (b) l'indirizzo di prelievo non chiami esplicitamente partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5973,6 +6361,12 @@
     {
       "type": 0,
       "value": "In caso contrario, passa alla domanda successiva"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra aggiunge l'EIP-7002. Se il tuo validatore ha già credenziali di tipo 1 o di tipo 2, puoi invece inviare una chiamata exitValidator() del livello di esecuzione dall'indirizzo di prelievo: non è richiesta alcuna chiave BLS o interazione con il client del validatore."
     }
   ],
   "bxU6sX": [
@@ -6045,6 +6439,12 @@
       "value": "Conto di esecuzione"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine è un client del livello di consenso di Ethereum ad alte prestazioni."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6073,6 +6473,28 @@
     {
       "type": 0,
       "value": "Ethereum utilizza la proof-of-stake per raggiungere il consenso."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Credenziali BLS: quando non viene fornito alcun indirizzo di prelievo, ethstaker-deposit-cli v1.3.0 e versioni precedenti generano credenziali di prelievo con la "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " derivata tramite mnemonici nel formato "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". A partire dalla v1.3.1, la CLI richiede un indirizzo di prelievo e non può più crearle. Questo formato non è compatibile con i prelievi della Beacon Chain e deve essere aggiornato alle credenziali dell'indirizzo Ethereum per abilitare i prelievi. Il Launchpad non accetta più dati di deposito con credenziali di tipo 0 e, dopo l'aggiornamento Hegotá, la rete non creerà più nuovi validatori di tipo 0."
     }
   ],
   "cZHvCU": [
@@ -6331,6 +6753,32 @@
     {
       "type": 0,
       "value": "Carica un file json valido."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " I depositi duplicati con la stessa chiave pubblica del file di chiavi saranno considerati come un doppio deposito. Se questo saldo supera il saldo effettivo massimo del tuo conto ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), l'eccedenza non verrà conteggiata nel tuo stake. L'eccedenza viene prelevata sulle credenziali di prelievo che il validatore ha già, non sull'indirizzo in questo file. Se il validatore esistente è di tipo 0, l'eccedenza rimane bloccata finché non viene convertita con un messaggio BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6629,6 +7077,18 @@
       "value": "La sincronizzazione del tuo client d'esecuzione potrebbe richiedere qualche giorno nel peggiore dei casi."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "supporta ricariche / prelievi parziali manuali"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(supporta credenziali di tipo 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6645,6 +7105,12 @@
     {
       "type": 0,
       "value": "Maggiori informazioni sull'ambiente virtuale"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Inserisci un indirizzo di prelievo valido qui sopra per vedere il comando. Senza di esso, ethstaker-deposit-cli v1.3.0 e versioni precedenti generano dati di deposito di tipo 0, che il Launchpad non accetta."
     }
   ],
   "g8+DBf": [
@@ -6701,6 +7167,20 @@
       "value": "Ultimi benchmark Reth"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "È in discussione una proposta per ritirare i restanti validatori di tipo 0 in un futuro aggiornamento ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": "). Non è stata confermata."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6717,6 +7197,12 @@
     {
       "type": 0,
       "value": "SÌ"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "È richiesto un indirizzo di prelievo. Senza di esso, Wagyu Key Gen ed ethstaker-deposit-cli v1.3.0 e versioni precedenti generano credenziali di prelievo di tipo 0 (BLS), che il Launchpad non accetta più per i nuovi validatori."
     }
   ],
   "gsuLMm": [
@@ -6919,26 +7405,10 @@
       "value": "Comprendo l'importanza di mantenere il mio validatore online e aggiornato."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Sono detti anche \"prelievi parziali\" o \"pagamenti delle ricompense\", dato che i rimanenti "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " restano bloccati e in staking."
+      "value": "Grandine è sviluppato in Rust e offerto con licenza GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7067,12 +7537,6 @@
       "value": " depositi"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Non è stato impostato un indirizzo di prelievo per questi validatori. I fondi e le ricompense in staking non saranno bloccati finché non saranno fornite le credenziali di prelievo."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7107,6 +7571,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Usa "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " per sincronizzare la rete di prova Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7311,20 +7789,6 @@
     {
       "type": 0,
       "value": "Tempo di completamento"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "A partire dall'aggiornamento Shanghai/Capella, sono stati abilitati i prelievi sulla beacon chain, con l'inserimento di "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Questa proposta di miglioramento di Ethereum consente di prelevare automaticamente le ricompense a livello di esecuzione, e fornisce anche un modo ai validatori usciti di sbloccare l'intero saldo, senza la necessità di gas."
     }
   ],
   "kTt/ND": [
@@ -7609,6 +8073,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(supporta credenziali di tipo 2 e increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7663,10 +8133,10 @@
       "value": "Epoca di attivazione"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
-      "value": "Utilizza la "
+      "value": "Usa "
     },
     {
       "type": 1,
@@ -7674,7 +8144,7 @@
     },
     {
       "type": 0,
-      "value": " per sincronizzare la rete di test Hoodi."
+      "value": " per sincronizzare la rete di prova Hoodi."
     }
   ],
   "mAZHi2": [
@@ -7979,6 +8449,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Novità in Pectra: l'indirizzo di prelievo può chiamare partialWithdraw(amount) per prelevare un importo personalizzato da un validatore di tipo 2 senza uscire."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8197,28 +8673,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Il limite del saldo effettivo è pari a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8253,6 +8707,44 @@
     {
       "type": 0,
       "value": "Nimbus cerca gli archivi chiavi nella tua cartella di validatori."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Per i validatori di tipo 2 (0x02) il saldo si capitalizza fino a "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". L'eccedenza oltre "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " può essere prelevata manualmente in qualsiasi momento e avverrà automaticamente se supera "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8321,6 +8813,28 @@
       "value": "Riepilogo depositi"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Hai la possibilità di aggiungere fondi al tuo conto validatore, a condizione che il tuo saldo non abbia già raggiunto il suo saldo effettivo massimo (\"EB massimo\", l'importo in grado di contribuire al tuo stake). Puoi anche usarlo per ricaricare se il tuo conto validatore è vicino al saldo di espulsione di "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8331,28 +8845,6 @@
     {
       "type": 0,
       "value": "Metti in staking altri fondi"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Credenziali BLS: di default, deposit CLI genera credenziali di prelievo tramite la "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " tratta da mnemonici in formato "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Tale formato non è compatibile con i prelievi sulla beacon chain; per abilitare i prelievi è necessario l'aggiornamento alle credenziali di indirizzo Ethereum."
     }
   ],
   "qA/iot": [
@@ -8597,16 +9089,16 @@
       "value": "Ti verrà chiesto di firmare un messaggio con il tuo portafoglio. L'elaborazione delle uscite non è immediata, quindi tieni conto che il completamento potrebbe richiedere diversi giorni."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Comprendo che se non fornisco un indirizzo di prelievo con il mio deposito iniziale i miei fondi resteranno bloccati e l{onlyWay} di prelevarli è tramite il mio mnemonico."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Rischi del software"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Inserisci un indirizzo di prelievo quando l'app te lo chiede. Potrebbe essere necessario selezionare “Avanzate” per vedere il campo. Non lasciarlo vuoto: Wagyu Key Gen genererebbe dati di deposito di tipo 0, che il Launchpad non accetta."
     }
   ],
   "rswUPu": [
@@ -8681,20 +9173,6 @@
       "value": "Un client di consenso con particolare attenzione alla velocità e alla sicurezza. Creato da Sigma Prime, una società di sicurezza informatica e ingegneria software che ha finanziato Lighthouse insieme all'Ethereum Foundation, Consensy e privati."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "In caso contrario, ho inviato un messaggio "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " firmato con le mie chiavi di prelievo BLS per aggiornare le mie credenziali di prelievo."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8707,10 +9185,92 @@
       "value": "CPU e RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatore utilizza"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatori utilizzano"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " credenziali di prelievo di tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Invece di un nuovo tipo di transazione utilizzato affinché gli staker richiedano manualmente prelievi, i conti vengono controllati automaticamente per il saldo in eccesso ammissibile a intervalli di pochi giorni. Tutti i validatori sono controllati su un ciclo infinito, e qualsiasi ricompensa disponibile o fondi usciti sono automaticamente “spinti” in un conto di prelievo fornito."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Il saldo effettivo massimo per qualsiasi conto con credenziali di prelievo di tipo 0 (BLS) o di tipo 1 (prelievi periodici) è "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Questi conti non beneficiano di saldi superiori a "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", ma possono essere aggiornati a un conto composto di tipo 2 per supportare un saldo effettivo massimo aumentato di "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8749,6 +9309,28 @@
     {
       "type": 0,
       "value": "Lista di controllo"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Il saldo superiore a "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " verrà automaticamente messo in staking, richiedendo l'elaborazione della coda di attivazione e un ritardo."
     }
   ],
   "sraQ3P": [
@@ -8961,86 +9543,6 @@
       "value": " nella rete."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Credenziali di esecuzione: se desideri effettuare un prelievo verso l'indirizzo del tuo portafoglio di esecuzione puoi configurare un \"indirizzo di prelievo eth1\" utilizzando "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " quando esegui deposit CLI. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Un "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " viene elaborato quando un validatore attivo ha raggiunto il massimo saldo effettivo di "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " e dispone di un saldo totale superiore a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Poiché un singolo validatore non può ottenere ricompense su un saldo in eccesso rispetto a "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", eventuali saldi in eccesso di tali conti saranno prelevati automaticamente verso il loro indirizzo Ethereum."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9087,6 +9589,28 @@
       "value": "Ulteriori informazioni sull'aggiornamento di un validatore con credenziali di tipo 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "I validatori di tipo 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") non hanno un indirizzo di prelievo, quindi non possono essere trovati qui. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": " prima."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9105,16 +9629,28 @@
       "value": "Diventa validatore con Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Credenziali di esecuzione: se desideri prelevare all'indirizzo del tuo portafoglio di esecuzione, puoi impostare un “indirizzo di prelievo eth1” utilizzando "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " quando esegui la CLI di deposito. Questo è richiesto per i nuovi validatori. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Nethermind, client di esecuzione di Ethereum sviluppato in .NET, vanta prestazioni da leader del settore nella sincronizzazione e nell'elaborazione tip-of-chain."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Test su Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9223,10 +9759,22 @@
       "value": "Questo si verifica 256 epoche dopo l'epoca di uscita, che richiede ~27,3 ore."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Documentazione di Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Esegui il comando seguente per avviare l'app"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Test su Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9275,10 +9823,52 @@
       "value": "Maggiori informazioni sulla proof of stake"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Questi depositi non includono un indirizzo di prelievo e non possono essere utilizzati. Torna indietro e carica i dati di deposito generati con un indirizzo di prelievo."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Esegui il comando seguente:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Usa "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " per sincronizzare la rete di prova Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "I validatori di Tipo 0 non hanno un indirizzo di prelievo. Non possono utilizzare prelievi parziali, consolidamento o uscite attivate da un portafoglio. Inoltre, non possono registrare una chiave post-quantistica secondo "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", previsto per l'aggiornamento Hegotá: questo EIP accetta solo validatori di Tipo 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). La conversione al Tipo 1, seguita dall'aggiornamento al Tipo 2, è fortemente raccomandata per la massima protezione e la preparazione quantistica."
     }
   ],
   "wtTeex": [
@@ -9347,6 +9937,26 @@
     {
       "type": 0,
       "value": "Il validatore ha completato il processo di uscita?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Ti guideremo nell'impostazione di un indirizzo di prelievo per il tuo validatore quando genererai le sue chiavi. È richiesto un indirizzo di prelievo: riceve le tue ricompense e i tuoi prelievi e non può essere modificato una volta impostato."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Oppure, per un validatore di tipo 0 esistente, ho inviato un messaggio "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " firmato con le mie chiavi di prelievo BLS per aggiornare le mie credenziali di prelievo."
     }
   ],
   "xMOzv2": [
@@ -9431,6 +10041,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " è un campo di 32 byte associato a ogni validatore, impostato inizialmente durante il deposito, per verificare la destinazione dei prelievi validi. Esistono tre tipi di credenziali di prelievo: credenziali BLS (tipo 0, o "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), credenziali di esecuzione (indirizzo Ethereum) (tipo 1, o "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") e credenziali composte (tipo 2, o "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9457,6 +10101,44 @@
     {
       "type": 0,
       "value": "Besu è scritto in Java e rilasciato con licenza Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Il saldo effettivo del validatore è al massimo? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " per il tipo 1; fino a "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " per il tipo 2)"
     }
   ],
   "xrCRnH": [
@@ -9595,6 +10277,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Configura Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9617,6 +10305,12 @@
     {
       "type": 0,
       "value": "Le tue precedenti credenziali di prelievo BLS"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtra i tuoi validatori per indice o chiave pubblica"
     }
   ],
   "z63I56": [
@@ -9757,32 +10451,6 @@
     {
       "type": 0,
       "value": ". Si tratta di un insieme di metodi JSON RPC che possono essere utilizzati per comunicare tra i due livelli client."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " I depositi duplicati con la stessa chiave pubblica del file di chiavi saranno considerati un doppio deposito. Se tale saldo risulta superiore al saldo effettivo massimo del tuo conto ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), l'importo in eccesso non verrà aggiunto alla tua quota. Ipotizzando che sia stato configurato un indirizzo di prelievo, tali fondi saranno redistribuiti automaticamente dopo l'attivazione del conto. Se non è stato fornito alcun indirizzo di prelievo i fondi resteranno bloccati fino a che non ne verrà fornito uno."
     }
   ]
 }

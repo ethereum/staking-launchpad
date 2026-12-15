@@ -53,6 +53,12 @@
       "value": "migrasikan dana ke"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Pelajari lebih lanjut di Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Waktu nyala validator"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Saya memahami bahwa saya tidak akan dapat menarik dana saya jika kehilangan frasa mnemonik saya."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Harap tunggu untuk menjadi aktif"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Jenis 0 sedang dihapus secara bertahap. Setelah peningkatan jaringan Hegotá, deposit yang akan membuat validator Jenis 0 baru dilewati dan "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " hilang secara permanen ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Validator Jenis 0 yang ada tetap berfungsi, tetapi mengonversi ke Jenis 1, lalu meningkatkan ke Jenis 2, sangat disarankan untuk perlindungan maksimal dan kesiapan kuantum. Proposal untuk menghentikan validator Jenis 0 yang tersisa di peningkatan mendatang ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") sedang dalam diskusi. Hal ini belum dikonfirmasi."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Polandia"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Dana terkunci di rantai suar hingga alamat penarikan eksekusi diberikan"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Validator ini harus tetap online hingga jangka waktu keluar tercapai."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "Pada putaran tanpa akhir, setiap akun validator terus dievaluasi atas kelayakan penarikan ETH (yang ada dua jenis, selengkapnya tentang hal ini dijelaskan di bawah). Validator diproses secara berurutan berdasarkan nomor indeks, yang awalnya dimulai dari 0, dengan setiap pengusul berikutnya melanjutkan dari nomor yang terakhir."
+      "value": "Menjadi validator dengan Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Pastikan Anda memiliki kontrol atas alamat ini karena ini tidak dapat diubah. Memberikan akun dari bursa terpusat tidak disarankan. Penyimpanan dingin sangat disarankan."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " menggunakan jenis kredensial penarikan yang tidak didukung oleh Launchpad. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " dengan kredensial penarikan Jenis 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") atau Jenis 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -605,6 +663,44 @@
       "value": "Jika Anda tidak memberikan alamat kepada klien, Anda tidak akan menerima biaya transaksi saat validator mengusulkan blok."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Ini juga disebut sebagai “penarikan sebagian” atau “pembayaran imbalan” karena saldo yang tersisa tetap terkunci dan ditaruhkan ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " untuk Jenis 1, bervariasi hingga "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " untuk Jenis 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -677,6 +773,36 @@
       "value": "Permintaan konsolidasi masuk ke antrian terpisah dengan sedikit biaya, yang ditampilkan sebagai jumlah pengiriman transaksi. Biayanya minimal ketika antrian pendek, dengan sedikit buffer ditambahkan untuk mencegah penolakan dari lonjakan aktivitas mendadak."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Catatan: Saldo di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " akan hilang sementara dari saldo yang ditampilkan di atas saat diproses melalui antrean aktivasi. Lihat "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " untuk detailnya."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -699,20 +825,6 @@
     {
       "type": 0,
       "value": "Migrasikan dan keluar dari validator"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Jika alamat penarikan tidak ditetapkan pada saat melakukan deposit, dana Anda akan terkunci hingga alamat tersebut diberikan. Kunci penarikan default dapat dihasilkan dari mnemonic Anda untuk mengautentikasi perubahan satu kali guna menambahkan alamat penarikan. Ingatlah untuk "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Baris perintah dengan bendera"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Anda memiliki opsi untuk menambahkan dana ke akun validator, selama saldo Anda belum mencapai saldo efektif maksimum (\"max EB\", jumlah yang mampu berkontribusi pada taruhan Anda). Anda juga dapat menggunakannya untuk menambah saldo jika akun validator Anda mendekati saldo ejeksi "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Pembaruan terminologi ini hanya mengubah konvensi penamaan; ini tidak mengubah tujuan atau peta jalan Ethereum."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", yang dijadwalkan untuk peningkatan jaringan Hegotá, menghentikan pembuatan validator Jenis 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") baru. Setelah peningkatan, jaringan melewati deposit apa pun yang akan membuat validator Jenis 0 baru, dan "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " tetap berada di kontrak deposit tanpa pengembalian dana. Ini termasuk deposit yang dilakukan sebelum peningkatan yang masih menunggu di antrean deposit saat diaktifkan. Launchpad sudah menolak data deposit dengan kredensial Jenis 0. Jika Anda memiliki data deposit yang dibuat tanpa alamat penarikan, misalnya oleh versi alat yang lebih lama, jangan gunakan itu: buat data deposit baru dengan alamat penarikan."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " setiap 70 hari."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Jenis 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Bagian 2 - Selama penyiapan"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Tambahkan alamat penarikan dengan panduan BTEC"
     }
   ],
   "3zCA2i": [
@@ -1171,20 +1299,6 @@
     {
       "type": 0,
       "value": "Mengapa skala geser? Kami tidak akan membahas detail yang berlebihan di sini, intinya adalah perlu ada jumlah validator minimum (dan karenanya jumlah minimum yang dipertaruhkan) agar jaringan berfungsi dengan baik. Jadi, demi mendorong lebih banyak validator untuk bergabung, penting agar suku bunga tetap tinggi hingga jumlah minimum ini tercapai."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Jika Anda bersiap melakukan deposit untuk mengaktifkan validator baru, Anda dapat (dan harus) memberikan alamat penarikan dengan deposit awal Anda. Ini dilakukan pada saat pembuatan kunci, dan kemudian disertakan dalam file json data deposit "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": " yang dikirimkan bersama transaksi deposit ETH Anda."
     }
   ],
   "4hb+GK": [
@@ -1393,48 +1507,10 @@
       "value": "Aktif Secara Online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "EB max untuk akun apa pun dengan kredensial penarikan Jenis 0 (BLS) atau Jenis 1 (penarikan reguler) adalah "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Akun ini tidak mendapatkan manfaat dari saldo di atas "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", tetapi dapat ditingkatkan menjadi akun penggabungan Jenis 2 untuk mendukung peningkatan EF maksimum dari "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
-      "value": "tinggalkan"
+      "value": "meninggalkan"
     }
   ],
   "6NyPVb": [
@@ -1461,6 +1537,12 @@
       "value": "Anda dapat meningkatkan saldo efektif validator ini dengan melakukan isi ulang"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Dokumentasi Besu di Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1485,44 +1567,18 @@
       "value": "TICKER_NAME"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Gunakan "
+      "value": "Masukkan "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": " untuk menyinkronkan jaringan percobaan Hoodi."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " adalah field 32-bita yang dikaitkan dengan setiap validator, yang awalnya ditetapkan saat melakukan deposit, untuk memverifikasi tujuan penarikan yang valid. Saat ini, ada dua jenis kredensial penarikan: kredensial BLS (Jenis 0, atau "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") dan kredensial eksekusi (alamat Ethereum) (Jenis 1, atau "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " sebagai alamat penarikan saat aplikasi memintanya. Anda mungkin perlu mencentang “Advanced” untuk melihat bidang tersebut. Jangan biarkan kosong: Wagyu Key Gen akan membuat data deposit Jenis 0, yang tidak diterima oleh Launchpad."
     }
   ],
   "6z/+77": [
@@ -1591,6 +1647,12 @@
     {
       "type": 0,
       "value": "Bergantung metode mana yang Anda gunakan untuk membuat kunci:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Lihat detail validator dan antrean di Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1787,6 +1849,36 @@
       "value": "Jangan nonaktifkan validator Anda hingga jangka waktu ini dicapai."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = \"Jenis 2\" = Akun penggabungan = Saldo dapat tumbuh di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1875,6 +1967,36 @@
       "value": "Demi keamanan, kami menyarankan Anda memutuskan koneksi dari internet untuk menyelesaikan langkah ini."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Data deposit yang dibuat tanpa alamat penarikan menggunakan kredensial Jenis 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Setelah peningkatan jaringan Hegotá, deposit yang akan membuat validator Jenis 0 baru dilewati dan "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " hilang secara permanen, sehingga Launchpad tidak menerima file-file ini. Ingatlah untuk "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1887,6 +2009,12 @@
     {
       "type": 0,
       "value": " ETH pada stake?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Kesiapan pasca-kuantum untuk penaruh"
     }
   ],
   "9JktQX": [
@@ -1997,6 +2125,12 @@
     {
       "type": 0,
       "value": "API Mesin"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Dana terkunci di Rantai Suar hingga alamat penarikan eksekusi diberikan. Validator Jenis 0 baru tidak dapat dibuat setelah peningkatan Hegotá."
     }
   ],
   "9uOFF3": [
@@ -2123,12 +2257,6 @@
       "value": "Khususnya, saat memulai klien validator lighthouse, Anda dapat mengarahkannya ke direktori dengan keystore Anda yang kemudian akan mengimpor keystore Anda dan secara interaktif meminta sandi Anda. Jika Anda tidak memberikan kata sandi, lighthouse akan memintanya lagi setiap kali dinyalakan."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Jika Anda tidak memberikan alamat penarikan sebelum melakukan penyetoran, Anda perlu melakukan langkah tambahan untuk memperbarui kunci dan mengaktifkan penarikan. Sementara itu, dana akan dikunci."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2145,6 +2273,12 @@
     {
       "type": 0,
       "value": "Isi ulang validator"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Dokumentasi instalasi Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2247,6 +2381,28 @@
       "value": "Saldo efektif"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Jika Anda bersiap untuk melakukan deposit guna mengaktifkan validator baru, Anda harus memberikan alamat penarikan dengan deposit awal Anda. Ini dilakukan pada saat pembuatan kunci, dan kemudian disertakan dalam file json data deposit Anda "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " yang dikirimkan dengan transaksi deposit ETH Anda. Data deposit tanpa alamat penarikan menggunakan kredensial Jenis 0, yang tidak lagi diterima oleh Launchpad. Setelah peningkatan jaringan Hegotá, jaringan melewati deposit yang akan membuat validator Jenis 0 baru dan "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " hilang secara permanen."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2331,6 +2487,28 @@
     {
       "type": 0,
       "value": "Saya telah meninjau daftar periksa dan memahami cara kerja penarikan."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Demikian pula, ada juga "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", yang membatasi seberapa cepat validator dapat "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " jaringan. Ini untuk alasan keamanan. Antrean keluar mencegah sebagian besar ETH berpotensi digunakan dalam serangan dan kemudian dengan cepat keluar dari jaringan secara bersamaan."
     }
   ],
   "CT+gEC": [
@@ -2525,6 +2703,12 @@
       "value": "Klien mendukung Prometheus dan Grafana untuk membantu Anda memvisualisasikan metrik waktu nyata yang penting tentang validator Anda."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Buat data deposit baru"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2623,20 +2807,6 @@
     {
       "type": 0,
       "value": " yang dapat dieksekusi"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Gunakan "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": " untuk menyinkronkan jaringan percobaan Hoodi."
     }
   ],
   "EPCHZV": [
@@ -2889,6 +3059,12 @@
       "value": "Ketentuan layanan"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2945,12 +3121,6 @@
     {
       "type": 0,
       "value": "Seberapa parah saya akan dihukum karena offline?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Tidak dimungkinkan meminta ETH yang akan ditarik dengan jumlah tertentu secara manual"
     }
   ],
   "GUDhpC": [
@@ -3043,6 +3213,52 @@
       "value": "Menambahkan dana ke validator yang belum mencapai saldo efektif maksimum dapat meningkatkan imbalan dan penalti."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Validator Jenis 0 yang ada tetap berfungsi, dan isi ulang ke mereka masih diproses. Mengonversi ke Jenis 1 dengan pesan "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": ", lalu meningkatkan ke Jenis 2, sangat disarankan untuk perlindungan maksimal dan kesiapan kuantum. Pendaftaran kunci pasca-kuantum ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") hanya menerima validator Jenis 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "), dan proposal untuk menghentikan validator Jenis 0 yang tersisa di peningkatan mendatang ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") sedang dalam diskusi. Hal ini belum dikonfirmasi. Lihat "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " untuk lebih lanjut tentang kesiapan pasca-kuantum."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3059,12 +3275,6 @@
     {
       "type": 0,
       "value": "Konfigurasikan klien eksekusi Anda"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Menetapkan alamat penarikan dianggap sebagai praktik keamanan terbaik. Jika ini tidak diberikan sekarang, dana deposit Anda akan tetap dikunci di Rantai Suar hingga alamat diberikan. Membuka kunci akan memerlukan penandatanganan pesan dengan kunci penarikan BLS Anda, yang dihasilkan dari frase benih mnemonic (jadi jaga agar tetap aman)."
     }
   ],
   "HXvZ2L": [
@@ -3301,6 +3511,28 @@
     {
       "type": 0,
       "value": "Rantai suar mendorong penarikan sebagai operasi"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Untuk validator Jenis 1 (0x01) saldo apa pun > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " diantrekan untuk disapu ke alamat penarikan."
     }
   ],
   "IwrKbS": [
@@ -3601,6 +3833,12 @@
       "value": "bergabung"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Keluar yang dipicu EL & penarikan sebagian"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3615,6 +3853,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Alamat ini gagal dalam checksum-nya, yang biasanya berarti salah ketik. Periksa, atau salin lagi dari dompet Anda."
     }
   ],
   "KgJB0t": [
@@ -3749,6 +3993,60 @@
       "value": "Terima kasih telah mendukung jaringan Ethereum!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Sejak peningkatan Shanghai/Capella (Maret 2023) dan Pectra (Mei 2025), penarikan telah diaktifkan di Rantai Suar, dengan penyertaan "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " dan "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". Untuk validator Jenis 1 (0x01), hadiah di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " secara otomatis ditarik ke lapisan eksekusi. Validator Jenis 2 (0x02) yang diperkenalkan oleh Pectra menggabungkan hadiah secara otomatis hingga "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Kedua jenis mendukung penarikan penuh untuk validator yang keluar—tidak diperlukan gas."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3879,12 +4177,6 @@
       "value": "Wagyu Key Gen GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Geth di dokumentasi Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3907,6 +4199,20 @@
     {
       "type": 0,
       "value": "Transaksi gagal"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Saya mengerti bahwa saya harus mengatur alamat penarikan yang saya kendalikan saat membuat kunci saya, dan bahwa itu "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " diubah nanti."
     }
   ],
   "Mlc7Vr": [
@@ -4069,6 +4375,16 @@
       "value": "Jaringan Utama"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " mencampur jenis kredensial penarikan. Unggah file di mana setiap validator menggunakan jenis yang sama, seperti yang dihasilkan dari satu kali menjalankan alat deposit."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4123,6 +4439,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "Pada putaran yang tidak pernah berakhir, setiap akun validator terus dievaluasi untuk penarikan ETH yang memenuhi syarat (penarikan sebagian dan penuh, lebih lanjut tentang ini di bawah). Validator diproses secara berurutan berdasarkan nomor indeks, awalnya dimulai dari 0, dengan setiap pengusul berikutnya melanjutkan dari tempat pengusul terakhir berhenti."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4153,6 +4475,20 @@
     {
       "type": 0,
       "value": "Pecahan"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Data deposit yang dibuat tanpa alamat penarikan menggunakan kredensial Jenis 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), yang tidak lagi diterima oleh Launchpad untuk validator baru. Setelah peningkatan jaringan Hegotá, deposit ini dilewati dan dana hilang secara permanen."
     }
   ],
   "O4kYrf": [
@@ -4293,44 +4629,6 @@
     {
       "type": 0,
       "value": " validator Anda"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Demikian halnya, ada juga "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", yang membatasi seberapa cepat validator dapat "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " jaringan. Ini untuk alasan keamanan. Mengingat setiap validator dibatasi hingga saldo efektif maksimum "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", hal ini mencegah sebagian besar ETH kemungkinan digunakan dalam serangan lalu dengan cepat keluar dari jaringan sekaligus."
     }
   ],
   "P+nziG": [
@@ -4485,10 +4783,58 @@
       "value": "papan klip"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " menggunakan kredensial penarikan Jenis 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), yang tidak lagi diterima oleh Launchpad untuk validator baru. Setelah peningkatan jaringan Hegotá, jaringan melewati deposit ini dan "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " hilang secara permanen. Ini termasuk deposit untuk validator baru yang masih dalam antrean deposit tertunda saat peningkatan diaktifkan. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " dengan alamat penarikan untuk membuat akun Jenis 1 atau Jenis 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Ethereum dimulai pada tanggal 30 Juli 2015. Ukurannya terus bertambah dari waktu ke waktu, dan pengenalan Danksharding juga akan meningkatkan persyaratan penyimpanan, memori, dan bandwidth."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Masukkan alamat penarikan selama pembuatan kunci. Versi saat ini masih memungkinkan Anda membiarkannya kosong, yang menghasilkan data deposit Jenis 0. Anda mungkin harus mencentang “Advanced” selama penyiapan untuk melihat bidang tersebut."
     }
   ],
   "QKFeMq": [
@@ -4591,6 +4937,12 @@
       "value": "Transaksi ditolak"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Lebih lanjut tentang Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4665,22 +5017,10 @@
       "value": "Validator target tidak terkait dengan dompet Anda saat ini!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Kami akan memandu Anda dalam menetapkan alamat penarikan untuk validator. Ini dianggap sebagai praktik terbaik, dan sangat disarankan untuk alasan keselamatan dan keamanan."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Penarikan reguler"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Besu di dokumentasi Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4733,12 +5073,6 @@
       "value": "."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Dengan menambahkan dana ke akun yang belum mencapai EB max, Anda dapat meningkatkan saldo penaruhan efektif validator yang digunakan untuk menghitung imbalan maupun penalti. Saldo efektif ditentukan dari saldo sebenarnya, dan peningkatan/penurunan dalam satuan bilangan bulat penuh."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4763,13 +5097,7 @@
       "value": "Eksekusi file yang baru saja Anda unduh."
     }
   ],
-  "SPebP1": [
-    {
-      "type": 0,
-      "value": "Saldo baru"
-    }
-  ],
-  "SVUntz": [
+  "SJwShP": [
     {
       "type": 0,
       "value": "Perhatikan bahwa setelah pengguna memiliki kredensial penarikan "
@@ -4780,7 +5108,21 @@
     },
     {
       "type": 0,
-      "value": " dan telah menyiarkan keluar sukarela, tidak diperlukan tindakan lebih lanjut hingga pemrosesan selesai."
+      "value": " atau "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " dan telah menyiarkan keluar sukarela, tidak ada tindakan lebih lanjut yang diperlukan hingga pemrosesan selesai."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Saldo baru"
     }
   ],
   "SaR1pU": [
@@ -4925,6 +5267,12 @@
     {
       "type": 0,
       "value": "Istilah 'Eth1' dan 'Eth2' sudah tidak digunakan lagi dengan Penggabungan. Sejak keberhasilan transisi ke bukti taruhan melalui Penggabungan, tidak ada lagi dua jaringan Ethereum berbeda; hanya ada Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Pelajari lebih lanjut"
     }
   ],
   "TfNuWP": [
@@ -5151,6 +5499,12 @@
       "value": "Direkomendasikan"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "tidak dapat"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5307,6 +5661,12 @@
       "value": "Bahasa Inggris"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine adalah klien lapisan konsensus Ethereum berkinerja tinggi yang dibangun di Rust, dirancang dengan fokus kuat pada kecepatan dan keamanan. Arsitektur berorientasi kinerjanya membuatnya sangat cocok untuk berbagai pengguna—dari operator institusional besar hingga penaruh rumahan individu yang menjalankan node pada mesin dengan sumber daya terbatas."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5451,6 +5811,12 @@
     {
       "type": 0,
       "value": "~25 menit"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Apa yang berubah untuk validator Jenis 0 dalam peningkatan Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5599,16 +5965,6 @@
       "value": " saya."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Perangkat lunak ini sedang diperbarui agar mengharuskan pengguna memberikan alamat penarikan selama pembuatan kunci. Sementara itu, Anda harus mencentang “Lanjutan” selama penyiapan untuk memasukkan alamat penarikan."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5711,6 +6067,12 @@
       "value": "Catatan: waktu RTC (Real-Time Clock) dapat disetel ke zona waktu lokal Anda, bukan UTC, terutama di VM yang jamnya dikonfigurasi di Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Dokumentasi Geth di Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5737,6 +6099,18 @@
     {
       "type": 0,
       "value": "Mengapa ada waktu tunggu?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Saldo Efektif Maks / konsolidasi"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Dengan menambahkan dana ke akun yang belum mencapai saldo efektif (EB) maksimumnya, Anda dapat meningkatkan saldo efektif penaruhan validator Anda yang digunakan untuk menghitung hadiah dan penalti. Saldo efektif Anda ditentukan dari saldo sebenarnya, dan bertambah/berkurang dalam unit bilangan bulat utuh."
     }
   ],
   "ZsXdlw": [
@@ -5842,7 +6216,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "selalu simpan mnemonic Anda dengan aman"
+      "value": "selalu menyimpan mnemonic Anda dengan aman"
     }
   ],
   "aozN2h": [
@@ -5919,6 +6293,20 @@
       "value": "Pastikan untuk memperhitungkan cukup ruang pada drive Anda sampai Anda menjalankan pemeliharaan pada node Anda."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Pengecualian Jenis 2: Validator yang menggunakan kredensial 0x02 tidak masuk ke dalam penyapuan berkala kecuali (a) mereka memiliki lebih dari "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH atau (b) alamat penarikan secara eksplisit memanggil partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5969,6 +6357,12 @@
     {
       "type": 0,
       "value": "Jika tidak, beralih ke pertanyaan berikutnya"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra menambahkan EIP-7002. Jika validator Anda sudah memiliki kredensial Jenis 1 atau Jenis 2, Anda dapat mengirimkan panggilan exitValidator() lapisan eksekusi dari alamat penarikan—tidak diperlukan interaksi kunci BLS atau klien validator."
     }
   ],
   "bxU6sX": [
@@ -6041,6 +6435,12 @@
       "value": "Akun eksekusi"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine adalah klien lapisan konsensus Ethereum berkinerja tinggi."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6069,6 +6469,28 @@
     {
       "type": 0,
       "value": "Ethereum menggunakan bukti taruhan untuk mencapai konsensus."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Kredensial BLS: Ketika tidak ada alamat penarikan yang diberikan, ethstaker-deposit-cli v1.3.0 dan versi sebelumnya membuat kredensial penarikan dengan "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " yang diturunkan melalui mnemonik dalam format "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". Mulai dari v1.3.1, CLI memerlukan alamat penarikan dan tidak dapat lagi membuat ini. Format ini tidak kompatibel dengan penarikan Rantai Suar dan harus diperbarui ke kredensial alamat Ethereum untuk mengaktifkan penarikan. Launchpad tidak lagi menerima data deposit dengan kredensial Jenis 0, dan setelah peningkatan Hegotá, jaringan tidak akan lagi membuat validator Jenis 0 yang baru."
     }
   ],
   "cZHvCU": [
@@ -6327,6 +6749,32 @@
     {
       "type": 0,
       "value": "Unggah file json yang valid."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Deposit duplikat dengan kunci publik file kunci yang sama akan dianggap sebagai deposit ganda. Jika saldo ini melebihi saldo efektif maksimum akun Anda ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), kelebihannya tidak akan dihitung ke dalam penaruhan Anda. Kelebihan tersebut ditarik ke kredensial penarikan yang sudah dimiliki validator, bukan ke alamat di file ini. Jika validator yang ada adalah Jenis 0, kelebihannya tetap terkunci sampai dikonversi dengan pesan BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6625,6 +7073,18 @@
       "value": "Menyinkronkan klien eksekusi Anda mungkin memakan waktu beberapa hari dalam skenario terburuk."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "mendukung isi ulang / penarikan sebagian manual"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(mendukung kredensial Jenis 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6641,6 +7101,12 @@
     {
       "type": 0,
       "value": "Lebih lanjut tentang virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Masukkan alamat penarikan yang valid di atas untuk melihat perintah. Tanpanya, ethstaker-deposit-cli v1.3.0 dan versi sebelumnya membuat data deposit Jenis 0, yang tidak diterima oleh Launchpad."
     }
   ],
   "g8+DBf": [
@@ -6697,6 +7163,20 @@
       "value": "Tolok Ukur Reth Terbaru"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Sebuah proposal untuk menghentikan validator Jenis 0 yang tersisa dalam peningkatan di masa mendatang ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") sedang dalam diskusi. Ini belum dikonfirmasi."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6713,6 +7193,12 @@
     {
       "type": 0,
       "value": "YA"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Alamat penarikan diperlukan. Tanpanya, Wagyu Key Gen dan ethstaker-deposit-cli v1.3.0 dan versi sebelumnya membuat kredensial penarikan Jenis 0 (BLS), yang tidak lagi diterima oleh Launchpad untuk validator baru."
     }
   ],
   "gsuLMm": [
@@ -6915,26 +7401,10 @@
       "value": "Saya memahami bahwa penting untuk menjaga validator saya tetap online dan terbarukan."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Ini juga disebut sebagai “penarikan parsial” atau “pembayaran imbalan” karena "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " yang tersisa tetap dikunci dan dipertaruhkan."
+      "value": "Grandine dibangun dengan Rust dan ditawarkan di bawah Lisensi GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7059,12 +7529,6 @@
       "value": "totalTxCount"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Alamat penarikan belum diatur untuk validator ini. Dana yang dipertaruhkan dan imbalan akan tetap dikunci hingga kredensial penarikan diberikan."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7099,6 +7563,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Gunakan "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " untuk menyinkronkan jaringan percobaan Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7303,20 +7781,6 @@
     {
       "type": 0,
       "value": "Waktu untuk penyelesaian"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Sejak peningkatan Shanghai/Capella, penarikan telah diaktifkan di Rantai Suar, dengan penyertaan "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Proposal Peningkatan Ethereum ini memungkinkan imbalan otomatis ditarik ke lapisan eksekusi, dan juga memberikan cara bagi validator yang keluar untuk membuka kunci seluruh saldo mereka—gas tidak diperlukan."
     }
   ],
   "kTt/ND": [
@@ -7601,6 +8065,12 @@
       "value": " Anda."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(mendukung kredensial Jenis 2 dan increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7655,7 +8125,7 @@
       "value": "Jangka Waktu Aktivasi"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
       "value": "Gunakan "
@@ -7967,6 +8437,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Baru di Pectra: Alamat penarikan dapat memanggil partialWithdraw(amount) untuk menarik jumlah khusus dari validator Jenis 2 tanpa keluar."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8185,28 +8661,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Apakah saldo efektif maksimal di "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8241,6 +8695,44 @@
     {
       "type": 0,
       "value": "Nimbus mencari keystore di folder validator Anda."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Untuk validator Jenis 2 (0x02), saldo mengalami penggabungan hingga "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Kelebihan di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " dapat ditarik secara manual kapan saja, dan akan terjadi secara otomatis jika melebihi "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8309,6 +8801,28 @@
       "value": "Ringkasan deposit"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Anda memiliki opsi untuk menambahkan dana ke akun validator Anda, selama saldo Anda belum mencapai saldo efektif maksimumnya (\"EB maks\", jumlah yang mampu berkontribusi pada penaruhan Anda). Anda juga dapat menggunakan ini untuk isi ulang jika akun validator Anda mendekati saldo batas pengusiran sebesar "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8319,28 +8833,6 @@
     {
       "type": 0,
       "value": "Pertaruhkan dana tambahan"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Kredensial BLS: Secara default, deposit CLI akan membuat kredensial penarikan dengan "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " yang diperoleh melalui mnemonic dalam format "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Format ini tidak kompatibel dengan penarikan Rantai Suar dan harus diperbarui ke kredensial alamat Ethereum untuk memungkinkan penarikan."
     }
   ],
   "qA/iot": [
@@ -8581,24 +9073,16 @@
       "value": "Anda akan diminta untuk menandatangani pesan dengan dompet Anda. Pemrosesan keluar tidak langsung dilakukan, jadi perhitungkan hingga beberapa hari sebelum selesai."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Saya memahami bahwa tidak memberikan alamat penarikan dengan setoran awal akan menyebabkan dana terkunci dan "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " untuk menarik dana saya memerlukan mnemonic."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Risiko perangkat lunak"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Masukkan alamat penarikan saat aplikasi memintanya. Anda mungkin perlu mencentang “Advanced” untuk melihat bidang tersebut. Jangan biarkan kosong: Wagyu Key Gen akan membuat data deposit Jenis 0, yang tidak diterima oleh Launchpad."
     }
   ],
   "rswUPu": [
@@ -8673,20 +9157,6 @@
       "value": "Klien konsensus dengan fokus utama pada kecepatan dan keamanan. Dibangun oleh Sigma Prime, perusahaan keamanan informasi dan rekayasa perangkat lunak yang telah mendanai Lighthouse bersama dengan Yayasan Ethereum, Consensys, dan perorangan."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Jika tidak, saya telah mengirimkan pesan "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " yang ditandatangani dengan kunci penarikan BLS untuk memperbarui kredensial penarikan saya."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8699,10 +9169,92 @@
       "value": "CPU dan RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validator menggunakan"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validator menggunakan"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " kredensial penarikan Jenis 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Alih-alih jenis transaksi baru yang akan digunakan bagi penaruh untuk meminta penarikan secara manual, akun otomatis diperiksa atas kelebihan saldo yang memenuhi syarat setiap beberapa hari. Semua validator diperiksa pada putaran tanpa akhir, dan imbalan yang tersedia atau dana yang dikeluarkan otomatis “didorong” ke akun penarikan yang diberikan."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "EB maks untuk akun mana pun dengan kredensial penarikan Jenis 0 (BLS) atau Jenis 1 (penarikan reguler) adalah "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Akun-akun ini tidak mendapat manfaat dari saldo di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", tetapi dapat ditingkatkan menjadi akun penggabungan Jenis 2 untuk mendukung peningkatan EB maks sebesar "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8741,6 +9293,28 @@
     {
       "type": 0,
       "value": "Daftar periksa"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Saldo di atas "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " akan secara otomatis ditaruhkan, yang memerlukan pemrosesan antrean aktivasi dan penundaan."
     }
   ],
   "sraQ3P": [
@@ -8953,82 +9527,6 @@
       "value": " dengan jaringan."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Kredensial eksekusi: Jika Anda ingin menarik ke alamat dompet eksekusi, Anda dapat mengatur “alamat penarikan eth1” menggunakan "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " saat menjalankan deposit CLI. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " diproses ketika validator aktif memiliki saldo efektif maksimal "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", dan memiliki total saldo lebih dari "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Satu validator tidak bisa mendapatkan imbalan atas kelebihan saldo lebih dari "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", sehingga akun ini akan memiliki saldo ekstra yang otomatis ditarik ke alamat Ethereum mereka."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9075,6 +9573,28 @@
       "value": "Lebih lanjut tentang meningkatkan validator dengan kredensial Tipe 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Validator Jenis 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") tidak memiliki alamat penarikan, sehingga tidak dapat ditemukan di sini. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": " terlebih dahulu."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9093,16 +9613,28 @@
       "value": "Menjadi validator dengan Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Kredensial eksekusi: Jika Anda ingin menarik ke alamat dompet eksekusi Anda, Anda dapat mengatur \"alamat penarikan eth1\" menggunakan "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " saat menjalankan CLI deposit. Ini diperlukan untuk validator baru. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Klien eksekusi Ethereum Nethermind, dibangun di .NET, memberikan performa terdepan di industri dalam sinkronisasi dan pemrosesan tip-of-chain."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Pengujian di Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9211,10 +9743,22 @@
       "value": "Ini terjadi 256 jangka waktu setelah jangka waktu keluar, yang butuh waktu ~27,3 jam."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Dokumentasi Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Jalankan perintah berikut untuk meluncurkan aplikasi"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Pengujian di Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9263,10 +9807,52 @@
       "value": "Lebih lanjut tentang Proof of Stake"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Deposit ini tidak menyertakan alamat penarikan dan tidak dapat digunakan. Kembali dan unggah data deposit yang dibuat dengan alamat penarikan."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Jalankan perintah berikut:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Gunakan "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " untuk menyinkronkan jaringan percobaan Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Validator Jenis 0 tidak memiliki alamat penarikan. Mereka tidak dapat menggunakan penarikan sebagian, konsolidasi, atau keluar yang dipicu dari dompet. Mereka juga tidak dapat mendaftarkan kunci pasca-kuantum di bawah "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", yang direncanakan untuk peningkatan Hegotá; EIP tersebut hanya menerima validator Jenis 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Mengonversi ke Jenis 1, lalu meningkatkan ke Jenis 2, sangat disarankan untuk perlindungan maksimum dan kesiapan kuantum."
     }
   ],
   "wtTeex": [
@@ -9335,6 +9921,26 @@
     {
       "type": 0,
       "value": "Apakah validator telah menyelesaikan proses keluar?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Kami akan memandu Anda dalam mengatur alamat penarikan untuk validator Anda saat Anda membuat kuncinya. Alamat penarikan diperlukan: ini menerima hadiah dan penarikan Anda, dan tidak dapat diubah setelah diatur."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Atau, untuk validator Jenis 0 yang ada, saya telah mengirimkan pesan "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " yang ditandatangani dengan kunci penarikan BLS saya untuk memperbarui kredensial penarikan saya."
     }
   ],
   "xMOzv2": [
@@ -9419,6 +10025,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " adalah bidang 32-byte yang terkait dengan setiap validator, yang awalnya diatur selama deposit, untuk memverifikasi tujuan penarikan yang valid. Ada tiga jenis kredensial penarikan: kredensial BLS (Jenis 0, atau "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), kredensial eksekusi (alamat Ethereum) (Jenis 1, atau "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": "), dan kredensial penggabungan (Jenis 2, atau "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9445,6 +10085,44 @@
     {
       "type": 0,
       "value": "Besu ditulis di Java dan dirilis di bawah Lisensi Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Apakah saldo efektif validator sudah maksimal? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " untuk Jenis 1; hingga "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " untuk Jenis 2)"
     }
   ],
   "xrCRnH": [
@@ -9583,6 +10261,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Konfigurasi Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9605,6 +10289,12 @@
     {
       "type": 0,
       "value": "Kredensial penarikan BLS lama Anda"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Saring validator Anda berdasarkan indeks atau kunci publik (pubkey)"
     }
   ],
   "z63I56": [
@@ -9745,32 +10435,6 @@
     {
       "type": 0,
       "value": ". Ini adalah kumpulan metode JSON RPC yang dapat digunakan untuk berkomunikasi di antara kedua lapisan klien."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Deposit ganda dengan kunci publik keyfile yang sama akan dianggap sebagai deposit ganda. Jika saldo ini melebihi saldo efektif maksimum akun Anda ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), kelebihan ini tidak akan dihitung sebagai taruhan Anda. Dengan asumsi alamat penarikan telah ditetapkan, dana ini akan otomatis didistribusikan kembali setelah akun diaktifkan. Jika tidak ada alamat penarikan yang diberikan, dana akan tetap terkunci hingga alamat penarikan diberikan."
     }
   ]
 }

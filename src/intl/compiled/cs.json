@@ -53,6 +53,12 @@
       "value": "Přesunout prostředky do"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Zjistěte více na Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Doba činnosti validátoru"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Chápu, že nebudu moci vybrat své finanční prostředky, pokud ztratím mnemotechnickou pomůcku."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Počkejte, až budete aktivní"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Typ 0 se postupně ruší. Po upgradu sítě Hegotá budou vklady, které by vytvořily nového validátora typu 0, přeskočeny a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bude trvale ztracen ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Stávající validátoři typu 0 budou fungovat i nadále, ale pro maximální ochranu a připravenost na kvantové počítače se důrazně doporučuje převod na typ 1 a následný upgrade na typ 2. Návrh na vyřazení zbývajících validátorů typu 0 v budoucím upgradu ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") se projednává. Zatím nebyl potvrzen."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "polština"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Prostředky jsou uzamčeny na řetězové vazbě, dokud není poskytnuta adresa pro provedení výběru"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Tento validátor by měl zůstat online, dokud nebude dosaženo výstupní epochy."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "U každého jednotlivého účtu validátora neustále průběžně probíhá hodnocení způsobilosti výběru ETH (pro tyto potřeby existují dva typy – další informace naleznete dále). Validátory se zpracovávají podle čísla indexu (začínající od 0), kde každý následný navrhovatel začíná od bodu, kde poslední skončil."
+      "value": "Staňte se validátorem s Grandine"
     }
   ],
   "/OAba6": [
@@ -217,6 +241,40 @@
     {
       "type": 0,
       "value": "Ověřte, že máte kontrolu nad touto adresou, protože tento údaj nelze změnit. Poskytování účtu z centralizované burzy se nedoporučuje. Důrazně doporučujeme studené úložiště."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " používá typ přihlašovacích údajů k výběru, který Launchpad nepodporuje. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " s přihlašovacími údaji k výběru typu 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") nebo typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
     }
   ],
   "/Z2BBF": [
@@ -609,6 +667,44 @@
       "value": "Pokud do klienta nezadáte adresu, nebudete dostávat transakční poplatky, když validátor navrhne bloky."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Ty se také označují jako „částečné výběry“ nebo „výplaty odměn“, protože zbývající zůstatek zůstává uzamčen a vložen ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pro typ 1, variabilní až do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pro typ 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -681,6 +777,36 @@
       "value": "Žádosti o konsolidaci vstupují do samostatné fronty s malým poplatkem, který se zobrazuje jako odeslaná částka v rámci transakce. Poplatek je minimální, když je fronta krátká, s malou rezervou přidanou k prevenci zamítnutí v případě náhlých vrcholů aktivity."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Poznámka: Zůstatek nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " dočasně zmizí z výše zobrazeného zůstatku, zatímco bude zpracováván v aktivační frontě. Podrobnosti najdete na "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -703,20 +829,6 @@
     {
       "type": 0,
       "value": "Migrovat a ukončit validátor"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Pokud není při vkladu nastavena výběrová adresa, vaše prostředky budou uzamčeny, dokud nebude poskytnuta. Vaše výchozí výběrové klíče mohou být generovány z vaší mnemotechnického pomůcky k ověření jednorázové změny pro přidání výběrové adresy. Nezapomeňte "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -979,28 +1091,6 @@
       "value": "Příkazový řádek s příznaky"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Máte možnost přidat prostředky na váš účet validátora, pokud váš zůstatek již nedosáhl svého maximálního efektivního zůstatku („max EB“, částka schopná přispět k vašemu podílu). Toto můžete použít také k dobití, pokud se zůstatek na vašem účtu validátora blíží k hranici vyloučení "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1025,6 +1115,32 @@
       "value": "Tyto změny termínů slouží jen k úpravě názvosloví. Cíle ani plán Etherea nemění."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", naplánovaný pro upgrade sítě Hegotá, zastavuje vytváření nových validátorů typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po upgradu síť přeskočí jakýkoli vklad, který by vytvořil nového validátora typu 0, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zůstane ve smlouvě o vkladu bez možnosti vrácení peněz. To zahrnuje i vklady provedené před upgradem, které při jeho aktivaci stále čekají ve frontě vkladů. Launchpad již odmítá data o vkladu s přihlašovacími údaji typu 0. Pokud máte data o vkladu vygenerovaná bez adresy pro výběr, například starší verzí nástroje, nepoužívejte je: vygenerujte nová data o vkladu s adresou pro výběr."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1043,6 +1159,12 @@
     {
       "type": 0,
       "value": " návrh bloku každých 70 dnů."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Typ 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1067,6 +1189,12 @@
     {
       "type": 0,
       "value": "Oddíl 2 – Během nastavování"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Přidejte adresu pro výběr pomocí průvodce BTEC"
     }
   ],
   "3zCA2i": [
@@ -1175,20 +1303,6 @@
     {
       "type": 0,
       "value": "Proč posuvná škála? Nechceme zacházet do zbytečných detailů, ale aby síť fungovala správně, musí existovat určitý minimální počet validátorů (to znamená, že musí být vložen určitý podíl v ETH). Takže abychom přilákali více validátorů, musí úroková sazba zůstat vysoká, dokud daný minimální počet nebude dosažen."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Pokud se chystáte provést vklad s cílem aktivovat nového validátora, můžete (a měli byste) poskytnout adresu pro výběr s vaším počátečním vkladem. To se provádí v době generování klíče a je to součástí souboru json s daty o vkladu "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": ", který je odeslán s vaší vkladovou transakcí ETH."
     }
   ],
   "4hb+GK": [
@@ -1397,44 +1511,6 @@
       "value": "Aktivní online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Maximální EB pro jakýkoliv účet s přihlašovacími údaji k výběru typu 0 (BLS) nebo typu 1 (pravidelné výběry) je "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Tyto účty nemají prospěch z vyšších zůstatků než "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", ale mohou být upgradovány na smíšený účet typu 2, aby podporovaly vyšší maximální EF ve výši "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1465,6 +1541,12 @@
       "value": "Dobitím můžete zlepšit efektivní zůstatek tohoto validátoru"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Dokumentace Besu na Hoodi"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1493,44 +1575,18 @@
       "value": " upgradujte účet na smíšený."
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Testnet Hoodi synchronizujte pomocí "
+      "value": "Zadejte "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": "."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " jsou 32bajtová pole spojená s každým validátorem, která se původně nastavují při vkladu k ověřování cíle platných výběrů. Momentálně existují dva typy přihlašovacích údajů k výběru: přihlašovací údaje BLS (typ 0 nebo "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") a prováděcí přihlašovací údaje (adresa Ethereum) (typ 1 nebo "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " jako adresu pro výběr, když si ji aplikace vyžádá. Možná budete muset zaškrtnout „Advanced“, abyste toto pole viděli. Nenechávejte jej prázdné: Wagyu Key Gen by vygeneroval data o vkladu typu 0, která Launchpad nepřijímá."
     }
   ],
   "6z/+77": [
@@ -1603,6 +1659,12 @@
     {
       "type": 0,
       "value": "V závislosti na metodě použité pro generování klíčů:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Zobrazit podrobnosti o validátorovi a frontě na Pectrified"
     }
   ],
   "7Iz3JI": [
@@ -1799,6 +1861,36 @@
       "value": "Až do dosažení epochy nevypínejte validátor."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = „Typ 2“ = Smíšený účet = Zůstatek může růst nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1887,6 +1979,36 @@
       "value": "Z bezpečnostních důvodů vám doporučujeme dokončit tento krok po odpojení se od internetu."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Data o vkladu vygenerovaná bez adresy pro výběr používají přihlašovací údaje typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "). Po upgradu sítě Hegotá budou vklady, které by vytvořily nového validátora typu 0, přeskočeny a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bude trvale ztracen, takže Launchpad tyto soubory nepřijímá. Nezapomeňte "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1899,6 +2021,12 @@
     {
       "type": 0,
       "value": " ETH?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Postkvantová připravenost pro stakery"
     }
   ],
   "9JktQX": [
@@ -2009,6 +2137,12 @@
     {
       "type": 0,
       "value": "Rozhraní API pro engine"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Prostředky uzamčeny na Beacon Chainu, dokud nebude poskytnuta exekuční adresa pro výběr. Nové validátory typu 0 nelze po upgradu Hegotá vytvořit."
     }
   ],
   "9uOFF3": [
@@ -2135,12 +2269,6 @@
       "value": "Spouštěného klienta validátora Lighthouse konkrétně můžete nasměrovat na adresář s úložišti klíčů a on pak vaše úložiště klíčů importuje a interaktivně se vás zeptá na hesla. Pokud nějaké heslo nezadáte, Lighthouse se na něj bude ptát znovu při každém svém spuštění."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Pokud před samotným vkladem nezadáte adresu pro výběr, bude nutné podstoupit další krok, který vám umožní aktualizovat klíče a povolit výběry. Finanční prostředky budou mezitím blokovány."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2157,6 +2285,12 @@
     {
       "type": 0,
       "value": "Dobít validátor"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Dokumentace k instalaci Grandine"
     }
   ],
   "BCsPjJ": [
@@ -2259,6 +2393,28 @@
       "value": "Efektivní zůstatek"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Pokud se připravujete provést vklad k aktivaci nového validátora, musíte u počátečního vkladu uvést adresu pro výběr. To se provádí v době generování klíčů a je to následně zahrnuto do vašeho souboru json s daty o vkladu "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": ", který se odesílá s vaší transakcí vkladu ETH. Data o vkladu bez adresy pro výběr používají přihlašovací údaje typu 0, které Launchpad již nepřijímá. Po upgradu sítě Hegotá síť přeskočí vklady, které by vytvořily nového validátora typu 0, a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bude trvale ztracen."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2343,6 +2499,28 @@
     {
       "type": 0,
       "value": "Přečetl(a) jsem kontrolní seznam a chápu, jak výběry fungují."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Podobně existuje také "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", která omezuje, jak rychle mohou validátoři "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " ze sítě. Je to z bezpečnostních důvodů. Fronta pro odchod zabraňuje tomu, aby velké části ETH mohly být potenciálně použity při útoku a poté rychle opustily síť všechny najednou."
     }
   ],
   "CT+gEC": [
@@ -2541,6 +2719,12 @@
       "value": "Klienti podporují Prometheus a Grafanu, abyste mohli v reálném čase vizualizovat důležité metriky vašeho validátoru."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Vygenerovat nová data o vkladu"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2639,20 +2823,6 @@
     {
       "type": 0,
       "value": " použijte terminál"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "K synchronizaci testovací sítě Hoodi použijte "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "EPCHZV": [
@@ -2905,6 +3075,12 @@
       "value": "Podmínky služby"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2961,12 +3137,6 @@
     {
       "type": 0,
       "value": "Jak velkou sankci dostanu za to, že jsem offline?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Není možné ručně vyžádat určité množství ETH k výběru"
     }
   ],
   "GUDhpC": [
@@ -3063,6 +3233,52 @@
       "value": "Přidání prostředků do validátoru, který ještě nedosáhl svého maximální efektivního zůstatku, může zvýšit odměny a sankce."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Stávající validátoři typu 0 budou fungovat i nadále a dobití na ně se stále zpracovávají. Pro maximální ochranu a připravenost na kvantové počítače se důrazně doporučuje převod na typ 1 pomocí zprávy "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " a následný upgrade na typ 2. Postkvantová registrace klíčů ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") přijímá pouze validátory typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") a návrh na vyřazení zbývajících validátorů typu 0 v budoucím upgradu ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") se projednává. Zatím nebyl potvrzen. Více o postkvantové připravenosti najdete na "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3079,12 +3295,6 @@
     {
       "type": 0,
       "value": "Nakonfigurujte svého exekučního klienta"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Nastavení adresy pro výběr je považováno za nejbezpečnější řešení. Pokud tyto informace neposkytnete, vámi vložené prostředky zůstanou blokovány v řetězové vazbě, dokud nedojde k poskytnutí adresy. Odblokování bude vyžadovat podepsání zprávy pomocí vašich klíčů BLS pro výběr vygenerovaných z mnemotechnické bezpečnostní fráze (kvůli zabezpečení)."
     }
   ],
   "HXvZ2L": [
@@ -3325,6 +3535,28 @@
     {
       "type": 0,
       "value": "Výběry z řetězové vazby coby operace"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "U validátorů typu 1 (0x01) je jakýkoli zůstatek > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " zařazen do fronty k přesunu na adresu pro výběr."
     }
   ],
   "IwrKbS": [
@@ -3625,6 +3857,12 @@
       "value": "připojit se"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - Ukončení spuštěná EL a částečný výběr"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3639,6 +3877,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Tato adresa neprošla kontrolním součtem, což obvykle znamená překlep. Zkontrolujte ji nebo ji znovu zkopírujte ze své peněženky."
     }
   ],
   "KgJB0t": [
@@ -3773,6 +4017,60 @@
       "value": "Děkujeme, že podporujete síť Etherea!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Od upgradů Shanghai/Capella (březen 2023) a Pectra (květen 2025) byly na Beacon Chainu povoleny výběry, a to se zahrnutím "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " a "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": ". U validátorů typu 1 (0x01) jsou odměny nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " automaticky vybírány do exekuční vrstvy. Validátoři typu 2 (0x02) zavedení upgradem Pectra automaticky skládají odměny až do výše "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Oba typy podporují plné výběry pro ukončené validátory – není vyžadován žádný plyn."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3903,12 +4201,6 @@
       "value": "Wagyu GUI pro generátor klíčů"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Dokumentace Geth na Hoodi"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3931,6 +4223,20 @@
     {
       "type": 0,
       "value": "Transakce selhala"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Rozumím, že při generování klíčů musím nastavit adresu pro výběr, kterou ovládám, a že ji později "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " změnit."
     }
   ],
   "Mlc7Vr": [
@@ -4093,6 +4399,16 @@
       "value": "Hlavní síť"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " míchá typy přihlašovacích údajů k výběru. Nahrajte soubor, kde každý validátor používá stejný typ, jaký byl vygenerován jedním spuštěním nástroje pro vklad."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4147,6 +4463,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "V nekonečné smyčce je každý jednotlivý účet validátora průběžně vyhodnocován z hlediska oprávněných výběrů ETH (částečné a plné výběry, více o tom níže). Validátoři jsou zpracováváni v pořadí podle indexového čísla, původně začínajícího na 0, přičemž každý další navrhovatel pokračuje tam, kde předchozí skončil."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4177,6 +4499,20 @@
     {
       "type": 0,
       "value": "Tříštění"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Data o vkladu vygenerovaná bez adresy pro výběr používají přihlašovací údaje typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), které Launchpad již pro nové validátory nepřijímá. Po upgradu sítě Hegotá budou tyto vklady přeskočeny a prostředky budou trvale ztraceny."
     }
   ],
   "O4kYrf": [
@@ -4317,44 +4653,6 @@
     {
       "type": 0,
       "value": " validátorů"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Stejně tak existuje "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": " omezující rychlost, jakou mohou validátoři "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " síť. Je tomu tak z bezpečnostních důvodů. Vzhledem k tomu, že každý validátor může využívat maximální zůstatek "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ", opatření zabraňuje potenciálnímu použití velké části ETH při útoku s následným rychlým opuštěním sítě."
     }
   ],
   "P+nziG": [
@@ -4509,10 +4807,58 @@
       "value": "schránka"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " používá přihlašovací údaje k výběru typu 0 (BLS) ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), které Launchpad již pro nové validátory nepřijímá. Po upgradu sítě Hegotá síť tyto vklady přeskočí a "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bude trvale ztracen. To zahrnuje i vklady pro nové validátory, které při aktivaci upgradu stále čekají ve frontě nevyřízených vkladů. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " s adresou pro výběr k vytvoření účtu typu 1 nebo typu 2. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Ethereum vzniklo 30. července 2015. Postupně roste a zavedením principu Danksharding se také zvýší jeho požadavky na úložiště, paměť a rychlost připojení."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Během generování klíčů zadejte adresu pro výběr. Aktuální verze stále umožňují ponechat ji prázdnou, což vytvoří data o vkladu typu 0. Možná budete muset během nastavení zaškrtnout „Advanced“, abyste toto pole viděli."
     }
   ],
   "QKFeMq": [
@@ -4615,6 +4961,12 @@
       "value": "Transakce byla zamítnuta"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Více o Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4689,22 +5041,10 @@
       "value": "Cílový validátor není spojen s vaší aktuální peněženkou!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Provedeme vás nastavením adresy pro výběr pro váš validátor. Toto je považováno za nejlepší řešení a z bezpečnostních důvodů jej důrazně doporučujeme."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Pravidelné výběry"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Dokumentace Besu na Hoodi"
     }
   ],
   "Rr2lI/": [
@@ -4757,12 +5097,6 @@
       "value": " zařízení odpojeného od sítě."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Přidáním prostředků na účet, který ještě nedosáhl svého maximálního EB, můžete zvýšit efektivní podílový vklad vašeho validátoru, který se používá k výpočtu odměn i sankcí. Váš efektivní zůstatek je určen na základě vašeho skutečného zůstatku a zvyšuje/snižuje se v celkových celých jednotkách."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4787,16 +5121,10 @@
       "value": "Spusťte soubor, který jste právě stáhli."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Nový zůstatek"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Mějte na paměti, že jakmile má uživatel "
+      "value": "Vezměte na vědomí, že jakmile má uživatel přihlašovací údaje k výběru "
     },
     {
       "type": 1,
@@ -4804,7 +5132,21 @@
     },
     {
       "type": 0,
-      "value": " přihlašovací údaje pro výběr a odeslal informaci o svém dobrovolném výstupu, není nutné žádné další opatření, dokud nebude zpracování dokončeno."
+      "value": " nebo "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " a odeslal dobrovolné ukončení, není vyžadována žádná další akce, dokud nebude zpracování dokončeno."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Nový zůstatek"
     }
   ],
   "SaR1pU": [
@@ -4949,6 +5291,12 @@
     {
       "type": 0,
       "value": "Pojmy Eth1 a Eth2 jsou od Sloučení zastaralé. Po úspěšném přechodu na důkaz podílem prostřednictvím Sloučení už neexistují dvě samostatné ethereové sítě. Existuje jen jedno Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Zjistit více"
     }
   ],
   "TfNuWP": [
@@ -5175,6 +5523,12 @@
       "value": "Doporučeno"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "nelze"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5331,6 +5685,12 @@
       "value": "Angličtina"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine je vysoce výkonný klient vrstvy konsensu Ethereum vytvořený v jazyce Rust, navržený se silným důrazem na rychlost a bezpečnost. Díky své architektuře orientované na výkon je vhodný pro širokou škálu uživatelů – od velkých institucionálních operátorů až po jednotlivé domácí stakery běžící na strojích s omezenými zdroji."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5475,6 +5835,12 @@
     {
       "type": 0,
       "value": "přibl. 25 minut"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Co se mění pro validátory typu 0 v upgradu Hegotá?"
     }
   ],
   "XjMz3s": [
@@ -5627,16 +5993,6 @@
       "value": "."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Tento software byl aktualizován a vyžaduje, aby uživatelé během generování klíčů poskytovali adresu pro výběr. Mezitím možná bude nutné během přípravy zkontrolovat „Pokročilé“ a zadat zde adresu pro výběr."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5739,6 +6095,12 @@
       "value": "Pozor: Reálný čas (RTC) může být nastavený na místní časové pásmo namísto UTC, a to zejména ve virtuálních počítačích, jejichž čas je konfigurován systémem Windows."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Dokumentace Geth na Hoodi"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5765,6 +6127,18 @@
     {
       "type": 0,
       "value": "Proč je nutné čekat?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Maximální efektivní zůstatek / konsolidace"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Přidáním prostředků na účet, který ještě nedosáhl svého maximálního efektivního zůstatku (max EB), můžete zvýšit efektivní zůstatek svého validátora, který se používá k výpočtu odměn i sankcí. Váš efektivní zůstatek je určen z vašeho skutečného zůstatku a zvyšuje/snižuje se v celých jednotkách."
     }
   ],
   "ZsXdlw": [
@@ -5870,7 +6244,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "vždy bezpečně uložte svou mnemotechnickou pomůcku"
+      "value": "vždy bezpečně uchovávat svou mnemotechnickou pomůcku"
     }
   ],
   "aozN2h": [
@@ -5947,6 +6321,20 @@
       "value": "Dokud nespustíte údržbu uzlu, musíte mít na disku dostatek místa."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Výjimka pro typ 2: Validátoři používající přihlašovací údaje 0x02 nevstupují do pravidelného prohledávání, pokud (a) nedrží více než "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH nebo (b) adresa pro výběr explicitně nezavolá partialWithdraw()."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -5997,6 +6385,12 @@
     {
       "type": 0,
       "value": "V opačném případě přejděte k další otázce"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra přidává EIP-7002. Pokud váš validátor již má přihlašovací údaje typu 1 nebo typu 2, můžete místo toho odeslat volání exitValidator() na exekuční vrstvě z adresy pro výběr – není vyžadován žádný klíč BLS ani interakce s klientem validátora."
     }
   ],
   "bxU6sX": [
@@ -6073,6 +6467,12 @@
       "value": "Prováděcí účet"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine je vysoce výkonný klient konsensuální vrstvy Ethereum."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6101,6 +6501,28 @@
     {
       "type": 0,
       "value": "Ethereum používá důkaz podílem k dosažení konsenzu."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "Přihlašovací údaje BLS: Pokud není zadána žádná adresa pro výběr, ethstaker-deposit-cli v1.3.0 a starší vygenerují přihlašovací údaje k výběru s "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": " odvozeným pomocí mnemotechnické pomůcky ve formátu "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": ". Počínaje verzí v1.3.1 vyžaduje CLI adresu pro výběr a již je nemůže vytvářet. Tento formát není kompatibilní s výběry Beacon Chain a pro povolení výběrů musí být aktualizován na přihlašovací údaje adresy Ethereum. Launchpad již nepřijímá data o vkladu s přihlašovacími údaji typu 0 a po upgradu Hegotá síť již nebude vytvářet nové validátory typu 0."
     }
   ],
   "cZHvCU": [
@@ -6359,6 +6781,32 @@
     {
       "type": 0,
       "value": "Nahrajte platný soubor json."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Duplicitní vklady se stejným veřejným klíčem souboru klíčů budou považovány za dvojitý vklad. Pokud tento zůstatek překročí maximální efektivní zůstatek vašeho účtu ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "), částka navíc se nezapočítá do vašeho uzamčení. Částka navíc je vybrána na přihlašovací údaje k výběru, které validátor již má, nikoli na adresu v tomto souboru. Pokud je stávající validátor typu 0, částka navíc zůstane uzamčena, dokud nebude validátor převeden pomocí zprávy BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -6657,6 +7105,18 @@
       "value": "Synchronizace vašeho exekučního klienta může v nejhorším případě trvat několik dní."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "podporuje dobití / manuální částečné výběry"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(podporuje přihlašovací údaje typu 2)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6673,6 +7133,12 @@
     {
       "type": 0,
       "value": "Víc o virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Zadejte platnou adresu pro výběr výše, abyste viděli příkaz. Bez ní ethstaker-deposit-cli v1.3.0 a starší vygenerují data o vkladu typu 0, která Launchpad nepřijímá."
     }
   ],
   "g8+DBf": [
@@ -6729,6 +7195,20 @@
       "value": "Nejnovější benchmarky Reth"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Návrh na vyřazení zbývajících validátorů typu 0 v budoucím upgradu ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") se projednává. Nebyl potvrzen."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6745,6 +7225,12 @@
     {
       "type": 0,
       "value": "ANO"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Je vyžadována adresa pro výběr. Bez ní Wagyu Key Gen a ethstaker-deposit-cli v1.3.0 a starší vygenerují přihlašovací údaje k výběru typu 0 (BLS), které Launchpad již pro nové validátory nepřijímá."
     }
   ],
   "gsuLMm": [
@@ -6947,26 +7433,10 @@
       "value": "Chápu, že je důležité mát validátor online a aktualizovaný."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Těm se také někdy říká „částečné výběry“ nebo „vyplacení odměny“, protože zbývajících "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " zůstává uzamčeno jako podíl."
+      "value": "Grandine je postaven v Rustu a je nabízen pod licencí GPL 3.0."
     }
   ],
   "iCpuph": [
@@ -7095,12 +7565,6 @@
       "value": ")"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "U těchto validátorů nebyla nastavena adresa pro výběr. Uzamčené finanční prostředky a odměny zůstanou blokovány, dokud nebudou poskytnuty přihlašovací údaje."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7135,6 +7599,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Použijte "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " k synchronizaci testovací sítě Hoodi."
     }
   ],
   "jVlgXS": [
@@ -7339,20 +7817,6 @@
     {
       "type": 0,
       "value": "Čas k dokončení"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "V rámci aktualizace Shanghai/Capella byly povoleny výběry pro řetězovou vazbu (včetně "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": "). Tento návrh na vylepšení Etherea umožňuje automatický výběr odměn na exekuční vrstvě a současně poskytuje způsob, jak validátoři po odchodu mohou odemknout celý jejich zůstatek bez použití paliva."
     }
   ],
   "kTt/ND": [
@@ -7633,6 +8097,12 @@
       "value": "."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(podporuje přihlašovací údaje typu 2 a increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7687,10 +8157,10 @@
       "value": "Aktivovat epochu"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
-      "value": "K synchronizaci testovací sítě Hoodi použijte "
+      "value": "Použijte "
     },
     {
       "type": 1,
@@ -7698,7 +8168,7 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": " k synchronizaci testovací sítě Hoodi."
     }
   ],
   "mAZHi2": [
@@ -7999,6 +8469,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Novinka v Pectra: Adresa pro výběr může zavolat partialWithdraw(amount) k vytažení vlastní částky z validátora typu 2 bez ukončení."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8217,28 +8693,6 @@
       "value": "json"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Je efektivní zůstatek maximalizován na "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8273,6 +8727,44 @@
     {
       "type": 0,
       "value": "Nimbus ve vaší složce validátorů vyhledá úložiště klíčů."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "U validátorů typu 2 (0x02) se zůstatek skládá až do "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Přebytek nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " lze kdykoli vybrat manuálně a proběhne automaticky, pokud překročí "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "pqC+qt": [
@@ -8341,6 +8833,28 @@
       "value": "Shrnutí vkladu"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Máte možnost přidat prostředky na svůj účet validátora, pokud váš zůstatek již není na svém maximálním efektivním zůstatku („max EB“, částka schopná přispět k vašemu uzamčení). Můžete to také použít k dobití, pokud se váš účet validátora blíží zůstatku pro vyloučení ve výši "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8351,28 +8865,6 @@
     {
       "type": 0,
       "value": "Vložit dodatečné prostředky jako podíl"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "Přihlašovací údaje BLS: Ve výchozím nastavení by CLI vkladu vygeneroval přihlašovací údaje pro výběr s "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " odvozenými pomocí mnemotechnické pomůcky ve formátu "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": ". Tento formát není kompatibilní s výběrem řetězové vazby a musí být aktualizován na přihlašovací údaje adresy Ethereum, aby byly výběry povoleny."
     }
   ],
   "qA/iot": [
@@ -8613,24 +9105,16 @@
       "value": "Budete vyzváni k podepsání zprávy pomocí vaší peněženky. Zpracování ukončení není okamžité, takže je třeba počítat, že dokončení bude trvat až několik dní."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Chápu, že neposkytnutí adresy pro výběr s mým počátečním vkladem znamená, že mé prostředky jsou uzamčeny a "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": " k výběru mých prostředků vyžaduje mou mnemotechnickou pomůcku."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Softwarová rizika"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Zadejte adresu pro výběr, když o ni aplikace požádá. Možná budete muset zaškrtnout „Advanced“, abyste pole viděli. Nenechávejte jej prázdné: Wagyu Key Gen by vygeneroval data o vkladu typu 0, která Launchpad nepřijímá."
     }
   ],
   "rswUPu": [
@@ -8705,20 +9189,6 @@
       "value": "Klient konsenzu silně zaměřený na rychlost a zabezpečení. Vyvinula jej firma Sigma Prime zabývající se zabezpečením dat a vývojem softwaru, která financuje Lighthouse a dále Ethereum Foundation, Consensys a různé jednotlivce."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Pokud ne, odeslal/a jsem zprávu "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": " podepsanou pomocí mých klíč BLS pro výběr, abych aktualizoval/a mé přihlašovací údaje k výběru."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8731,10 +9201,103 @@
       "value": "Procesor a RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátory používají"
+            }
+          ]
+        },
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátor používá"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátorů používá"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " přihlašovací údaje k výběru typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Namísto nového typu transakce, který podílníci používají pro ruční požadavek výběru, jsou účty automaticky každých několik dní kontrolovány z hlediska způsobilosti přebytečných zůstatků. Všichni validátoři jsou kontrolováni v nekonečné smyčce a všechny dostupné odměny nebo prostředky po odchodu jsou automaticky „odeslány“ na zadaný účet pro výběr."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Maximální efektivní zůstatek pro jakýkoli účet s přihlašovacími údaji k výběru typu 0 (BLS) nebo typu 1 (pravidelné výběry) je "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Tyto účty nemají prospěch ze zůstatků nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", ale mohou být upgradovány na smíšený účet typu 2, aby podporovaly zvýšený maximální efektivní zůstatek ve výši "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": "."
     }
   ],
   "sgn0wo": [
@@ -8773,6 +9336,28 @@
     {
       "type": 0,
       "value": "Kontrolní seznam"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Zůstatek nad "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " bude automaticky uzamčen, což vyžaduje zpracování aktivační fronty a zpoždění."
     }
   ],
   "sraQ3P": [
@@ -8989,86 +9574,6 @@
       "value": " k síti."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Přihlašovací údaje pro provádění: Pokud chcete vybrat na prováděcí adresu peněženky, můžete při běhu vkladu CLI nastavit „adresu eth1 pro výběr“ pomocí "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": ". "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "U "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " dojde ke zpracování, pokud má aktivní validátor maximální efektivní zůstatek "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " a celkový zůstatek je vyšší než "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". U jednoho validátoru nelze získat odměnu při překročení zůstatku "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " a nadměré zůstatky u těchto účtů budou proto automaticky vráceny na jejich adresu Ethereum pro výběr."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9115,6 +9620,28 @@
       "value": "Více informacío upgradu validátoru s pověřeními typu 0."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Validátoři typu 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") nemají žádnou adresu pro výběr, takže je zde nelze najít. Nejprve "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9133,16 +9660,28 @@
       "value": "Staňte se validátorem s Nimbusem"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Exekuční přihlašovací údaje: Pokud chcete vybírat na adresu své exekuční peněženky, můžete při spuštění deposit CLI nastavit „adresu pro výběr eth1“ pomocí "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": ". Toto je vyžadováno pro nové validátory. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Exekuční klient Nethermind Ethereum je vytvořený v prostředí .NET a nabízí špičkový výkon v synchronizaci a zpracování špičky řetězce."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testování na Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9251,10 +9790,22 @@
       "value": "K tomu dochází 256 epoch po epochě pro ukončení, která trvá přibližně 27,3 hodin."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Dokumentace Grandine"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Aplikaci spusťte následujícím příkazem"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testování na Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9303,10 +9854,52 @@
       "value": "Víc o Proof-of-stake"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Tyto vklady neobsahují adresu pro výběr a nelze je použít. Vraťte se a nahrajte data o vkladu vygenerovaná s adresou pro výběr."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Spusťte následující příkaz:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Použijte "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": " k synchronizaci testovací sítě Hoodi."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Validátoři typu 0 nemají žádnou adresu pro výběr. Nemohou používat částečné výběry, konsolidaci ani ukončení spuštěná z peněženky. Také nemohou zaregistrovat postkvantový klíč podle "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ", který je plánován pro upgrade Hegotá a přijímá pouze validátory typu 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Pro maximální ochranu a kvantovou připravenost se důrazně doporučuje převod na typ 1 a následný upgrade na typ 2."
     }
   ],
   "wtTeex": [
@@ -9379,6 +9972,26 @@
     {
       "type": 0,
       "value": "Dokončil validátor proces odchodu?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Provedeme vás nastavením adresy pro výběr pro vašeho validátora při generování jeho klíčů. Adresa pro výběr je vyžadována: přijímá vaše odměny a výběry a po nastavení ji nelze změnit."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Nebo jsem pro stávajícího validátora typu 0 odeslal zprávu "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": " podepsanou mými klíči pro výběr BLS, abych aktualizoval své přihlašovací údaje k výběru."
     }
   ],
   "xMOzv2": [
@@ -9463,6 +10076,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " je 32bajtové pole spojené s každým validátorem, původně nastavené během vkladu, pro ověření cíle platných výběrů. Existují tři typy přihlašovacích údajů k výběru: přihlašovací údaje BLS (typ 0 nebo "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), exekuční přihlašovací údaje (adresa Ethereum) (typ 1 nebo "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") a smíšené přihlašovací údaje (typ 2 nebo "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9489,6 +10136,44 @@
     {
       "type": 0,
       "value": "Besu je napsán v Javě a vydáván pod licencí Apache 2.0."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Je efektivní zůstatek validátora na maximu? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pro typ 1; až "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " pro typ 2)"
     }
   ],
   "xrCRnH": [
@@ -9627,6 +10312,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Konfigurovat Grandine"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9649,6 +10340,12 @@
     {
       "type": 0,
       "value": "Vaše staré přihlašovací údaje pro výběr BLS"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtrujte své validátory podle indexu nebo veřejného klíče"
     }
   ],
   "z63I56": [
@@ -9789,32 +10486,6 @@
     {
       "type": 0,
       "value": ". Jedná se o novou sadu metod JSON RPC, které lze používat ke komunikaci mezi těmito dvěma vrstvami klientů."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Duplicitní vklady se stejným veřejným klíčem keyfile budou považovány za dvojitý vklad. Pokud tento zůstatek přesáhne maximální efektivní zůstatek vašeho účtu ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), přebytek nebude započítán do vašeho podílu. Předpokládá se, že byla nastavena adresa pro výběr, a tyto prostředky budou automaticky redistribuovány po aktivaci účtu. Pokud nebyla poskytnuta adresa pro výběr, prostředky zůstanou zablokovány, dokud nebude poskytnuta adresa pro výběr."
     }
   ]
 }

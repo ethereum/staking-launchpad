@@ -53,6 +53,12 @@
       "value": "Mittel migrieren nach"
     }
   ],
+  "+Cp43+": [
+    {
+      "type": 0,
+      "value": "Mehr erfahren auf Pectrified"
+    }
+  ],
   "+EZ9E/": [
     {
       "type": 0,
@@ -77,12 +83,6 @@
       "value": "Validator-Uptime"
     }
   ],
-  "+e8bO+": [
-    {
-      "type": 0,
-      "value": "Ich verstehe, dass ich meine Anlagen nicht abheben kann, sollte ich meine Mnemonik verlieren."
-    }
-  ],
   "+fnRDB": [
     {
       "type": 0,
@@ -101,16 +101,40 @@
       "value": "6. Warte, bis du aktiv bist"
     }
   ],
+  "+nWyC1": [
+    {
+      "type": 0,
+      "value": "Typ 0 läuft aus. Nach dem Hegotá-Netzwerk-Upgrade werden Einzahlungen, die einen neuen Typ-0-Validator erstellen würden, übersprungen und die "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " sind dauerhaft verloren ("
+    },
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": "). Bestehende Typ 0 Validatoren funktionieren weiterhin, aber die Konvertierung zu Typ 1 und das anschließende Upgrade auf Typ 2 wird für maximalen Schutz und Quantenbereitschaft dringend empfohlen. Ein Vorschlag, verbleibende Typ 0 Validatoren in einem zukünftigen Upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") in den Ruhestand zu versetzen, wird derzeit diskutiert. Er wurde noch nicht bestätigt."
+    }
+  ],
   "+ozGrs": [
     {
       "type": 0,
       "value": "Polnisch"
-    }
-  ],
-  "+u97jv": [
-    {
-      "type": 0,
-      "value": "Mittel auf der Beacon Chain sind gesperrt, bis die Auszahlungsadresse für die Ausführung bereitgestellt wird"
     }
   ],
   "+vHhHz": [
@@ -161,10 +185,10 @@
       "value": "Dieser Validator sollte online bleiben, bis die Ausstiegszeit erreicht ist."
     }
   ],
-  "/JiR8D": [
+  "/FXPb2": [
     {
       "type": 0,
-      "value": "In einer unendlichen Schleife wird jedes einzelne Validatorkonto fortlaufend auf berechtigte ETH-Abhebungen (davon gibt es zwei Arten, die unten erläutert werden) geprüft. Validatoren werden in Reihenfolge der Indexnummer verarbeitet, Beginn war Startpunkt 0. Alle nachfolgenden Antragsteller beginnen an der Stelle, an der der letzte Antragsteller aufgehört hat."
+      "value": "Werden Sie ein Validator mit Grandine"
     }
   ],
   "/OAba6": [
@@ -213,6 +237,40 @@
     {
       "type": 0,
       "value": "Stellen Sie sicher, dass Sie die Kontrolle über diese Adresse haben, da diese nicht geändert werden kann. Das Bereitstellen eines Kontos von einer zentralisierten Börse wird nicht empfohlen. Kaltspeicher wird dringend empfohlen."
+    }
+  ],
+  "/XYweg": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " verwendet einen Typ von Zugangsdaten zum Abheben, den das Launchpad nicht unterstützt. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " mit Typ 1 ("
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") oder Typ 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") Zugangsdaten zum Abheben."
     }
   ],
   "/Z2BBF": [
@@ -609,6 +667,44 @@
       "value": "Wenn du für deinen Client keine Adresse bereitstellst, erhältst du keine Transaktionsgebühren, wenn dein Validator Blöcke vorschlägt."
     }
   ],
+  "1HZQlC": [
+    {
+      "type": 0,
+      "value": "Diese werden auch als „teilweise Abhebungen“ oder „Belohnungszahlungen“ bezeichnet, da das verbleibende Guthaben gesperrt und gestaket bleibt ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " für Typ 1, variabel bis zu "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " für Typ 2)."
+    }
+  ],
   "1ICikH": [
     {
       "type": 0,
@@ -681,6 +777,36 @@
       "value": "Konsolidierungsanfragen gelangen in eine separate Warteschlange mit einer geringen Gebühr, die als Sendebetrag der Transaktion ausgewiesen wird. Die Gebühr ist minimal, wenn die Warteschlange kurz ist, wobei ein kleiner Puffer hinzugefügt wird, um Ablehnungen bei plötzlichen Aktivitätsspitzen zu vermeiden."
     }
   ],
+  "1iW5bS": [
+    {
+      "type": 0,
+      "value": "Hinweis: Ein Guthaben über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " verschwindet vorübergehend aus dem oben angezeigten Guthaben, während es eine Aktivierungswarteschlange durchläuft. Siehe "
+    },
+    {
+      "type": 1,
+      "value": "pectrified"
+    },
+    {
+      "type": 0,
+      "value": " für Details."
+    }
+  ],
   "1ingnQ": [
     {
       "type": 0,
@@ -703,20 +829,6 @@
     {
       "type": 0,
       "value": "Migrieren und Validator beenden"
-    }
-  ],
-  "1vVSD6": [
-    {
-      "type": 0,
-      "value": "Wenn keine Abhebungsadresse zum Zeitpunkt der Einzahlung festgelegt ist, werden Ihre Gelder gesperrt, bis eine angegeben wird. Ihre Standard-Abhebungsschlüssel können aus Ihrer Mnemonik generiert werden, um eine einmalige Änderung zur Hinzufügung einer Abhebungsadresse zu authentifizieren. Denken Sie an "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    },
-    {
-      "type": 0,
-      "value": "."
     }
   ],
   "2/VDay": [
@@ -987,28 +1099,6 @@
       "value": "Befehlszeile mit Flags"
     }
   ],
-  "3LbIZa": [
-    {
-      "type": 0,
-      "value": "Sie haben die Möglichkeit, Ihrem Validator-Konto Mittel hinzuzufügen, solange Ihr Kontostand noch nicht das maximale effektive Guthaben („max EB\", der Betrag, der zu Ihrem Stake&apos; beitragen kann) erreicht hat. Sie können dies auch nutzen, um Ihr Konto aufzufüllen, wenn Ihr Validator-Konto nahe am Ausstoßguthaben von "
-    },
-    {
-      "type": 1,
-      "value": "EJECTION_PRICE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " liegt."
-    }
-  ],
   "3O/6JV": [
     {
       "type": 0,
@@ -1033,6 +1123,32 @@
       "value": "Diese Terminologieaktualisierungen ändern nur die Namenskonventionen, was die Ziele von Ethereum oder Roadmap nicht verändert."
     }
   ],
+  "3USlOK": [
+    {
+      "type": 1,
+      "value": "eip8365"
+    },
+    {
+      "type": 0,
+      "value": ", geplant für das Hegotá-Netzwerk-Upgrade, verhindert die Erstellung neuer Typ 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") Validatoren. Nach dem Upgrade überspringt das Netzwerk jede Einzahlung, die einen neuen Typ-0-Validator erstellen würde, und die "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " verbleiben ohne Rückerstattung im Einzahlungsvertrag. Dies schließt Einzahlungen ein, die vor dem Upgrade getätigt wurden und bei dessen Aktivierung noch in der Einzahlungswarteschlange warten. Das Launchpad lehnt bereits Einzahlungsdaten mit Typ 0 Zugangsdaten ab. Wenn Sie Einzahlungsdaten haben, die ohne eine Abhebungsadresse generiert wurden, zum Beispiel durch eine ältere Tool-Version, verwenden Sie diese nicht: Generieren Sie neue Einzahlungsdaten mit einer Abhebungsadresse."
+    }
+  ],
   "3a5wL8": [
     {
       "type": 0,
@@ -1051,6 +1167,12 @@
     {
       "type": 0,
       "value": " alle 70 Tage einen Blockvorschlag."
+    }
+  ],
+  "3dSuPW": [
+    {
+      "type": 0,
+      "value": "Typ 0 (0x00)"
     }
   ],
   "3fRpn0": [
@@ -1075,6 +1197,12 @@
     {
       "type": 0,
       "value": "Abschnitt 2 – Während des Setups"
+    }
+  ],
+  "3tUMGD": [
+    {
+      "type": 0,
+      "value": "Fügen Sie eine Abhebungsadresse mit der BTEC-Anleitung hinzu"
     }
   ],
   "3zCA2i": [
@@ -1183,20 +1311,6 @@
     {
       "type": 0,
       "value": "Warum eine Gleitskala? Wir werden hier nicht zu sehr ins Detail gehen, aber die Grundintention ist, dass es eine Mindestanzahl von Validatoren (und damit eine Mindestmenge an ETH-Stakes) geben muss, damit das Netzwerk richtig funktioniert. Um also einen Anreiz für mehr Validatoren zu schaffen, ist es wichtig, dass der Zinssatz hoch bleibt, bis diese Mindestanzahl erreicht ist."
-    }
-  ],
-  "4Vgtcb": [
-    {
-      "type": 0,
-      "value": "Wenn Sie eine Einzahlung verbereiten, um einen neuen Validator zu aktivieren, können (und sollten) Sie eine Abhebungsadresse mit Ihrer ersten Einzahlung angeben. Das erfolgt zum Zeitpunkt der Schlüsselgeneration. Die Informationen sind dann in deiner "
-    },
-    {
-      "type": 1,
-      "value": "depositData"
-    },
-    {
-      "type": 0,
-      "value": "-Datei enthalten, die mit dem Einzahlungsvorgang Ihrer ETH übermittelt wird."
     }
   ],
   "4hb+GK": [
@@ -1405,44 +1519,6 @@
       "value": "Aktiv Online"
     }
   ],
-  "69FPys": [
-    {
-      "type": 0,
-      "value": "Der maximale EB für jedes Konto mit Typ 0 (BLS) oder Typ 1 (Reguläre Abhebungen) Abhebungsanmeldeinformationen beträgt "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": ". Diese Konten profitieren nicht von Guthaben über "
-    },
-    {
-      "type": 1,
-      "value": "MIN_ACTIVATION_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": ", können jedoch auf ein Typ 2 Zinseszinskonto umgestellt werden, um einen erhöhten maximalen EF von "
-    },
-    {
-      "type": 1,
-      "value": "MAX_EFFECTIVE_BALANCE"
-    },
-    {
-      "type": 0,
-      "value": " zu unterstützen."
-    }
-  ],
   "6NndcB": [
     {
       "type": 0,
@@ -1473,6 +1549,12 @@
       "value": "Du kannst das effektive Guthaben dieses Validators verbessern, indem du ihn auflädst"
     }
   ],
+  "6g+zCA": [
+    {
+      "type": 0,
+      "value": "Besu auf Hoodi Dokumentation"
+    }
+  ],
   "6glcFX": [
     {
       "type": 0,
@@ -1501,44 +1583,18 @@
       "value": " zu erhöhen"
     }
   ],
-  "6stJTU": [
+  "6nkUkD": [
     {
       "type": 0,
-      "value": "Verwenden Sie "
+      "value": "Geben Sie "
     },
     {
       "type": 1,
-      "value": "testnet"
+      "value": "withdrawalAddress"
     },
     {
       "type": 0,
-      "value": ", um das Hoodi-Testnetz zu synchronisieren."
-    }
-  ],
-  "6vdHjj": [
-    {
-      "type": 1,
-      "value": "withdrawalCredentials"
-    },
-    {
-      "type": 0,
-      "value": " ist ein 32-Byte-Feld, das jedem Validator zugeordnet ist und anfänglich bei der Einzahlung gesetzt wird, um das Ziel gültiger Auszahlungen zu überprüfen. Zurzeit gibt es zwei Arten von Abhebungsanmeldeinformationen: BLS-Anmeldeinformationen (Typ 0, oder "
-    },
-    {
-      "type": 1,
-      "value": "type0"
-    },
-    {
-      "type": 0,
-      "value": ") und Ausführungsanmeldeinformationen (Ethereum-Adressen) (Typ 1, oder "
-    },
-    {
-      "type": 1,
-      "value": "type1"
-    },
-    {
-      "type": 0,
-      "value": ")."
+      "value": " als Abhebungsadresse ein, wenn die App danach fragt. Möglicherweise müssen Sie „Erweitert“ aktivieren, um das Feld zu sehen. Lassen Sie es nicht leer: Wagyu Key Gen würde Typ 0 Einzahlungsdaten generieren, die das Launchpad nicht akzeptiert."
     }
   ],
   "6z/+77": [
@@ -1611,6 +1667,12 @@
     {
       "type": 0,
       "value": "Abhängig davon, mit welcher Methode du deine Schlüssel generierst:"
+    }
+  ],
+  "7GeD1+": [
+    {
+      "type": 0,
+      "value": "Validator- und Warteschlangendetails auf Pectrified ansehen"
     }
   ],
   "7Iz3JI": [
@@ -1807,6 +1869,36 @@
       "value": "Schalte deinen Validator nicht aus, bis diese Epoche erreicht ist."
     }
   ],
+  "8fw7aT": [
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " = „Typ 2“ = Aufzinsungskonto = Guthaben kann über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " wachsen: "
+    },
+    {
+      "type": 1,
+      "value": "depositWithdrawal"
+    }
+  ],
   "8jssAY": [
     {
       "type": 0,
@@ -1895,6 +1987,36 @@
       "value": "Aus Sicherheitsgründen empfehlen wir, die Verbindung zum Internet zu trennen, um diesen Schritt abzuschließen."
     }
   ],
+  "9BCAly": [
+    {
+      "type": 0,
+      "value": "Einzahlungsdaten, die ohne eine Abhebungsadresse generiert wurden, verwenden Typ 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") Zugangsdaten. Nach dem Hegotá-Netzwerk-Upgrade werden Einzahlungen, die einen neuen Typ-0-Validator erstellen würden, übersprungen und die "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " sind dauerhaft verloren, daher akzeptiert das Launchpad diese Dateien nicht. Denken Sie daran, "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
   "9DZdsc": [
     {
       "type": 0,
@@ -1907,6 +2029,12 @@
     {
       "type": 0,
       "value": " ETH im Spiel sind?"
+    }
+  ],
+  "9EDeFt": [
+    {
+      "type": 0,
+      "value": "Post-Quanten-Bereitschaft für Staker"
     }
   ],
   "9JktQX": [
@@ -2017,6 +2145,12 @@
     {
       "type": 0,
       "value": "Engine-API"
+    }
+  ],
+  "9rMNXF": [
+    {
+      "type": 0,
+      "value": "Guthaben auf der Beacon Chain gesperrt, bis eine Ausführungs-Abhebungsadresse angegeben wird. Neue Typ 0 Validatoren können nach dem Hegotá-Upgrade nicht mehr erstellt werden."
     }
   ],
   "9uOFF3": [
@@ -2143,12 +2277,6 @@
       "value": "Konkret kannst du beim Starten deines Lighthouse-Validator-Clients auf das Verzeichnis mit deinen Keystores zeigen und er wird deine Keystores importieren und interaktiv nach deinem/deinen Passwort/Passwörtern fragen. Wenn du kein Passwort angibst, wird Lighthouse bei jedem Start erneut danach fragen."
     }
   ],
-  "Andk3R": [
-    {
-      "type": 0,
-      "value": "Wenn du vor der Einzahlung keine Abhebungsadresse angibst, musst du einen zusätzlichen Schritt durchführen, um deine Schlüssel zu aktualisieren und Abhebungen zu aktivieren. Die Gelder werden in der Zwischenzeit gesperrt."
-    }
-  ],
   "Anqi3n": [
     {
       "type": 0,
@@ -2165,6 +2293,12 @@
     {
       "type": 0,
       "value": "Validator aufladen"
+    }
+  ],
+  "AzzBkK": [
+    {
+      "type": 0,
+      "value": "Grandine Installationsdokumentation"
     }
   ],
   "BCsPjJ": [
@@ -2267,6 +2401,28 @@
       "value": "Effektives Guthaben"
     }
   ],
+  "BkmH9h": [
+    {
+      "type": 0,
+      "value": "Wenn Sie sich darauf vorbereiten, eine Einzahlung zu tätigen, um einen neuen Validator zu aktivieren, müssen Sie bei Ihrer ersten Einzahlung eine Abhebungsadresse angeben. Dies geschieht zum Zeitpunkt der Schlüsselerzeugung und wird dann in Ihre Einzahlungsdaten-JSON-Datei "
+    },
+    {
+      "type": 1,
+      "value": "depositData"
+    },
+    {
+      "type": 0,
+      "value": " aufgenommen, die mit Ihrer ETH-Einzahlungstransaktion übermittelt wird. Einzahlungsdaten ohne Abhebungsadresse verwenden Typ 0 Zugangsdaten, die das Launchpad nicht mehr akzeptiert. Nach dem Hegotá-Netzwerk-Upgrade überspringt das Netzwerk Einzahlungen, die einen neuen Typ-0-Validator erstellen würden, und die "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " sind dauerhaft verloren."
+    }
+  ],
   "BnwOUO": [
     {
       "type": 0,
@@ -2351,6 +2507,28 @@
     {
       "type": 0,
       "value": "Ich habe mich mit der Checkliste vertraut gemacht und verstehe, wie Abhebungen funktionieren."
+    }
+  ],
+  "CS09pm": [
+    {
+      "type": 0,
+      "value": "Ebenso gibt es auch eine "
+    },
+    {
+      "type": 1,
+      "value": "exitQueue"
+    },
+    {
+      "type": 0,
+      "value": ", die begrenzt, wie schnell Validatoren das Netzwerk "
+    },
+    {
+      "type": 1,
+      "value": "leave"
+    },
+    {
+      "type": 0,
+      "value": " können. Dies geschieht aus Sicherheitsgründen. Die Austrittswarteschlange verhindert, dass große Teile der ETH potenziell für einen Angriff verwendet werden und dann schnell alle auf einmal das Netzwerk verlassen."
     }
   ],
   "CT+gEC": [
@@ -2553,6 +2731,12 @@
       "value": "Die Clients unterstützen Prometheus und Grafana bei der Visualisierung wichtiger Echtzeit-Metriken über deinen Validator."
     }
   ],
+  "DpM63B": [
+    {
+      "type": 0,
+      "value": "Neue Einzahlungsdaten generieren"
+    }
+  ],
   "DsJ/Mk": [
     {
       "type": 0,
@@ -2651,20 +2835,6 @@
     {
       "type": 0,
       "value": " enthält"
-    }
-  ],
-  "EMCxvJ": [
-    {
-      "type": 0,
-      "value": "Verwenden Sie "
-    },
-    {
-      "type": 1,
-      "value": "testnet"
-    },
-    {
-      "type": 0,
-      "value": ", um das Hoodi-Testnetz zu synchronisieren."
     }
   ],
   "EPCHZV": [
@@ -2921,6 +3091,12 @@
       "value": "Nutzungsbedingungen"
     }
   ],
+  "FxCI2r": [
+    {
+      "type": 0,
+      "value": "EIP-7251"
+    }
+  ],
   "FzkbsB": [
     {
       "type": 0,
@@ -2977,12 +3153,6 @@
     {
       "type": 0,
       "value": "Wie schwer werde ich dafür bestraft, dass ich offline bin?"
-    }
-  ],
-  "GTkW7D": [
-    {
-      "type": 0,
-      "value": "Es ist nicht möglich, manuell die Abhebung bestimmter ETH-Summen anzufordern."
     }
   ],
   "GUDhpC": [
@@ -3075,6 +3245,52 @@
       "value": "Das Hinzufügen von Guthaben zu einem Validator, der noch nicht bei seinem maximalen effektiven Guthaben ist, kann Belohnungen und Strafen erhöhen."
     }
   ],
+  "H2UWXn": [
+    {
+      "type": 0,
+      "value": "Bestehende Typ 0 Validatoren funktionieren weiterhin, und Aufladungen für sie werden weiterhin verarbeitet. Die Konvertierung zu Typ 1 mit einer "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": "-Nachricht und das anschließende Upgrade auf Typ 2 wird für maximalen Schutz und Quantenbereitschaft dringend empfohlen. Die Post-Quanten-Schlüsselregistrierung ("
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": ") akzeptiert nur Typ 2 ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ") Validatoren, und ein Vorschlag, verbleibende Typ 0 Validatoren in einem zukünftigen Upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") in den Ruhestand zu versetzen, wird derzeit diskutiert. Er wurde noch nicht bestätigt. Siehe "
+    },
+    {
+      "type": 1,
+      "value": "pq"
+    },
+    {
+      "type": 0,
+      "value": " für weitere Informationen zur Post-Quanten-Bereitschaft."
+    }
+  ],
   "H5+NAX": [
     {
       "type": 0,
@@ -3091,12 +3307,6 @@
     {
       "type": 0,
       "value": "Konfiguriere deinen Ausführungs-Client"
-    }
-  ],
-  "HX93/h": [
-    {
-      "type": 0,
-      "value": "Das Festlegen einer Auszahlungsadresse wird als beste Sicherheitspraxis angesehen. Wenn dies jetzt nicht zur Verfügung gestellt wird, bleiben Ihre eingezahlten Beträge auf der Beacon Chain, bis eine Adresse angegeben wird. Das Entsperren erfordert die Unterzeichnung einer Nachricht mit Ihren BLS-Auszahlungsschlüsseln, die aus Ihrer Mnemonik generiert werden (bewahren Sie diese also sicher auf)."
     }
   ],
   "HXvZ2L": [
@@ -3337,6 +3547,28 @@
     {
       "type": 0,
       "value": "Beacon Chain-Push-Abhebungen als Vorgänge"
+    }
+  ],
+  "Is1tie": [
+    {
+      "type": 0,
+      "value": "Für Typ 1 Validatoren (0x01) wird jedes Guthaben > "
+    },
+    {
+      "type": 1,
+      "value": "PRICE_PER_VALIDATOR"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " für die Überweisung an die Abhebungsadresse in die Warteschlange gestellt."
     }
   ],
   "IwrKbS": [
@@ -3637,6 +3869,12 @@
       "value": "beitreten"
     }
   ],
+  "KTRG4o": [
+    {
+      "type": 0,
+      "value": "EIP-7002 - EL-ausgelöste Beendigungen & teilweise Abhebungen"
+    }
+  ],
   "KUz3Pf": [
     {
       "type": 0,
@@ -3651,6 +3889,12 @@
     {
       "type": 1,
       "value": "url"
+    }
+  ],
+  "Kg9cfm": [
+    {
+      "type": 0,
+      "value": "Diese Adresse besteht ihre Prüfsumme nicht, was normalerweise einen Tippfehler bedeutet. Überprüfen Sie sie oder kopieren Sie sie erneut aus Ihrer Wallet."
     }
   ],
   "KgJB0t": [
@@ -3789,6 +4033,60 @@
       "value": "Vielen Dank für die Unterstützung des Ethereum Netzwerks!"
     }
   ],
+  "LlYw5W": [
+    {
+      "type": 0,
+      "value": "Seit den Upgrades Shanghai/Capella (März 2023) und Pectra (Mai 2025) sind Abhebungen auf der Beacon Chain durch die Aufnahme von "
+    },
+    {
+      "type": 1,
+      "value": "eip4895"
+    },
+    {
+      "type": 0,
+      "value": " und "
+    },
+    {
+      "type": 1,
+      "value": "eip7251"
+    },
+    {
+      "type": 0,
+      "value": " aktiviert. Für Typ 1 (0x01) Validatoren werden Belohnungen über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " automatisch auf die Ausführungsschicht abgehoben. Die durch Pectra eingeführten Typ 2 (0x02) Validatoren zinsen Belohnungen bis zu "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " automatisch auf. Beide Typen unterstützen vollständige Abhebungen für beendete Validatoren – es wird kein Gas benötigt."
+    }
+  ],
   "LmBip5": [
     {
       "type": 0,
@@ -3919,12 +4217,6 @@
       "value": "Wagyu-Schlüssel-Gen-GUI"
     }
   ],
-  "MalGck": [
-    {
-      "type": 0,
-      "value": "Geth auf Hoodi-Dokumentation"
-    }
-  ],
   "Mb3npQ": [
     {
       "type": 0,
@@ -3947,6 +4239,20 @@
     {
       "type": 0,
       "value": "Transaktion fehlgeschlagen"
+    }
+  ],
+  "MlFWwf": [
+    {
+      "type": 0,
+      "value": "Ich verstehe, dass ich bei der Erstellung meiner Schlüssel eine Abhebungsadresse festlegen muss, die ich kontrolliere, und dass diese später "
+    },
+    {
+      "type": 1,
+      "value": "cannot"
+    },
+    {
+      "type": 0,
+      "value": " geändert werden kann."
     }
   ],
   "Mlc7Vr": [
@@ -4109,6 +4415,16 @@
       "value": "Mainnet"
     }
   ],
+  "NalgP+": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " mischt Typen von Zugangsdaten zum Abheben. Laden Sie eine Datei hoch, in der jeder Validator denselben Typ verwendet, wie sie durch einen einzigen Durchlauf des Einzahlungs-Tools generiert wurde."
+    }
+  ],
   "NatYUJ": [
     {
       "type": 0,
@@ -4163,6 +4479,12 @@
       "value": ")"
     }
   ],
+  "Nnlc02": [
+    {
+      "type": 0,
+      "value": "In einer Endlosschleife wird jedes einzelne Validator-Konto kontinuierlich auf berechtigte ETH-Abhebungen (teilweise und vollständige Abhebungen, mehr dazu unten) überprüft. Validatoren werden in der Reihenfolge ihrer Indexnummer verarbeitet, beginnend bei 0, wobei jeder nachfolgende Proposer dort weitermacht, wo der letzte aufgehört hat."
+    }
+  ],
   "NsVnBT": [
     {
       "type": 0,
@@ -4193,6 +4515,20 @@
     {
       "type": 0,
       "value": "Sharding"
+    }
+  ],
+  "O4Gc28": [
+    {
+      "type": 0,
+      "value": "Einzahlungsdaten, die ohne eine Abhebungsadresse generiert wurden, verwenden Typ 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") Zugangsdaten, die das Launchpad für neue Validatoren nicht mehr akzeptiert. Nach dem Hegotá-Netzwerk-Upgrade werden diese Einzahlungen übersprungen und das Guthaben ist dauerhaft verloren."
     }
   ],
   "O4kYrf": [
@@ -4333,44 +4669,6 @@
     {
       "type": 0,
       "value": " Validatoren"
-    }
-  ],
-  "Ox4e26": [
-    {
-      "type": 0,
-      "value": "Vergleichbar damit gibt es auch eine "
-    },
-    {
-      "type": 1,
-      "value": "exitQueue"
-    },
-    {
-      "type": 0,
-      "value": ", die einschränkt, wie schnell Validatoren das Netzwerk "
-    },
-    {
-      "type": 1,
-      "value": "leave"
-    },
-    {
-      "type": 0,
-      "value": " können. Das hat Sicherheitsgründe. Jeder Validator ist auf einen maximalen effektiven Saldo von "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " beschränkt. So wird verhindert, dass große Teile der ETH in einem Angriff eingesetzt und dann gleichzeitig aus dem Netzwerk abgezogen werden."
     }
   ],
   "P+nziG": [
@@ -4525,10 +4823,58 @@
       "value": "Zwischenablage"
     }
   ],
+  "Q52Lrk": [
+    {
+      "type": 1,
+      "value": "file"
+    },
+    {
+      "type": 0,
+      "value": " verwendet Typ 0 (BLS) Zugangsdaten zum Abheben ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), die das Launchpad für neue Validatoren nicht mehr akzeptiert. Nach dem Hegotá-Netzwerk-Upgrade überspringt das Netzwerk diese Einzahlungen und die "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " sind dauerhaft verloren. Dies schließt Einzahlungen für neue Validatoren ein, die sich bei Aktivierung des Upgrades noch in der ausstehenden Einzahlungswarteschlange befinden. "
+    },
+    {
+      "type": 1,
+      "value": "generateKeysLink"
+    },
+    {
+      "type": 0,
+      "value": " mit einer Abhebungsadresse, um ein Typ 1 oder Typ 2 Konto zu erstellen. "
+    },
+    {
+      "type": 1,
+      "value": "learnMore"
+    }
+  ],
   "Q6N+C6": [
     {
       "type": 0,
       "value": "Die Geburtsstunde von Ethereum war der 30. Juli 2015. Seither ist das Netzwerk stetig gewachsen. Dadurch und mit der Einführung des Dankshardings steigen die Anforderungen an Speicher, Arbeitsspeicher und Bandbreite."
+    }
+  ],
+  "QArt35": [
+    {
+      "type": 1,
+      "value": "wagyuKeyGenGui"
+    },
+    {
+      "type": 0,
+      "value": ": Geben Sie während der Schlüsselerzeugung eine Abhebungsadresse ein. Aktuelle Versionen erlauben es noch, das Feld leer zu lassen, wodurch Typ-0-Einzahlungsdaten erzeugt werden. Möglicherweise müssen Sie während der Einrichtung „Advanced“ („Erweitert“) aktivieren, um das Feld zu sehen."
     }
   ],
   "QKFeMq": [
@@ -4635,6 +4981,12 @@
       "value": "Transaktion abgelehnt"
     }
   ],
+  "Qr6xd6": [
+    {
+      "type": 0,
+      "value": "Mehr zu Grandine"
+    }
+  ],
   "Qs/oj3": [
     {
       "type": 0,
@@ -4709,22 +5061,10 @@
       "value": "Ziel-Validator ist nicht mit Ihrem aktuellen Wallet verknüpft!"
     }
   ],
-  "RhR6+a": [
-    {
-      "type": 0,
-      "value": "Wir führen Sie durch das Setzen einer Auszahlungsadresse für Ihren Validator. Dies gilt als bestes Verfahren und wird aus Sicherheitsgründen dringend empfohlen."
-    }
-  ],
   "RokPRM": [
     {
       "type": 0,
       "value": "Reguläre Auszahlungen"
-    }
-  ],
-  "RqcJGJ": [
-    {
-      "type": 0,
-      "value": "Besu auf Hoodi-Dokumentation"
     }
   ],
   "Rr2lI/": [
@@ -4777,12 +5117,6 @@
       "value": " durchgeführt werden."
     }
   ],
-  "S3RTk+": [
-    {
-      "type": 0,
-      "value": "Durch das Hinzufügen von Guthaben auf ein Konto, das noch nicht bei seinem maximalen EB liegt, können Sie den effektiven Staking-Saldo Ihres Validators erhöhen, der zur Berechnung von Prämien und Strafen verwendet wird. Ihr effektives Guthaben wird von Ihrem wahren Guthaben und Erhöhungen/Verringerungen in Ganzzahlen-Einheiten ermittelt."
-    }
-  ],
   "S943uU": [
     {
       "type": 0,
@@ -4807,16 +5141,10 @@
       "value": "Führen die gerade heruntergeladene Datei aus."
     }
   ],
-  "SPebP1": [
+  "SJwShP": [
     {
       "type": 0,
-      "value": "Neues Guthaben"
-    }
-  ],
-  "SVUntz": [
-    {
-      "type": 0,
-      "value": "Hinweis: Sobald ein Benutzer "
+      "value": "Beachten Sie, dass, sobald ein Benutzer "
     },
     {
       "type": 1,
@@ -4824,7 +5152,21 @@
     },
     {
       "type": 0,
-      "value": "-Zugangsdaten zum Abheben und einen freiwilligen Austritt übertragen hat, ist bis zum Abschluss der Verarbeitung nichts weiter zu tun."
+      "value": " oder "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": " Zugangsdaten zum Abheben hat und eine freiwillige Beendigung gesendet hat, keine weiteren Maßnahmen erforderlich sind, bis die Verarbeitung abgeschlossen ist."
+    }
+  ],
+  "SPebP1": [
+    {
+      "type": 0,
+      "value": "Neues Guthaben"
     }
   ],
   "SaR1pU": [
@@ -4973,6 +5315,12 @@
     {
       "type": 0,
       "value": "Die Begriffe 'Eth1' und 'Eth2' sind mit The Merge veraltet worden. Seit dem erfolgreichen Übergang zum Wettstreit über The Merge gibt es nicht mehr zwei verschiedene Ethereum-Netzwerke, sondern nur noch Ethereum."
+    }
+  ],
+  "TdTXXf": [
+    {
+      "type": 0,
+      "value": "Mehr erfahren"
     }
   ],
   "TfNuWP": [
@@ -5203,6 +5551,12 @@
       "value": "Empfohlen"
     }
   ],
+  "VQZdBP": [
+    {
+      "type": 0,
+      "value": "nicht"
+    }
+  ],
   "VSSmNp": [
     {
       "type": 0,
@@ -5359,6 +5713,12 @@
       "value": "Englisch"
     }
   ],
+  "Wl6KJm": [
+    {
+      "type": 0,
+      "value": "Grandine ist ein hochleistungsfähiger Ethereum-Konsensschicht-Client, der in Rust geschrieben wurde und mit einem starken Fokus auf Geschwindigkeit und Sicherheit entwickelt wurde. Seine leistungsorientierte Architektur macht ihn für eine Vielzahl von Benutzern geeignet – von großen institutionellen Betreibern bis hin zu einzelnen Home-Stakern, die auf ressourcenbeschränkten Maschinen arbeiten."
+    }
+  ],
   "Wl6cI3": [
     {
       "type": 0,
@@ -5503,6 +5863,12 @@
     {
       "type": 0,
       "value": "etwa 25 Minuten"
+    }
+  ],
+  "Xg471L": [
+    {
+      "type": 0,
+      "value": "Was ändert sich für Typ 0 Validatoren im Hegotá-Upgrade?"
     }
   ],
   "XjMz3s": [
@@ -5655,16 +6021,6 @@
       "value": "-Dienst eingerichtet."
     }
   ],
-  "YXrp+b": [
-    {
-      "type": 1,
-      "value": "wagyuKeyGenGui"
-    },
-    {
-      "type": 0,
-      "value": ": Diese Software wird aktualisiert, damit Benutzer während der Schlüsselgenerierung aufgefordert werden, eine Abhebungsadresse anzugeben. In der Zwischenzeit ist es unter Umständen erforderlich, dass du während der Einrichtung \"Erweitert\" auswählst, um eine Abhebungsadresse anzugeben."
-    }
-  ],
   "YZtVDX": [
     {
       "type": 0,
@@ -5767,6 +6123,12 @@
       "value": "Hinweis: Die RTC (Real-Time Clock) Zeit kann auf deine lokale Zeitzone statt auf UTC gesetzt werden, vor allem in einer VM, deren Uhr auf Windows konfiguriert ist."
     }
   ],
+  "ZM0a7A": [
+    {
+      "type": 0,
+      "value": "Geth auf Hoodi Dokumentation"
+    }
+  ],
   "ZOU+p7": [
     {
       "type": 0,
@@ -5797,6 +6159,18 @@
     {
       "type": 0,
       "value": "Warum warten?"
+    }
+  ],
+  "Zazlz4": [
+    {
+      "type": 0,
+      "value": "EIP-7251 - Max Effective Balance / Konsolidierungen"
+    }
+  ],
+  "Zrhg0r": [
+    {
+      "type": 0,
+      "value": "Indem Sie einem Konto, das noch nicht sein maximales effektives Guthaben erreicht hat, Geld hinzufügen, können Sie das effektive Staking-Guthaben Ihres Validators erhöhen, das zur Berechnung von Belohnungen und Strafen verwendet wird. Ihr effektives Guthaben wird aus Ihrem tatsächlichen Guthaben bestimmt und in ganzen Einheiten erhöht/verringert."
     }
   ],
   "ZsXdlw": [
@@ -5902,7 +6276,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "speichern Sie Ihre Mnemonik immer sicher"
+      "value": "Ihre Mnemonik immer sicher aufzubewahren"
     }
   ],
   "aozN2h": [
@@ -5979,6 +6353,20 @@
       "value": "Achte darauf, dass genügend Speicherplatz auf deinem Laufwerk vorhanden ist, bis du die Wartung deiner Node durchführst."
     }
   ],
+  "baGxF9": [
+    {
+      "type": 0,
+      "value": "Typ 2 Ausnahme: Validatoren mit 0x02 Zugangsdaten nehmen nicht an der regelmäßigen Auszahlung teil, es sei denn, (a) sie halten mehr als "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " ETH oder (b) die Abhebungsadresse ruft explizit partialWithdraw() auf."
+    }
+  ],
   "bagKCF": [
     {
       "type": 0,
@@ -6033,6 +6421,12 @@
     {
       "type": 0,
       "value": "Wenn nein, mit der nächsten Frage fortfahren"
+    }
+  ],
+  "bwl4Q9": [
+    {
+      "type": 0,
+      "value": "Pectra fügt EIP-7002 hinzu. Wenn Ihr Validator bereits Typ 1 oder Typ 2 Zugangsdaten hat, können Sie stattdessen einen exitValidator()-Aufruf auf der Ausführungsebene von der Abhebungsadresse senden – keine Interaktion mit dem BLS-Schlüssel oder dem Validator-Client erforderlich."
     }
   ],
   "bxU6sX": [
@@ -6109,6 +6503,12 @@
       "value": "Ausführungskonto"
     }
   ],
+  "cI/zsV": [
+    {
+      "type": 0,
+      "value": "Grandine ist ein hochleistungsfähiger Ethereum-Konsensschicht-Client."
+    }
+  ],
   "cJ9MRI": [
     {
       "type": 0,
@@ -6137,6 +6537,28 @@
     {
       "type": 0,
       "value": "Um einen Konsens zu erreichen, nutzt Ethereum Proof-of-Stake."
+    }
+  ],
+  "cUjuEn": [
+    {
+      "type": 0,
+      "value": "BLS-Zugangsdaten: Wenn keine Abhebungsadresse angegeben ist, generieren ethstaker-deposit-cli v1.3.0 und früher Zugangsdaten zum Abheben mit dem "
+    },
+    {
+      "type": 1,
+      "value": "boldWithdrawalKey"
+    },
+    {
+      "type": 0,
+      "value": ", der über Mnemonics im "
+    },
+    {
+      "type": 1,
+      "value": "eip2334"
+    },
+    {
+      "type": 0,
+      "value": "-Format abgeleitet wird. Ab v1.3.1 erfordert die CLI eine Abhebungsadresse und kann keine BLS-Zugangsdaten mehr erstellen. Dieses Format ist nicht mit Abhebungen auf der Beacon Chain kompatibel und muss auf Ethereum-Adress-Zugangsdaten aktualisiert werden, um Abhebungen zu ermöglichen. Das Launchpad akzeptiert keine Einzahlungsdaten mit Typ 0 Zugangsdaten mehr, und nach dem Hegotá-Upgrade wird das Netzwerk keine neuen Typ 0 Validatoren mehr erstellen."
     }
   ],
   "cZHvCU": [
@@ -6395,6 +6817,32 @@
     {
       "type": 0,
       "value": "Lade eine gültige json-Datei hoch."
+    }
+  ],
+  "dgmb5O": [
+    {
+      "type": 1,
+      "value": "warning"
+    },
+    {
+      "type": 0,
+      "value": " Doppelte Einzahlungen mit demselben öffentlichen Schlüssel der Schlüsseldatei werden als doppelte Einzahlung betrachtet. Wenn dieses Guthaben das maximale effektive Guthaben Ihres Kontos ("
+    },
+    {
+      "type": 1,
+      "value": "maxEB"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ") überschreitet, wird der Überschuss nicht auf Ihren Stake angerechnet. Der Überschuss wird an die Zugangsdaten zum Abheben ausgezahlt, die der Validator bereits hat, nicht an die Adresse in dieser Datei. Wenn der bestehende Validator Typ 0 ist, bleibt der Überschuss gesperrt, bis er mit einer BLSToExecutionChange-Nachricht konvertiert wird."
     }
   ],
   "dprf8W": [
@@ -6693,6 +7141,18 @@
       "value": "Die Synchronisierung deines Ausführungs-Clients kann im schlimmsten Fall einige Tage dauern."
     }
   ],
+  "fuNXYN": [
+    {
+      "type": 0,
+      "value": "unterstützt Aufladen / manuelle teilweise Abhebungen"
+    }
+  ],
+  "fw3lvA": [
+    {
+      "type": 0,
+      "value": "(unterstützt Typ 2 Zugangsdaten)"
+    }
+  ],
   "fzrOtJ": [
     {
       "type": 0,
@@ -6709,6 +7169,12 @@
     {
       "type": 0,
       "value": "Mehr über virtualenv"
+    }
+  ],
+  "g5GkLr": [
+    {
+      "type": 0,
+      "value": "Geben Sie oben eine gültige Abhebungsadresse ein, um den Befehl zu sehen. Ohne diese generieren ethstaker-deposit-cli v1.3.0 und früher Typ 0 Einzahlungsdaten, die das Launchpad nicht akzeptiert."
     }
   ],
   "g8+DBf": [
@@ -6765,6 +7231,20 @@
       "value": "Neueste Reth Benchmarks"
     }
   ],
+  "ge+D0/": [
+    {
+      "type": 0,
+      "value": "Ein Vorschlag, verbleibende Typ 0 Validatoren in einem zukünftigen Upgrade ("
+    },
+    {
+      "type": 1,
+      "value": "eip8433"
+    },
+    {
+      "type": 0,
+      "value": ") in den Ruhestand zu versetzen, wird derzeit diskutiert. Er wurde noch nicht bestätigt."
+    }
+  ],
   "gfLdAQ": [
     {
       "type": 0,
@@ -6781,6 +7261,12 @@
     {
       "type": 0,
       "value": "JA"
+    }
+  ],
+  "glkIvx": [
+    {
+      "type": 0,
+      "value": "Eine Abhebungsadresse ist erforderlich. Ohne diese generieren Wagyu Key Gen und ethstaker-deposit-cli v1.3.0 und früher Typ 0 (BLS) Zugangsdaten zum Abheben, die das Launchpad für neue Validatoren nicht mehr akzeptiert."
     }
   ],
   "gsuLMm": [
@@ -6983,26 +7469,10 @@
       "value": "Ich verstehe, dass es wichtig ist, meinen Validator online und auf dem neuesten Stand zu halten."
     }
   ],
-  "hzsgQ5": [
+  "i7BXoy": [
     {
       "type": 0,
-      "value": "Diese werden auch als „Teilauszahlungen“ oder „Prämienzahlungen“ bezeichnet, da die restlichen "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " gesperrt und eingesetzt bleiben."
+      "value": "Grandine ist in Rust geschrieben und wird unter einer GPL 3.0 Lizenz angeboten."
     }
   ],
   "iCpuph": [
@@ -7131,12 +7601,6 @@
       "value": " Einzahlungen senden"
     }
   ],
-  "j2f6y2": [
-    {
-      "type": 0,
-      "value": "Für diese Validatoren wurde keine Abhebungsadresse festgelegt. Gestakte Gelder und Prämien werden bis zur Bereitstellung von Zugangsdaten zum Abheben gesperrt."
-    }
-  ],
   "j3Os7+": [
     {
       "type": 0,
@@ -7171,6 +7635,20 @@
     {
       "type": 1,
       "value": "TICKER_NAME"
+    }
+  ],
+  "jNoyrQ": [
+    {
+      "type": 0,
+      "value": "Verwenden Sie "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": ", um das Hoodi-Testnet zu synchronisieren."
     }
   ],
   "jVlgXS": [
@@ -7379,20 +7857,6 @@
     {
       "type": 0,
       "value": "Zeit bis zur Fertigstellung"
-    }
-  ],
-  "kSt9db": [
-    {
-      "type": 0,
-      "value": "Im Rahmen des Shanghai/Capella-Upgrades wurde in der Beacon Chain die Möglichkeit eingeführt, Abhebungen vorzunehmen, mit der Einbeziehung von "
-    },
-    {
-      "type": 1,
-      "value": "eip"
-    },
-    {
-      "type": 0,
-      "value": ". Dieser Ethereum Improvement Proposal macht es möglich, dass Prämien automatsich auf die Ausführungsbene abgehoben werden. Ausgetretene Validatoren erlangen damit wieder Zugriff auf ihren gesamten Saldo. Ressourcengebühren fallen dafür nicht an."
     }
   ],
   "kTt/ND": [
@@ -7681,6 +8145,12 @@
       "value": "-Verzeichnis."
     }
   ],
+  "ld0C6T": [
+    {
+      "type": 0,
+      "value": "(unterstützt Typ 2 Zugangsdaten und increaseValidatorBalance)"
+    }
+  ],
   "lfHCV+": [
     {
       "type": 0,
@@ -7735,7 +8205,7 @@
       "value": "Aktivierungszeitpunkt"
     }
   ],
-  "m0FJdr": [
+  "ltZIgm": [
     {
       "type": 0,
       "value": "Verwenden Sie "
@@ -7746,7 +8216,7 @@
     },
     {
       "type": 0,
-      "value": ", um das Hoodi-Testnetz zu synchronisieren."
+      "value": ", um das Hoodi-Testnet zu synchronisieren."
     }
   ],
   "mAZHi2": [
@@ -8055,6 +8525,12 @@
       "value": "."
     }
   ],
+  "o3L/x6": [
+    {
+      "type": 0,
+      "value": "Neu in Pectra: Die Abhebungsadresse kann partialWithdraw(amount) aufrufen, um einen benutzerdefinierten Betrag von einem Typ 2 Validator abzuziehen, ohne ihn zu beenden."
+    }
+  ],
   "o9QvTP": [
     {
       "type": 0,
@@ -8273,28 +8749,6 @@
       "value": "-Datei erstellen"
     }
   ],
-  "pUAoW1": [
-    {
-      "type": 0,
-      "value": "Ist der effektive Saldo bei "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " maximiert?"
-    }
-  ],
   "pWuGLy": [
     {
       "type": 0,
@@ -8329,6 +8783,44 @@
     {
       "type": 0,
       "value": "Nimbus sucht nach Keystores in deinem Validierungsordner."
+    }
+  ],
+  "pqADsT": [
+    {
+      "type": 0,
+      "value": "Für Typ 2 Validatoren (0x02) wird das Guthaben bis zu "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " aufgezinst. Ein Überschuss über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " kann jederzeit manuell abgehoben werden und erfolgt automatisch, wenn er "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " überschreitet."
     }
   ],
   "pqC+qt": [
@@ -8397,6 +8889,28 @@
       "value": "Zusammenfassung der Einzahlung"
     }
   ],
+  "q+m2J+": [
+    {
+      "type": 0,
+      "value": "Sie haben die Möglichkeit, Ihrem Validator-Konto Geld hinzuzufügen, solange Ihr Guthaben noch nicht sein maximales effektives Guthaben („max EB“, der Betrag, der zu Ihrem Stake beitragen kann) erreicht hat. Sie können dies auch zum Aufladen verwenden, wenn Ihr Validator-Konto nahe am Auswurf-Guthaben von "
+    },
+    {
+      "type": 1,
+      "value": "EJECTION_PRICE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " liegt."
+    }
+  ],
   "q0thwm": [
     {
       "type": 0,
@@ -8407,28 +8921,6 @@
     {
       "type": 0,
       "value": "Zusätzliche Mittel einsetzen"
-    }
-  ],
-  "q8Cxf5": [
-    {
-      "type": 0,
-      "value": "BLS-Anmeldeinformationen: Standardmäßig würde der CLI Einzahlung Auszahlungsdaten mit dem "
-    },
-    {
-      "type": 1,
-      "value": "boldWithdrawalKey"
-    },
-    {
-      "type": 0,
-      "value": " generieren, der über Mnemonik im Format "
-    },
-    {
-      "type": 1,
-      "value": "eip2334"
-    },
-    {
-      "type": 0,
-      "value": " abgeleitet wird. Dieses Format ist nicht kompatibel mit Beacon-Chain-Auszahlungen und muss auf die Ethereum-Adressinformationen aktualisiert werden, um Auszahlungen zu ermöglichen."
     }
   ],
   "qA/iot": [
@@ -8677,24 +9169,16 @@
       "value": "Sie werden aufgefordert, eine Nachricht mit Ihrer Wallet zu unterzeichnen. Die Verarbeitung von Exits erfolgt nicht sofort, es ist also mit einigen Tagen bis zur Beendigung zu rechnen."
     }
   ],
-  "rk3ll8": [
-    {
-      "type": 0,
-      "value": "Ich verstehe, dass die Angabe meiner ersten Einzahlung ohne Auszahlungsadresse zur Sperrung meines Guthabens führt und der "
-    },
-    {
-      "type": 1,
-      "value": "onlyWay"
-    },
-    {
-      "type": 0,
-      "value": ", mein Guthaben abzuheben, meine Mnemonik erfordert."
-    }
-  ],
   "rk9g0q": [
     {
       "type": 0,
       "value": "Software-Risiken"
+    }
+  ],
+  "ro67qt": [
+    {
+      "type": 0,
+      "value": "Geben Sie eine Abhebungsadresse ein, wenn die App danach fragt. Möglicherweise müssen Sie „Erweitert“ aktivieren, um das Feld zu sehen. Lassen Sie es nicht leer: Wagyu Key Gen würde Typ 0 Einzahlungsdaten generieren, die das Launchpad nicht akzeptiert."
     }
   ],
   "rswUPu": [
@@ -8769,20 +9253,6 @@
       "value": "Ein Konsens-Client mit einem starken Fokus auf Geschwindigkeit und Sicherheit. Gebaut von Sigma Prime, einer Firma für Informationssicherheit und Softwareentwicklung, die Lighthouse zusammen mit der Ethereum Foundation, Consensys und Privatpersonen finanziert hat."
     }
   ],
-  "sNUrEO": [
-    {
-      "type": 0,
-      "value": "Wenn nicht, habe ich eine "
-    },
-    {
-      "type": 1,
-      "value": "btec"
-    },
-    {
-      "type": 0,
-      "value": "-Nachricht eingereicht, die mit meinen BLS-Abhebungsschlüsseln unterzeichnet wurde, um meine Abhebungszugangsdaten zu aktualisieren."
-    }
-  ],
   "sToVAS": [
     {
       "type": 0,
@@ -8795,10 +9265,92 @@
       "value": "CPU und RAM"
     }
   ],
+  "sY5vaO": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " Validator verwendet"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " Validatoren verwenden"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " Typ 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") Zugangsdaten zum Abheben"
+    }
+  ],
   "sZK38z": [
     {
       "type": 0,
       "value": "Es wird kein neuer Transaktionstyp verwendet, damit Staker Abhebungen manuell anfordern können, sondern Konten werden alle paar Tage automatisch auf berechtigte Überschusssalden geprüft. Alle Validatoren werden in einer unendlichen Schleife geprüft und alle verfügbaren Prämien oder Gelder zu Austritten werden automatisch an ein angegebenes Abhebungskonto übertragen."
+    }
+  ],
+  "sctRmf": [
+    {
+      "type": 0,
+      "value": "Das maximale effektive Guthaben für jedes Konto mit Typ 0 (BLS) oder Typ 1 (reguläre Auszahlungen) Zugangsdaten zum Abheben beträgt "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": ". Diese Konten profitieren nicht von Guthaben über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": ", können aber auf ein zusammengesetztes Typ 2 Konto aktualisiert werden, um ein erhöhtes maximales effektives Guthaben von "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " zu unterstützen."
     }
   ],
   "sgn0wo": [
@@ -8837,6 +9389,28 @@
     {
       "type": 0,
       "value": "Checkliste"
+    }
+  ],
+  "spvBxs": [
+    {
+      "type": 0,
+      "value": "Ein Guthaben über "
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " wird automatisch gestaked, was eine Verarbeitung in der Aktivierungswarteschlange und eine Verzögerung erfordert."
     }
   ],
   "sraQ3P": [
@@ -9053,86 +9627,6 @@
       "value": " können."
     }
   ],
-  "uEB8++": [
-    {
-      "type": 0,
-      "value": "Ausführungsberechtigungen: Wenn Sie zu Ihrer Wallet-Adresse abheben möchten, können Sie eine „eth1-Auszahlungsadresse“ mit "
-    },
-    {
-      "type": 1,
-      "value": "ethAddressWithdraw"
-    },
-    {
-      "type": 0,
-      "value": " festlegen, wenn Sie den CLI einzahlen. "
-    },
-    {
-      "type": 1,
-      "value": "boldWarning"
-    }
-  ],
-  "uHSqYx": [
-    {
-      "type": 0,
-      "value": "Wenn ein aktiver Validator den Grenzwert des gültigen Saldos von "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " überschritten hat und einen Gesamtsaldo von "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " aufweist, wird eine "
-    },
-    {
-      "type": 1,
-      "value": "excessBalanceWithdrawal"
-    },
-    {
-      "type": 0,
-      "value": " verarbeitet. Ein einzelner Validator kann keine Prämien für einen Überschusssaldo über "
-    },
-    {
-      "type": 1,
-      "value": "PRICE_PER_VALIDATOR"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": " erhalten. Daher werden zusätzliche Salden auf diesen Konten automatisch abgehoben und auf die zugehörige Ethereum-Adresse übertragen."
-    }
-  ],
   "uJzGSb": [
     {
       "type": 0,
@@ -9179,6 +9673,28 @@
       "value": "Mehr über die Aktualisierung eines Validatoren mit Typ 0 Zugangsdaten."
     }
   ],
+  "uf326e": [
+    {
+      "type": 0,
+      "value": "Typ 0 ("
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": ") Validatoren haben keine Abhebungsadresse, daher können sie hier nicht gefunden werden. "
+    },
+    {
+      "type": 1,
+      "value": "btecGuide"
+    },
+    {
+      "type": 0,
+      "value": ", bevor Sie fortfahren."
+    }
+  ],
   "uhapiE": [
     {
       "type": 0,
@@ -9197,16 +9713,28 @@
       "value": "Werde zum Validator mit Nimbus"
     }
   ],
+  "uu2qJp": [
+    {
+      "type": 0,
+      "value": "Ausführungs-Zugangsdaten: Wenn Sie auf Ihre Ausführungs-Wallet-Adresse abheben möchten, können Sie eine „eth1 Abhebungsadresse“ mit "
+    },
+    {
+      "type": 1,
+      "value": "ethAddressWithdraw"
+    },
+    {
+      "type": 0,
+      "value": " festlegen, wenn Sie die Einzahlungs-CLI ausführen. Dies ist für neue Validatoren erforderlich. "
+    },
+    {
+      "type": 1,
+      "value": "boldWarning"
+    }
+  ],
   "v/nu/L": [
     {
       "type": 0,
       "value": "Der auf .NET aufbauende Client von Nethermind Ethereum bietet branchenführende Leistung in der Synchronisierung und Tip-of-Chain-Verarbeitung."
-    }
-  ],
-  "v0ygo6": [
-    {
-      "type": 0,
-      "value": "Testen auf Hoodi"
     }
   ],
   "vBJ79e": [
@@ -9315,10 +9843,22 @@
       "value": "Das passiert 256 Epochen nach der Austrittsepoche, also etwa 27,3 Stunden."
     }
   ],
+  "w/ycqX": [
+    {
+      "type": 0,
+      "value": "Grandine-Dokumentation"
+    }
+  ],
   "w6qYSU": [
     {
       "type": 0,
       "value": "Führe den folgenden Befehl aus, um die App zu starten"
+    }
+  ],
+  "wFaSlr": [
+    {
+      "type": 0,
+      "value": "Testen auf Hoodi"
     }
   ],
   "wIdVXZ": [
@@ -9367,10 +9907,52 @@
       "value": "Mehr zum Proof-of-Stake"
     }
   ],
+  "wlo2bs": [
+    {
+      "type": 0,
+      "value": "Diese Einzahlungen enthalten keine Abhebungsadresse und können nicht verwendet werden. Gehen Sie zurück und laden Sie Einzahlungsdaten hoch, die mit einer Abhebungsadresse generiert wurden."
+    }
+  ],
   "wm04oC": [
     {
       "type": 0,
       "value": "Führe folgenden Befehl aus:"
+    }
+  ],
+  "wpiqvH": [
+    {
+      "type": 0,
+      "value": "Verwenden Sie "
+    },
+    {
+      "type": 1,
+      "value": "testnet"
+    },
+    {
+      "type": 0,
+      "value": ", um das Hoodi-Testnet zu synchronisieren."
+    }
+  ],
+  "wr4Sn6": [
+    {
+      "type": 0,
+      "value": "Typ-0-Validatoren haben keine Abhebungsadresse. Sie können keine teilweisen Abhebungen, Konsolidierungen oder von einer Wallet ausgelösten Beendigungen verwenden. Sie können auch keinen Post-Quanten-Schlüssel gemäß "
+    },
+    {
+      "type": 1,
+      "value": "eip8483"
+    },
+    {
+      "type": 0,
+      "value": " registrieren. Dieses EIP ist für das Hegotá-Upgrade geplant und akzeptiert nur Typ-2-Validatoren ("
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": "). Die Konvertierung in Typ 1 und die anschließende Aktualisierung auf Typ 2 wird für maximalen Schutz und Quantenbereitschaft dringend empfohlen."
     }
   ],
   "wtTeex": [
@@ -9439,6 +10021,26 @@
     {
       "type": 0,
       "value": "Hat der Validator den Austrittsprozess abgeschlossen?"
+    }
+  ],
+  "xHlFcK": [
+    {
+      "type": 0,
+      "value": "Wir führen Sie durch die Einrichtung einer Abhebungsadresse für Ihren Validator, wenn Sie dessen Schlüssel erzeugen. Eine Abhebungsadresse ist erforderlich: Sie empfängt Ihre Belohnungen und Abhebungen und kann nach der Einrichtung nicht mehr geändert werden."
+    }
+  ],
+  "xLfsYJ": [
+    {
+      "type": 0,
+      "value": "Oder für einen bestehenden Typ-0-Validator habe ich eine "
+    },
+    {
+      "type": 1,
+      "value": "btec"
+    },
+    {
+      "type": 0,
+      "value": "-Nachricht eingereicht, die mit meinen BLS-Abhebungsschlüsseln signiert ist, um meine Zugangsdaten zum Abheben zu aktualisieren."
     }
   ],
   "xMOzv2": [
@@ -9523,6 +10125,40 @@
       "value": "."
     }
   ],
+  "xmadmI": [
+    {
+      "type": 1,
+      "value": "withdrawalCredentials"
+    },
+    {
+      "type": 0,
+      "value": " ist ein 32-Byte-Feld, das mit jedem Validator verknüpft ist, anfänglich bei der Einzahlung festgelegt wird und zur Überprüfung des Ziels gültiger Abhebungen dient. Es gibt drei Arten von Zugangsdaten zum Abheben: BLS-Zugangsdaten (Typ 0 oder "
+    },
+    {
+      "type": 1,
+      "value": "type0"
+    },
+    {
+      "type": 0,
+      "value": "), Ausführungs- (Ethereum-Adress-) Zugangsdaten (Typ 1 oder "
+    },
+    {
+      "type": 1,
+      "value": "type1"
+    },
+    {
+      "type": 0,
+      "value": ") und Aufzinsungs-Zugangsdaten (Typ 2 oder "
+    },
+    {
+      "type": 1,
+      "value": "type2"
+    },
+    {
+      "type": 0,
+      "value": ")."
+    }
+  ],
   "xns5Uh": [
     {
       "type": 0,
@@ -9549,6 +10185,44 @@
     {
       "type": 0,
       "value": "Besu ist in Java geschrieben und unter der Apache 2.0 Lizenz veröffentlicht."
+    }
+  ],
+  "xp/HT+": [
+    {
+      "type": 0,
+      "value": "Ist das effektive Guthaben des Validators ausgeschöpft? ("
+    },
+    {
+      "type": 1,
+      "value": "MIN_ACTIVATION_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " für Typ 1; bis zu "
+    },
+    {
+      "type": 1,
+      "value": "MAX_EFFECTIVE_BALANCE"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "TICKER_NAME"
+    },
+    {
+      "type": 0,
+      "value": " für Typ 2)"
     }
   ],
   "xrCRnH": [
@@ -9687,6 +10361,12 @@
       "value": "EIP-2334"
     }
   ],
+  "ym0BdK": [
+    {
+      "type": 0,
+      "value": "Grandine konfigurieren"
+    }
+  ],
   "ynB6C+": [
     {
       "type": 0,
@@ -9709,6 +10389,12 @@
     {
       "type": 0,
       "value": "Ihre alten BLS-Abhebungsdaten"
+    }
+  ],
+  "z5YIRy": [
+    {
+      "type": 0,
+      "value": "Filtern Sie Ihre Validatoren nach Index oder öffentlichem Schlüssel"
     }
   ],
   "z63I56": [
@@ -9849,32 +10535,6 @@
     {
       "type": 0,
       "value": ". Dabei handelt es sich um einen Satz von JSON RPC-Methoden, der für die Kommunikation zwischen den beiden Client-Ebenen verwendet werden kann."
-    }
-  ],
-  "zsu9e8": [
-    {
-      "type": 1,
-      "value": "warning"
-    },
-    {
-      "type": 0,
-      "value": " Duplikateinzahlungen mit dem gleichen Hauptschlüssel werden als doppelte Einzahlung betrachtet. Wenn dieses Guthaben Ihre maximalen Kontostände überschritten hat ("
-    },
-    {
-      "type": 1,
-      "value": "maxEB"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "TICKER_NAME"
-    },
-    {
-      "type": 0,
-      "value": "), wird das Extra nicht für Ihren Einsatz gezählt. Wenn eine Auszahlungsadresse festgelegt wurde, werden diese Gelder automatisch nach Aktivierung des Kontos neu verteilt. Wenn keine Auszahlungsadresse angegeben wurde, bleibt das Guthaben bis zur Angabe einer Auszahlungsadresse gesperrt."
     }
   ]
 }

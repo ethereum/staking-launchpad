@@ -167,7 +167,8 @@ const _GenerateKeysPage = ({
   const handleAddressChange = (e: any) => {
     // Only allow hexadecimal characters and 'x' (for 0x prefix)
     const re = /[^0-9a-fx]/gi;
-    const value = e.target.value.replace(re, '');
+    // Normalize an uppercase "0X" prefix: the checksum helpers throw on it.
+    const value = e.target.value.replace(re, '').replace(/^0X/, '0x');
     setWithdrawalAddress(value);
   };
 

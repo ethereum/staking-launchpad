@@ -300,11 +300,27 @@ const literalText = ast =>
     })
     .join('');
 
-// Fixed terms that must survive translation verbatim when the English has them.
-// (Descriptive entries such as "EIP-#### (any EIP number)" are skipped.)
-const INVARIANT_TERMS = DO_NOT_TRANSLATE.filter(
-  t => !/[(<]|\bsuch as\b/.test(t)
-);
+// Literal terms from DO_NOT_TRANSLATE (descriptive entries such as
+// "EIP-#### (any EIP number)" are prompt-only).
+const LITERAL_TERMS = DO_NOT_TRANSLATE.filter(t => !/[(<]|\bsuch as\b/.test(t));
+
+// A term counts as kept in a locale when its existing translations keep it
+// verbatim at least this often. Terms a locale already translates (such as
+// "Beacon Chain" or "Mainnet" in most locales, or "Ethereum" in zh/ja/ko)
+// follow that locale's existing convention instead, so new strings don't
+// clash with old ones. Terms with no existing translations are kept.
+// Only generic terms are eligible: product, tool, fork and network names, codes
+// and URLs are always kept, since older translations of those are mistakes.
+const KEEP_THRESHOLD = 0.8;
+const CONVENTIONAL_TERMS = [
+  'Ethereum',
+  'ETH',
+  'Launchpad',
+  'Staking Launchpad',
+  'Beacon Chain',
+  'Mainnet',
+];
+const MIN_SAMPLES = 3;
 
 const multiset = list =>
   list.reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map());
@@ -320,7 +336,7 @@ const astToText = ast =>
 const LETTERS = /\p{L}/u;
 
 /** Returns an error string, or null if the translation is acceptable. */
-const validate = (english, translated) => {
+const validate = (english, translated, keptTerms = LITERAL_TERMS) => {
   if (typeof translated !== 'string' || !translated.trim())
     return 'empty translation';
   let ast;
@@ -347,7 +363,7 @@ const validate = (english, translated) => {
     }
   }
 
-  for (const term of INVARIANT_TERMS) {
+  for (const term of keptTerms) {
     if (enText.includes(term) && !trText.includes(term)) {
       return `keep the term "${term}" exactly as written`;
     }
@@ -394,7 +410,9 @@ const writeCompiled = (file, data) => {
 const systemPrompt = (
   lc,
   glossary,
-  examples
+  examples,
+  keptTerms,
+  localTerms
 ) => `You are a professional software localizer translating the user interface of the Ethereum Staking Launchpad (launchpad.ethereum.org), a web app where people deposit ETH to run Ethereum validators. Mistakes can cause users to lose funds, so accuracy matters more than style.
 
 Translate each English UI string into ${LOCALES[lc]} (${lc}).
@@ -406,9 +424,18 @@ Rules:
 } grammar. Placeholders often stand for links or formatted code; the optional "context" field describes them.
 3. If a string contains ICU select or plural syntax such as {x, select, a {...} other {...}}, keep the keyword, the variable name and every option key unchanged; translate only the text inside the option bodies.
 4. Never put an ASCII apostrophe (') directly before "{"; use the typographic apostrophe (’) there instead.
-5. Do not translate these terms; keep them exactly as written: ${DO_NOT_TRANSLATE.join(
-  '; '
-)}.
+5. Do not translate these terms; keep them exactly as written: ${[
+  ...keptTerms,
+  ...DO_NOT_TRANSLATE.filter(t => !LITERAL_TERMS.includes(t)),
+].join('; ')}.${
+  localTerms.length
+    ? ` These terms already have an established ${
+        LOCALES[lc]
+      } form in the existing translations; write them the way the example translations below do: ${localTerms.join(
+        '; '
+      )}.`
+    : ''
+}
 6. Keep the meaning exact. Do not add, remove or soften information, especially warnings about lost funds, irreversibility and security. Keep the tone clear and direct.
 7. Plain text only: no Markdown, no HTML, no added quotation marks around the whole string.
 8. Reuse the terminology of the existing ${
@@ -533,22 +560,59 @@ for (const lc of selectedLocales) {
     const text = id && compiled[id] && astToText(compiled[id]);
     if (text) glossary.push([term, text]);
   }
+  // Split fixed terms into ones this locale keeps verbatim and ones it has
+  // already translated (see KEEP_THRESHOLD).
+  const keptTerms = [];
+  const localTerms = [];
+  for (const term of LITERAL_TERMS) {
+    const re = new RegExp(
+      `(^|[^\\p{L}])${term.replace(
+        /[.*+?^${}()|[\]\\]/g,
+        '\\$&'
+      )}([^\\p{L}]|$)`,
+      'u'
+    );
+    const ids = enIds.filter(k => re.test(en[k].message) && compiled[k]);
+    const kept = ids.filter(k => literalText(compiled[k]).includes(term))
+      .length;
+    if (
+      !CONVENTIONAL_TERMS.includes(term) ||
+      ids.length < MIN_SAMPLES ||
+      kept / ids.length >= KEEP_THRESHOLD
+    ) {
+      keptTerms.push(term);
+    } else {
+      localTerms.push(term);
+    }
+  }
+
   const examples = [];
-  for (const term of EXAMPLE_TERMS) {
+  const exampleIds = new Set();
+  for (const term of [...EXAMPLE_TERMS, ...localTerms]) {
     enIds
-      .filter(k => en[k].message.includes(term) && compiled[k])
+      .filter(
+        k =>
+          en[k].message.includes(term) &&
+          compiled[k] &&
+          astToText(compiled[k]) &&
+          !exampleIds.has(k)
+      )
       .sort(
         (a, b) =>
           en[a].message.length - en[b].message.length || (a < b ? -1 : 1)
       )
       .slice(0, EXAMPLES_PER_TERM)
-      .forEach(k => examples.push([en[k].message, astToText(compiled[k])]));
+      .forEach(k => {
+        exampleIds.add(k);
+        examples.push([en[k].message, astToText(compiled[k])]);
+      });
   }
 
   if (DRY_RUN) {
     const chars = missing.reduce((n, id) => n + en[id].message.length, 0);
     const batches = Math.ceil(missing.length / BATCH_SIZE);
-    const system = systemPrompt(lc, glossary, examples).length;
+    const system = systemPrompt(lc, glossary, examples, keptTerms, localTerms)
+      .length;
     const tokensIn = (chars * 1.6 + batches * system) / 4;
     const tokensOut =
       (chars * 2.2) / 4 + batches * EST_REASONING_TOKENS_PER_BATCH;
@@ -570,7 +634,7 @@ for (const lc of selectedLocales) {
   const notSent = new Set();
   let pending = missing;
   let stopped = false;
-  const system = systemPrompt(lc, glossary, examples);
+  const system = systemPrompt(lc, glossary, examples, keptTerms, localTerms);
 
   for (let attempt = 0; attempt < 2 && pending.length; attempt += 1) {
     const retry = [];
@@ -614,7 +678,7 @@ for (const lc of selectedLocales) {
         console.error(`[${lc}] batch failed: ${redact(e.message)}`);
       }
       for (const id of batch) {
-        const error = validate(en[id].message, result[id]);
+        const error = validate(en[id].message, result[id], keptTerms);
         if (error) {
           failures[id] = error;
           retry.push(id);

@@ -42,7 +42,7 @@ node scripts/translate/translate.mjs --locales de,fr --max-usd 2
 - Finds the IDs in `en.json` that are missing from each `compiled/<locale>.json`.
 - Sends them in batches of 40 to `google/gemini-3.1-pro-preview`. Each batch includes:
   - the message's `description` as context
-  - a do-not-translate list (0x00, EIP numbers, fork names, tool names and so on)
+  - a do-not-translate list (0x00, EIP numbers, fork names, tool names and so on). Generic terms that a locale's existing translations already translate ("Beacon Chain", "Mainnet", "Launchpad", and "Ethereum" in some scripts) follow that locale's existing form instead, so new strings match old ones
   - the locale's existing translations of core terms, plus existing examples of how it writes "Type 0/1/2" (German uses "Typ 1", for example)
   - the form of "you" (formal or informal) for languages that have both, matching the majority of that locale's existing translations
 - Validates every translation:

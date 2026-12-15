@@ -2528,7 +2528,7 @@
     },
     {
       "type": 0,
-      "value": ". Dies geschieht aus Sicherheitsgründen. Die Beendigungs-Warteschlange verhindert, dass große Teile der ETH potenziell für einen Angriff verwendet werden und dann schnell alle auf einmal das Netzwerk verlassen."
+      "value": " können. Dies geschieht aus Sicherheitsgründen. Die Austrittswarteschlange verhindert, dass große Teile der ETH potenziell für einen Angriff verwendet werden und dann schnell alle auf einmal das Netzwerk verlassen."
     }
   ],
   "CT+gEC": [
@@ -4874,7 +4874,7 @@
     },
     {
       "type": 0,
-      "value": ": Geben Sie während der Schlüsselerzeugung eine Abhebungsadresse ein. Aktuelle Versionen lassen Sie diese noch leer lassen, was Typ 0 Einzahlungsdaten erzeugt. Möglicherweise müssen Sie während der Einrichtung „Erweitert“ aktivieren, um das Feld zu sehen."
+      "value": ": Geben Sie während der Schlüsselerzeugung eine Abhebungsadresse ein. Aktuelle Versionen erlauben es noch, das Feld leer zu lassen, wodurch Typ-0-Einzahlungsdaten erzeugt werden. Möglicherweise müssen Sie während der Einrichtung „Erweitert“ aktivieren, um das Feld zu sehen."
     }
   ],
   "QKFeMq": [
@@ -6170,7 +6170,7 @@
   "Zrhg0r": [
     {
       "type": 0,
-      "value": "Indem Sie einem Konto, das noch nicht sein maximales effektives Guthaben erreicht hat, Geld hinzufügen, können Sie das effektive Staking-Guthaben Ihres Validatoren erhöhen, das zur Berechnung von Belohnungen und Strafen verwendet wird. Ihr effektives Guthaben wird aus Ihrem tatsächlichen Guthaben bestimmt und in ganzen Einheiten erhöht/verringert."
+      "value": "Indem Sie einem Konto, das noch nicht sein maximales effektives Guthaben erreicht hat, Geld hinzufügen, können Sie das effektive Staking-Guthaben Ihres Validators erhöhen, das zur Berechnung von Belohnungen und Strafen verwendet wird. Ihr effektives Guthaben wird aus Ihrem tatsächlichen Guthaben bestimmt und in ganzen Einheiten erhöht/verringert."
     }
   ],
   "ZsXdlw": [
@@ -6276,7 +6276,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "speichern Sie Ihre Mnemonik immer sicher"
+      "value": "Ihre Mnemonik immer sicher aufzubewahren"
     }
   ],
   "aozN2h": [
@@ -6558,7 +6558,7 @@
     },
     {
       "type": 0,
-      "value": "-Format abgeleitet wird. Ab v1.3.1 erfordert die CLI eine Abhebungsadresse und kann diese nicht mehr erstellen. Dieses Format ist nicht mit Abhebungen auf der Beacon Chain kompatibel und muss auf Ethereum-Adress-Zugangsdaten aktualisiert werden, um Abhebungen zu ermöglichen. Das Launchpad akzeptiert keine Einzahlungsdaten mit Typ 0 Zugangsdaten mehr, und nach dem Hegotá-Upgrade wird das Netzwerk keine neuen Typ 0 Validatoren mehr erstellen."
+      "value": "-Format abgeleitet wird. Ab v1.3.1 erfordert die CLI eine Abhebungsadresse und kann keine BLS-Zugangsdaten mehr erstellen. Dieses Format ist nicht mit Abhebungen auf der Beacon Chain kompatibel und muss auf Ethereum-Adress-Zugangsdaten aktualisiert werden, um Abhebungen zu ermöglichen. Das Launchpad akzeptiert keine Einzahlungsdaten mit Typ 0 Zugangsdaten mehr, und nach dem Hegotá-Upgrade wird das Netzwerk keine neuen Typ 0 Validatoren mehr erstellen."
     }
   ],
   "cZHvCU": [
@@ -9410,7 +9410,7 @@
     },
     {
       "type": 0,
-      "value": " wird automatisch gestaked, was eine Verarbeitung in der Aktivierungswarteschlange und eine Verzögerung erfordert."
+      "value": " wird automatisch gestaket, was eine Verarbeitung in der Aktivierungswarteschlange und eine Verzögerung erfordert."
     }
   ],
   "sraQ3P": [
@@ -9684,7 +9684,7 @@
     },
     {
       "type": 0,
-      "value": ") Validatoren haben keine Abhebungsadresse, daher können sie hier nicht gefunden werden. Zuerst "
+      "value": ") Validatoren haben keine Abhebungsadresse, daher können sie hier nicht gefunden werden. "
     },
     {
       "type": 1,
@@ -9692,7 +9692,7 @@
     },
     {
       "type": 0,
-      "value": "."
+      "value": ", bevor Sie fortfahren."
     }
   ],
   "uhapiE": [
@@ -9936,7 +9936,7 @@
   "wr4Sn6": [
     {
       "type": 0,
-      "value": "Typ 0 Validatoren haben keine Abhebungsadresse. Sie können keine teilweisen Abhebungen, Konsolidierungen oder von einer Wallet ausgelösten Beendigungen verwenden. Sie können auch keinen Post-Quanten-Schlüssel unter "
+      "value": "Typ 0 Validatoren haben keine Abhebungsadresse. Sie können keine teilweisen Abhebungen, Konsolidierungen oder von einer Wallet ausgelösten Beendigungen verwenden. Sie können auch keinen Post-Quanten-Schlüssel gemäß "
     },
     {
       "type": 1,
@@ -9944,7 +9944,7 @@
     },
     {
       "type": 0,
-      "value": " registrieren, der für das Hegotá-Upgrade geplant ist und nur Typ 2 ("
+      "value": " registrieren. Dieses EIP ist für das Hegotá-Upgrade geplant und akzeptiert nur Typ-2-Validatoren ("
     },
     {
       "type": 1,
@@ -9952,7 +9952,7 @@
     },
     {
       "type": 0,
-      "value": ") Validatoren akzeptiert. Die Konvertierung in Typ 1 und die anschließende Aktualisierung auf Typ 2 wird für maximalen Schutz und Quantenbereitschaft dringend empfohlen."
+      "value": "). Die Konvertierung in Typ 1 und die anschließende Aktualisierung auf Typ 2 wird für maximalen Schutz und Quantenbereitschaft dringend empfohlen."
     }
   ],
   "wtTeex": [
@@ -10026,7 +10026,7 @@
   "xHlFcK": [
     {
       "type": 0,
-      "value": "Wir führen Sie durch die Einrichtung einer Abhebungsadresse für Ihren Validatoren, wenn Sie dessen Schlüssel erzeugen. Eine Abhebungsadresse ist erforderlich: Sie empfängt Ihre Belohnungen und Abhebungen und kann nach der Einrichtung nicht mehr geändert werden."
+      "value": "Wir führen Sie durch die Einrichtung einer Abhebungsadresse für Ihren Validator, wenn Sie dessen Schlüssel erzeugen. Eine Abhebungsadresse ist erforderlich: Sie empfängt Ihre Belohnungen und Abhebungen und kann nach der Einrichtung nicht mehr geändert werden."
     }
   ],
   "xLfsYJ": [

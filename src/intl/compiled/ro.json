@@ -1510,7 +1510,7 @@
   "6NndcB": [
     {
       "type": 0,
-      "value": "ieșire"
+      "value": "părăsească"
     }
   ],
   "6NyPVb": [
@@ -1578,7 +1578,7 @@
     },
     {
       "type": 0,
-      "value": " ca adresă de retragere când aplicația vă solicită una. S-ar putea să fie nevoie să bifați „Avansat” pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera date ale depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
+      "value": " ca adresă de retragere când aplicația vă solicită una. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera date ale depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
     }
   ],
   "6z/+77": [
@@ -4044,7 +4044,7 @@
     },
     {
       "type": 0,
-      "value": ". Ambele tipuri acceptă retrageri complete pentru validatorii închiși—nu este necesar gaz."
+      "value": ". Ambele tipuri acceptă retrageri complete pentru validatorii care au ieșit—nu este necesar gaz."
     }
   ],
   "LmBip5": [
@@ -4834,7 +4834,7 @@
     },
     {
       "type": 0,
-      "value": ": Introduceți o adresă de retragere în timpul generării cheilor. Versiunile actuale vă permit încă să o lăsați necompletată, ceea ce produce date ale depozitului de Tip 0. S-ar putea să fie nevoie să bifați „Avansat” în timpul configurării pentru a vedea câmpul."
+      "value": ": Introduceți o adresă de retragere în timpul generării cheilor. Versiunile actuale vă permit încă să o lăsați necompletată, ceea ce produce date ale depozitului de Tip 0. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) în timpul configurării pentru a vedea câmpul."
     }
   ],
   "QKFeMq": [
@@ -6296,7 +6296,7 @@
   "baGxF9": [
     {
       "type": 0,
-      "value": "Excepție pentru Tip 2: Validatorii care utilizează codurile de autentificare pentru retrageri 0x02 nu intră în curățarea periodică decât dacă (a) dețin mai mult de "
+      "value": "Excepție pentru Tip 2: Validatorii care utilizează acreditările pentru retragere 0x02 nu intră în curățarea periodică decât dacă (a) dețin mai mult de "
     },
     {
       "type": 1,
@@ -6366,7 +6366,7 @@
   "bwl4Q9": [
     {
       "type": 0,
-      "value": "Pectra adaugă EIP-7002. Dacă validatorul dumneavoastră are deja codurile de autentificare pentru retrageri de Tip 1 sau Tip 2, puteți trimite în schimb un apel exitValidator() la nivelul de execuție de la adresa de retragere — nu este necesară nicio cheie BLS sau interacțiune cu clientul validatorului."
+      "value": "Pectra adaugă EIP-7002. Dacă validatorul dumneavoastră are deja acreditările pentru retragere de Tip 1 sau Tip 2, puteți trimite în schimb un apel exitValidator() la nivelul de execuție de la adresa de retragere — nu este necesară nicio cheie BLS sau interacțiune cu clientul validatorului."
     }
   ],
   "bxU6sX": [
@@ -6478,7 +6478,7 @@
   "cUjuEn": [
     {
       "type": 0,
-      "value": "Codurile de autentificare pentru retrageri BLS: Când nu este furnizată nicio adresă de retragere, ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează codurile de autentificare pentru retrageri cu "
+      "value": "Acreditările pentru retragere BLS: Când nu este furnizată nicio adresă de retragere, ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează acreditările pentru retragere cu "
     },
     {
       "type": 1,
@@ -6494,7 +6494,7 @@
     },
     {
       "type": 0,
-      "value": ". Începând cu v1.3.1, CLI necesită o adresă de retragere și nu le mai poate crea. Acest format nu este compatibil cu retragerile din Lanțul Beacon și trebuie actualizat la codurile de autentificare pentru retrageri ale adresei Ethereum pentru a permite retragerile. Launchpad-ul nu mai acceptă datele depozitului cu codurile de autentificare pentru retrageri de Tip 0, iar după actualizarea Hegotá rețeaua nu va mai crea noi validatori de Tip 0."
+      "value": ". Începând cu v1.3.1, CLI necesită o adresă de retragere și nu le mai poate crea. Acest format nu este compatibil cu retragerile din Lanțul Beacon și trebuie actualizat la acreditările pentru retragere ale adresei Ethereum pentru a permite retragerile. Launchpad-ul nu mai acceptă datele depozitului cu acreditările pentru retragere de Tip 0, iar după actualizarea Hegotá rețeaua nu va mai crea noi validatori de Tip 0."
     }
   ],
   "cZHvCU": [
@@ -6778,7 +6778,7 @@
     },
     {
       "type": 0,
-      "value": "), surplusul nu va fi luat în calcul pentru miza dumneavoastră. Surplusul este retras către codurile de autentificare pentru retrageri pe care validatorul le are deja, nu către adresa din acest fișier. Dacă validatorul existent este de Tip 0, surplusul rămâne blocat până când este convertit cu un mesaj BLSToExecutionChange."
+      "value": "), surplusul nu va fi luat în calcul pentru miza dumneavoastră. Surplusul este retras către acreditările pentru retragere pe care validatorul le are deja, nu către adresa din acest fișier. Dacă validatorul existent este de Tip 0, surplusul rămâne blocat până când este convertit cu un mesaj BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -7086,7 +7086,7 @@
   "fw3lvA": [
     {
       "type": 0,
-      "value": "(suportă codurile de autentificare pentru retrageri de Tip 2)"
+      "value": "(suportă acreditările pentru retragere de Tip 2)"
     }
   ],
   "fzrOtJ": [
@@ -7202,7 +7202,7 @@
   "glkIvx": [
     {
       "type": 0,
-      "value": "Este necesară o adresă de retragere. Fără aceasta, Wagyu Key Gen și ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează codurile de autentificare pentru retrageri de Tip 0 (BLS), pe care Launchpad-ul nu le mai acceptă pentru noii validatori."
+      "value": "Este necesară o adresă de retragere. Fără aceasta, Wagyu Key Gen și ethstaker-deposit-cli v1.3.0 și versiunile anterioare generează acreditările pentru retragere de Tip 0 (BLS), pe care Launchpad-ul nu le mai acceptă pentru noii validatori."
     }
   ],
   "gsuLMm": [
@@ -8068,7 +8068,7 @@
   "ld0C6T": [
     {
       "type": 0,
-      "value": "(suportă codurile de autentificare pentru retrageri de Tip 2 și increaseValidatorBalance)"
+      "value": "(suportă acreditările pentru retragere de Tip 2 și increaseValidatorBalance)"
     }
   ],
   "lfHCV+": [
@@ -9090,7 +9090,7 @@
   "ro67qt": [
     {
       "type": 0,
-      "value": "Introduceți o adresă de retragere atunci când aplicația o solicită. S-ar putea să fie nevoie să bifați „Avansat” pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera datele depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
+      "value": "Introduceți o adresă de retragere atunci când aplicația o solicită. S-ar putea să fie nevoie să bifați „Advanced” („Avansat”) pentru a vedea câmpul. Nu îl lăsați necompletat: Wagyu Key Gen ar genera datele depozitului de Tip 0, pe care Launchpad-ul nu le acceptă."
     }
   ],
   "rswUPu": [
@@ -9210,7 +9210,7 @@
     },
     {
       "type": 0,
-      "value": " codurile de autentificare pentru retrageri de Tip 0 ("
+      "value": " acreditările pentru retragere de Tip 0 ("
     },
     {
       "type": 1,
@@ -9230,7 +9230,7 @@
   "sctRmf": [
     {
       "type": 0,
-      "value": "Soldul efectiv maxim (max EB) pentru orice cont cu codurile de autentificare pentru retrageri de Tip 0 (BLS) sau Tip 1 (retrageri periodice) este de "
+      "value": "Soldul efectiv maxim (max EB) pentru orice cont cu acreditările pentru retragere de Tip 0 (BLS) sau Tip 1 (retrageri periodice) este de "
     },
     {
       "type": 1,
@@ -9624,7 +9624,7 @@
   "uu2qJp": [
     {
       "type": 0,
-      "value": "Codurile de autentificare pentru execuție: Dacă doriți să retrageți la adresa portofelului dumneavoastră de execuție, puteți seta o „adresă de retragere eth1” utilizând "
+      "value": "Acreditările de execuție: Dacă doriți să retrageți la adresa portofelului dumneavoastră de execuție, puteți seta o „adresă de retragere eth1” utilizând "
     },
     {
       "type": 1,
@@ -9818,7 +9818,7 @@
   "wlo2bs": [
     {
       "type": 0,
-      "value": "Aceste depuneri nu includ o adresă de retragere și nu pot fi utilizate. Întoarceți-vă și încarcați datele depozitului generate cu o adresă de retragere."
+      "value": "Aceste depuneri nu includ o adresă de retragere și nu pot fi utilizate. Întoarceți-vă și încărcați datele depozitului generate cu o adresă de retragere."
     }
   ],
   "wm04oC": [
@@ -9952,7 +9952,7 @@
     },
     {
       "type": 0,
-      "value": " semnat cu cheile mele de retragere BLS pentru a-mi actualiza codurile de autentificare pentru retrageri."
+      "value": " semnat cu cheile mele de retragere BLS pentru a-mi actualiza acreditările pentru retragere."
     }
   ],
   "xMOzv2": [
@@ -10044,7 +10044,7 @@
     },
     {
       "type": 0,
-      "value": " este un câmp de 32 de byți asociat cu fiecare validator, setat inițial în timpul depunerii, pentru verificarea destinației retragerilor valide. Există trei tipuri de coduri de autentificare pentru retrageri: codurile de autentificare pentru retrageri BLS (Tip 0, sau "
+      "value": " este un câmp de 32 de byți asociat cu fiecare validator, setat inițial în timpul depunerii, pentru verificarea destinației retragerilor valide. Există trei tipuri de acreditări pentru retragere: acreditările pentru retragere BLS (Tip 0, sau "
     },
     {
       "type": 1,
@@ -10052,7 +10052,7 @@
     },
     {
       "type": 0,
-      "value": "), codurile de autentificare pentru execuție (adresa Ethereum) (Tip 1, sau "
+      "value": "), acreditările de execuție (adresa Ethereum) (Tip 1, sau "
     },
     {
       "type": 1,
@@ -10060,7 +10060,7 @@
     },
     {
       "type": 0,
-      "value": ") și codurile de autentificare pentru retrageri combinate (Tip 2, sau "
+      "value": ") și acreditările pentru retragere combinate (Tip 2, sau "
     },
     {
       "type": 1,

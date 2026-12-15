@@ -5660,7 +5660,7 @@
   "Wl6KJm": [
     {
       "type": 0,
-      "value": "Grandine est un client de couche de consensus Ethereum haute performance conçu en Rust, avec un fort accent sur la vitesse et la sécurité. Son architecture orientée vers les performances le rend bien adapté à un large éventail d'utilisateurs — des grands opérateurs institutionnels aux participants individuels à domicile exécutant sur des machines aux ressources limitées."
+      "value": "Grandine est un client de couche de consensus Ethereum haute performance conçu en Rust, avec un fort accent sur la vitesse et la sécurité. Son architecture orientée vers les performances le rend bien adapté à un large éventail d'utilisateurs — des grands opérateurs institutionnels aux participants individuels qui font tourner leur nœud à domicile sur des machines aux ressources limitées."
     }
   ],
   "Wl6cI3": [
@@ -6212,7 +6212,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "conservez toujours votre mnémonique en lieu sûr"
+      "value": "toujours conserver votre mnémonique en lieu sûr"
     }
   ],
   "aozN2h": [
@@ -6490,7 +6490,7 @@
     },
     {
       "type": 0,
-      "value": ". À partir de la v1.3.1, le CLI nécessite une adresse de retrait et ne peut plus les créer. Ce format n'est pas compatible avec les retraits de la Beacon Chain et doit être mis à jour vers des identifiants d'adresse Ethereum pour activer les retraits. La plateforme de lancement n'accepte plus les données de dépôt avec des identifiants de type 0, et après la mise à niveau Hegotá, le réseau ne créera plus de nouveaux validateurs de type 0."
+      "value": ". À partir de la v1.3.1, le CLI nécessite une adresse de retrait et ne peut plus les créer. Ce format n'est pas compatible avec les retraits de la chaîne phare et doit être mis à jour vers des identifiants d'adresse Ethereum pour activer les retraits. La plateforme de lancement n'accepte plus les données de dépôt avec des identifiants de type 0, et après la mise à niveau Hegotá, le réseau ne créera plus de nouveaux validateurs de type 0."
     }
   ],
   "cZHvCU": [
@@ -8448,7 +8448,7 @@
   "o3L/x6": [
     {
       "type": 0,
-      "value": "Nouveauté dans Pectra : l'adresse de retrait peut appeler partialWithdraw(amount) pour retirer un montant personnalisé d'un validateur de type 2 sans le quitter."
+      "value": "Nouveauté de Pectra : l'adresse de retrait peut appeler partialWithdraw(amount) pour retirer un montant personnalisé d'un validateur de type 2 sans que celui-ci ne sorte du réseau."
     }
   ],
   "o9QvTP": [

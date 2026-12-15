@@ -120,7 +120,7 @@
     },
     {
       "type": 0,
-      "value": "). A meglévő 0. típusú validátorok továbbra is működnek, de a maximális védelem és a kvantumkészenlét érdekében erősen javasolt az 1. típusra való átalakítás, majd a 2. típusra való frissítés. Egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok nyugdíjazására vonatkozó javaslat ("
+      "value": "). A meglévő 0. típusú validátorok továbbra is működnek, de a maximális védelem és a kvantumkészenlét érdekében erősen javasolt az 1. típusra való átalakítás, majd a 2. típusra való frissítés. Egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok kivezetésére vonatkozó javaslat ("
     },
     {
       "type": 1,
@@ -1150,7 +1150,7 @@
     },
     {
       "type": 0,
-      "value": " a letéti okoszerződésben marad visszatérítés nélkül. Ez magában foglalja a frissítés előtt elhelyezett letéteket is, amelyek az aktiváláskor még a letéti sorban várakoznak. Az Indítópult már elutasítja a 0. típusú hitelesítő adatokkal rendelkező letéti adatokat. Ha kivételi cím nélkül generált letéti adatokkal rendelkezik, például egy régebbi eszközverzió miatt, ne használja azokat: hozzon létre új letéti adatokat egy kivételi címmel."
+      "value": " a letéti okosszerződésben marad visszatérítés nélkül. Ez magában foglalja a frissítés előtt elhelyezett letéteket is, amelyek az aktiváláskor még a letéti sorban várakoznak. Az Indítópult már elutasítja a 0. típusú hitelesítő adatokkal rendelkező letéti adatokat. Ha kivételi cím nélkül generált letéti adatokkal rendelkezik, például egy régebbi eszközverzióval létrehozottakkal, ne használja azokat: hozzon létre új letéti adatokat egy kivételi címmel."
     }
   ],
   "3a5wL8": [
@@ -1556,7 +1556,7 @@
   "6g+zCA": [
     {
       "type": 0,
-      "value": "Besu a Hoodi hálózaton dokumentáció"
+      "value": "Besu dokumentáció a Hoodi hálózathoz"
     }
   ],
   "6glcFX": [
@@ -2528,7 +2528,7 @@
     },
     {
       "type": 0,
-      "value": " is, amely korlátozza, hogy a validátorok milyen gyorsan tudják "
+      "value": " is, amely korlátozza, hogy a validátorok milyen gyorsan "
     },
     {
       "type": 1,
@@ -2536,7 +2536,7 @@
     },
     {
       "type": 0,
-      "value": " a hálózatot. Ennek biztonsági okai vannak. A kilépési sor megakadályozza, hogy az ETH nagy részét potenciálisan egy támadásban használják fel, majd egyszerre gyorsan kilépjenek a hálózatból."
+      "value": " a hálózatot. Ennek biztonsági okai vannak. A kilépési sor megakadályozza, hogy az ETH nagy részét potenciálisan egy támadásban használják fel, majd egyszerre, gyorsan kivonják a hálózatból."
     }
   ],
   "CT+gEC": [
@@ -3284,7 +3284,7 @@
     },
     {
       "type": 0,
-      "value": ") validátorokat fogadja el, és egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok nyugdíjazására vonatkozó javaslat ("
+      "value": ") validátorokat fogadja el, és egy jövőbeli frissítés során a fennmaradó 0. típusú validátorok kivezetésére vonatkozó javaslat ("
     },
     {
       "type": 1,
@@ -3872,7 +3872,7 @@
   "KTRG4o": [
     {
       "type": 0,
-      "value": "EIP-7002 - EL-által indított kilépések és részleges kivételek"
+      "value": "EIP-7002 - EL által indított kilépések és részleges kivételek"
     }
   ],
   "KUz3Pf": [
@@ -4064,7 +4064,7 @@
     },
     {
       "type": 0,
-      "value": " feletti jutalmak automatikusan kivételre kerülnek a végrehajtási rétegbe. A Pectra által bevezetett 2. típusú (0x02) validátorok automatikusan összetett jutalmakat biztosítanak legfeljebb "
+      "value": " feletti jutalmak automatikusan kivételre kerülnek a végrehajtási rétegbe. A Pectra által bevezetett 2. típusú (0x02) validátoroknál a jutalmak automatikusan hozzáadódnak a letéthez (összetett kamatozás) legfeljebb "
     },
     {
       "type": 1,
@@ -6134,7 +6134,7 @@
   "ZM0a7A": [
     {
       "type": 0,
-      "value": "Geth a Hoodi hálózaton dokumentáció"
+      "value": "Geth dokumentáció a Hoodi hálózathoz"
     }
   ],
   "ZOU+p7": [
@@ -6846,7 +6846,7 @@
     },
     {
       "type": 0,
-      "value": "), a többlet nem számít bele a letétjébe. A többletet a validátor meglévő kivételi hitelesítő adataira vonják ki, nem pedig az ebben a fájlban szereplő címre. Ha a meglévő validátor 0. típusú, a többlet zárolva marad, amíg át nem alakítják egy BLSToExecutionChange üzenettel."
+      "value": "), a többlet nem számít bele a letétjébe. A többlet a validátor meglévő kivételi hitelesítő adataiban szereplő címre kerül kifizetésre, nem pedig az ebben a fájlban szereplő címre. Ha a meglévő validátor 0. típusú, a többlet zárolva marad, amíg át nem alakítják egy BLSToExecutionChange üzenettel."
     }
   ],
   "dprf8W": [
@@ -7242,7 +7242,7 @@
   "ge+D0/": [
     {
       "type": 0,
-      "value": "A fennmaradó 0. típusú validátorok egy jövőbeli frissítésben ("
+      "value": "A fennmaradó 0. típusú validátorok egy jövőbeli frissítésben történő kivezetésére vonatkozó javaslat ("
     },
     {
       "type": 1,
@@ -7250,7 +7250,7 @@
     },
     {
       "type": 0,
-      "value": ") történő kivezetésére vonatkozó javaslat megvitatás alatt áll. Még nem erősítették meg."
+      "value": ") megvitatás alatt áll. Még nem erősítették meg."
     }
   ],
   "gfLdAQ": [
@@ -7648,7 +7648,7 @@
   "jNoyrQ": [
     {
       "type": 0,
-      "value": "Használja a "
+      "value": "Használja a(z) "
     },
     {
       "type": 1,
@@ -7656,7 +7656,7 @@
     },
     {
       "type": 0,
-      "value": " parancsot a Hoodi tesztelő hálózat szinkronizálásához."
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
     }
   ],
   "jVlgXS": [
@@ -8216,7 +8216,7 @@
   "ltZIgm": [
     {
       "type": 0,
-      "value": "Használja a "
+      "value": "Használja a(z) "
     },
     {
       "type": 1,
@@ -8224,7 +8224,7 @@
     },
     {
       "type": 0,
-      "value": " parancsot a Hoodi tesztelő hálózat szinkronizálásához."
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
     }
   ],
   "mAZHi2": [
@@ -8536,7 +8536,7 @@
   "o3L/x6": [
     {
       "type": 0,
-      "value": "Újdonság a Pectra-ban: A kivételi cím meghívhatja a partialWithdraw(amount) parancsot, hogy egyedi összeget hívjon le egy 2-es típusú validátorból anélkül, hogy kilépne."
+      "value": "Újdonság a Pectrában: A kivételi cím meghívhatja a partialWithdraw(amount) függvényt, hogy egyedi összeget vegyen ki egy 2. típusú validátorból anélkül, hogy a validátor kilépne."
     }
   ],
   "o9QvTP": [
@@ -8796,7 +8796,7 @@
   "pqADsT": [
     {
       "type": 0,
-      "value": "A 2. típusú validátorok (0x02) esetében az egyenleg "
+      "value": "A 2. típusú validátorok (0x02) esetében az egyenleg legfeljebb "
     },
     {
       "type": 1,
@@ -8812,7 +8812,7 @@
     },
     {
       "type": 0,
-      "value": " értékig összetett. A "
+      "value": " értékig automatikusan növekszik (összetett kamatozás). A "
     },
     {
       "type": 1,
@@ -9322,7 +9322,7 @@
   "sctRmf": [
     {
       "type": 0,
-      "value": "A 0. típusú (BLS) vagy 1. típusú (rendszeres kivétek) kivételi hitelesítő adatokkal rendelkező fiókok maximális EB-je "
+      "value": "A 0. típusú (BLS) vagy 1. típusú (rendszeres kivételek) kivételi hitelesítő adatokkal rendelkező fiókok maximális EB-je "
     },
     {
       "type": 1,
@@ -9684,7 +9684,7 @@
     },
     {
       "type": 0,
-      "value": ") validátoroknak nincs kivételi címük, így itt nem találhatók meg. Először "
+      "value": ") validátoroknak nincs kivételi címük, így itt nem találhatók meg. Először: "
     },
     {
       "type": 1,
@@ -9922,7 +9922,7 @@
   "wpiqvH": [
     {
       "type": 0,
-      "value": "Használja a "
+      "value": "Használja a(z) "
     },
     {
       "type": 1,
@@ -9930,13 +9930,13 @@
     },
     {
       "type": 0,
-      "value": " parancsot a Hoodi tesztelő hálózat szinkronizálásához."
+      "value": " parancsot a Hoodi teszthálózat szinkronizálásához."
     }
   ],
   "wr4Sn6": [
     {
       "type": 0,
-      "value": "A 0. típusú validátoroknak nincs kivételi címük. Nem használhatnak részleges kivételeket, konszolidációt vagy tárcából indított kilépéseket. Nem regisztrálhatnak posztkvantum kulcsot sem a "
+      "value": "A 0. típusú validátoroknak nincs kivételi címük. Nem használhatnak részleges kivételeket, konszolidációt vagy tárcából indított kilépéseket. Nem regisztrálhatnak kvantum utáni kulcsot sem a(z) "
     },
     {
       "type": 1,
@@ -9944,7 +9944,7 @@
     },
     {
       "type": 0,
-      "value": " alatt, amelyet a Hegotá frissítésre terveznek, és amely csak 2. típusú ("
+      "value": " alapján, amelyet a Hegotá frissítésre terveznek, és amely csak 2. típusú ("
     },
     {
       "type": 1,
@@ -9952,7 +9952,7 @@
     },
     {
       "type": 0,
-      "value": ") validátorokat fogad el. Az 1. típusra való átalakítás, majd a 2. típusra való frissítés erősen ajánlott a maximális védelem és a kvantumkészség érdekében."
+      "value": ") validátorokat fogad el. Az 1. típusra való átalakítás, majd a 2. típusra való frissítés erősen ajánlott a maximális védelem és a kvantumkészenlét érdekében."
     }
   ],
   "wtTeex": [
@@ -10034,7 +10034,7 @@
   "xHlFcK": [
     {
       "type": 0,
-      "value": "Végigvezetjük önt a validátora kivételi címének beállításán a kulcsok generálásakor. A kivételi cím megadása kötelező: ez fogadja a jutalmakat és a kivételeket, és a beállítás után nem módosítható."
+      "value": "Végigvezetjük Önt a validátora kivételi címének beállításán a kulcsok generálásakor. A kivételi cím megadása kötelező: ez fogadja a jutalmakat és a kivételeket, és a beállítás után nem módosítható."
     }
   ],
   "xLfsYJ": [

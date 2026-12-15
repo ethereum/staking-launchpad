@@ -2520,7 +2520,7 @@
     },
     {
       "type": 0,
-      "value": " síť. Je to z bezpečnostních důvodů. Fronta pro ukončení zabraňuje tomu, aby velké části ETH mohly být potenciálně použity při útoku a poté rychle opustily síť všechny najednou."
+      "value": " ze sítě. Je to z bezpečnostních důvodů. Fronta pro odchod zabraňuje tomu, aby velké části ETH mohly být potenciálně použity při útoku a poté rychle opustily síť všechny najednou."
     }
   ],
   "CT+gEC": [
@@ -6244,7 +6244,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "vždy bezpečně uložte svou mnemotechnickou pomůcku"
+      "value": "vždy bezpečně uchovávat svou mnemotechnickou pomůcku"
     }
   ],
   "aozN2h": [
@@ -6806,7 +6806,7 @@
     },
     {
       "type": 0,
-      "value": "), částka navíc se nezapočítá do vašeho uzamčení. Částka navíc je vybrána na přihlašovací údaje k výběru, které validátor již má, nikoli na adresu v tomto souboru. Pokud je stávající validátor typ 0, částka navíc zůstane uzamčena, dokud nebude převedena pomocí zprávy BLSToExecutionChange."
+      "value": "), částka navíc se nezapočítá do vašeho uzamčení. Částka navíc je vybrána na přihlašovací údaje k výběru, které validátor již má, nikoli na adresu v tomto souboru. Pokud je stávající validátor typu 0, částka navíc zůstane uzamčena, dokud nebude validátor převeden pomocí zprávy BLSToExecutionChange."
     }
   ],
   "dprf8W": [
@@ -9114,7 +9114,7 @@
   "ro67qt": [
     {
       "type": 0,
-      "value": "Zadejte adresu pro výběr, když o ni aplikace požádá. Možná budete muset zaškrtnout „Pokročilé“, abyste pole viděli. Nenechávejte jej prázdné: Wagyu Key Gen by vygeneroval data o vkladu typu 0, která Launchpad nepřijímá."
+      "value": "Zadejte adresu pro výběr, když o ni aplikace požádá. Možná budete muset zaškrtnout „Advanced“, abyste pole viděli. Nenechávejte jej prázdné: Wagyu Key Gen by vygeneroval data o vkladu typu 0, která Launchpad nepřijímá."
     }
   ],
   "rswUPu": [
@@ -9205,6 +9205,17 @@
     {
       "offset": 0,
       "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validátory používají"
+            }
+          ]
+        },
         "one": {
           "value": [
             {
@@ -9880,7 +9891,7 @@
     },
     {
       "type": 0,
-      "value": ", plánovaného pro upgrade Hegotá, který přijímá pouze validátory typu 2 ("
+      "value": ", který je plánován pro upgrade Hegotá a přijímá pouze validátory typu 2 ("
     },
     {
       "type": 1,

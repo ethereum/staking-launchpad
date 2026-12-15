@@ -666,7 +666,7 @@
   "1HZQlC": [
     {
       "type": 0,
-      "value": "Ini juga disebut sebagai “penarikan sebagian” atau “pembayaran hadiah” karena saldo yang tersisa tetap terkunci dan ditaruhkan ("
+      "value": "Ini juga disebut sebagai “penarikan sebagian” atau “pembayaran imbalan” karena saldo yang tersisa tetap terkunci dan ditaruhkan ("
     },
     {
       "type": 1,
@@ -1510,7 +1510,7 @@
   "6NndcB": [
     {
       "type": 0,
-      "value": "tinggalkan"
+      "value": "meninggalkan"
     }
   ],
   "6NyPVb": [
@@ -4382,7 +4382,7 @@
     },
     {
       "type": 0,
-      "value": " mencampur jenis kredensial penarikan. Unggah file di mana setiap validator menggunakan jenis yang sama, seperti yang dibuat oleh satu kali jalannya alat deposit."
+      "value": " mencampur jenis kredensial penarikan. Unggah file di mana setiap validator menggunakan jenis yang sama, seperti yang dihasilkan dari satu kali menjalankan alat deposit."
     }
   ],
   "NatYUJ": [
@@ -5664,7 +5664,7 @@
   "Wl6KJm": [
     {
       "type": 0,
-      "value": "Grandine adalah klien lapisan konsensus Ethereum berkinerja tinggi yang dibangun di Rust, dirancang dengan fokus kuat pada kecepatan dan keamanan. Arsitektur berorientasi kinerjanya membuatnya sangat cocok untuk berbagai pengguna—dari operator institusional besar hingga penaruh rumahan individu yang berjalan pada mesin dengan sumber daya terbatas."
+      "value": "Grandine adalah klien lapisan konsensus Ethereum berkinerja tinggi yang dibangun di Rust, dirancang dengan fokus kuat pada kecepatan dan keamanan. Arsitektur berorientasi kinerjanya membuatnya sangat cocok untuk berbagai pengguna—dari operator institusional besar hingga penaruh rumahan individu yang menjalankan node pada mesin dengan sumber daya terbatas."
     }
   ],
   "Wl6cI3": [
@@ -6216,7 +6216,7 @@
   "ai7NFR": [
     {
       "type": 0,
-      "value": "selalu simpan mnemonic Anda dengan aman"
+      "value": "selalu menyimpan mnemonic Anda dengan aman"
     }
   ],
   "aozN2h": [
@@ -6490,7 +6490,7 @@
     },
     {
       "type": 0,
-      "value": ". Mulai dari v1.3.1, CLI memerlukan alamat penarikan dan tidak dapat lagi membuat ini. Format ini tidak kompatibel dengan penarikan Beacon Chain dan harus diperbarui ke kredensial alamat Ethereum untuk mengaktifkan penarikan. Launchpad tidak lagi menerima data deposit dengan kredensial Jenis 0, dan setelah peningkatan Hegotá, jaringan tidak akan lagi membuat validator Jenis 0 yang baru."
+      "value": ". Mulai dari v1.3.1, CLI memerlukan alamat penarikan dan tidak dapat lagi membuat ini. Format ini tidak kompatibel dengan penarikan Rantai Suar dan harus diperbarui ke kredensial alamat Ethereum untuk mengaktifkan penarikan. Launchpad tidak lagi menerima data deposit dengan kredensial Jenis 0, dan setelah peningkatan Hegotá, jaringan tidak akan lagi membuat validator Jenis 0 yang baru."
     }
   ],
   "cZHvCU": [
@@ -7166,7 +7166,7 @@
   "ge+D0/": [
     {
       "type": 0,
-      "value": "Sebuah proposal untuk memensiunkan validator Jenis 0 yang tersisa dalam peningkatan di masa mendatang ("
+      "value": "Sebuah proposal untuk menghentikan validator Jenis 0 yang tersisa dalam peningkatan di masa mendatang ("
     },
     {
       "type": 1,
@@ -8804,7 +8804,7 @@
   "q+m2J+": [
     {
       "type": 0,
-      "value": "Anda memiliki opsi untuk menambahkan dana ke akun validator Anda, selama saldo Anda belum mencapai saldo efektif maksimumnya (\"EB maks\", jumlah yang mampu berkontribusi pada penaruhan Anda). Anda juga dapat menggunakan ini untuk isi ulang jika akun validator Anda mendekati saldo pengeluaran sebesar "
+      "value": "Anda memiliki opsi untuk menambahkan dana ke akun validator Anda, selama saldo Anda belum mencapai saldo efektif maksimumnya (\"EB maks\", jumlah yang mampu berkontribusi pada penaruhan Anda). Anda juga dapat menggunakan ini untuk isi ulang jika akun validator Anda mendekati saldo batas pengusiran sebesar "
     },
     {
       "type": 1,
@@ -9082,7 +9082,7 @@
   "ro67qt": [
     {
       "type": 0,
-      "value": "Masukkan alamat penarikan saat aplikasi memintanya. Anda mungkin perlu mencentang \"Lanjutan\" untuk melihat bidang tersebut. Jangan biarkan kosong: Wagyu Key Gen akan membuat data deposit Jenis 0, yang tidak diterima oleh Launchpad."
+      "value": "Masukkan alamat penarikan saat aplikasi memintanya. Anda mungkin perlu mencentang “Advanced” untuk melihat bidang tersebut. Jangan biarkan kosong: Wagyu Key Gen akan membuat data deposit Jenis 0, yang tidak diterima oleh Launchpad."
     }
   ],
   "rswUPu": [

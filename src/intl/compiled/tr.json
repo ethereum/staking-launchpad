@@ -1146,7 +1146,7 @@
     },
     {
       "type": 0,
-      "value": " iade edilmeksizin para yatırma sözleşmesinde kalır. Buna, yükseltmeden önce yapılan ve etkinleştiğinde hala para yatırma kuyruğunda bekleyen para yatırma işlemleri de dahildir. Launchpad, Tip 0 kimlik bilgilerine sahip para yatırma verilerini zaten reddetmektedir. Örneğin daha eski bir araç sürümü tarafından bir para çekme adresi olmadan oluşturulmuş para yatırma verileriniz varsa, bunu kullanmayın: bir para çekme adresiyle yeni para yatırma verileri oluşturun."
+      "value": " iade edilmeksizin para yatırma sözleşmesinde kalır. Buna, yükseltmeden önce yapılan ve yükseltme etkinleştiğinde hâlâ para yatırma kuyruğunda bekleyen para yatırma işlemleri de dahildir. Launchpad, Tip 0 kimlik bilgilerine sahip para yatırma verilerini zaten reddetmektedir. Örneğin daha eski bir araç sürümü tarafından bir para çekme adresi olmadan oluşturulmuş para yatırma verileriniz varsa, bunu kullanmayın: bir para çekme adresiyle yeni para yatırma verileri oluşturun."
     }
   ],
   "3a5wL8": [
@@ -1518,7 +1518,7 @@
   "6NndcB": [
     {
       "type": 0,
-      "value": "ayrıl"
+      "value": "ayrılabileceğini"
     }
   ],
   "6NyPVb": [
@@ -1998,7 +1998,7 @@
     },
     {
       "type": 0,
-      "value": " kalıcı olarak kaybedilir, bu nedenle Launchpad bu dosyaları kabul etmez. "
+      "value": " kalıcı olarak kaybedilir, bu nedenle Launchpad bu dosyaları kabul etmez. Unutmayın: "
     },
     {
       "type": 1,
@@ -2006,7 +2006,7 @@
     },
     {
       "type": 0,
-      "value": " unutmayın."
+      "value": "."
     }
   ],
   "9DZdsc": [
@@ -2512,7 +2512,7 @@
     },
     {
       "type": 0,
-      "value": " de vardır. Bu güvenlik nedeniyledir. Çıkış kuyruğu, ETH'nin büyük bir kısmının potansiyel olarak bir saldırıda kullanılmasını ve ardından ağdan hep birlikte hızlıca çıkmasını önler."
+      "value": " da vardır. Bu güvenlik nedeniyledir. Çıkış kuyruğu, ETH'nin büyük bir kısmının potansiyel olarak bir saldırıda kullanılmasını ve ardından ağdan hep birlikte hızlıca çıkmasını önler."
     }
   ],
   "CT+gEC": [
@@ -3228,7 +3228,7 @@
   "H2UWXn": [
     {
       "type": 0,
-      "value": "Mevcut Tip 0 doğrulayıcılar çalışmaya devam eder ve onlara yapılan yükseltmeler hala işlenir. Maksimum koruma ve kuantum hazırlığı için bir "
+      "value": "Mevcut Tip 0 doğrulayıcılar çalışmaya devam eder ve bunlara yapılan bakiye yüklemeleri hâlâ işlenir. Maksimum koruma ve kuantum hazırlığı için bir "
     },
     {
       "type": 1,
@@ -6762,7 +6762,7 @@
     },
     {
       "type": 0,
-      "value": " Aynı anahtar dosyası açık anahtarına sahip mükerrer para yatırma işlemleri, çifte para yatırma olarak kabul edilecektir. Bu bakiye, hesaplarınızın maksimum etkin bakiyesini ("
+      "value": " Aynı anahtar dosyası açık anahtarına sahip mükerrer para yatırma işlemleri, çifte para yatırma olarak kabul edilecektir. Bu bakiye, hesabınızın maksimum etkin bakiyesini ("
     },
     {
       "type": 1,
@@ -7076,7 +7076,7 @@
   "fuNXYN": [
     {
       "type": 0,
-      "value": "yükseltmeleri / manuel kısmi para çekme işlemlerini destekler"
+      "value": "bakiye yüklemelerini / manuel kısmi para çekme işlemlerini destekler"
     }
   ],
   "fw3lvA": [
@@ -7106,7 +7106,7 @@
   "g5GkLr": [
     {
       "type": 0,
-      "value": "Komutu görmek için yukarıya geçerli bir para çekme adresi girin. Biri olmadan, ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in kabul etmediği Tip 0 para yatırma verileri oluşturur."
+      "value": "Komutu görmek için yukarıya geçerli bir para çekme adresi girin. Adres olmadan, ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in kabul etmediği Tip 0 para yatırma verileri oluşturur."
     }
   ],
   "g8+DBf": [
@@ -7198,7 +7198,7 @@
   "glkIvx": [
     {
       "type": 0,
-      "value": "Bir para çekme adresi gereklidir. Biri olmadan, Wagyu Key Gen ve ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in artık yeni doğrulayıcılar için kabul etmediği Tip 0 (BLS) para çekme kimlik bilgileri oluşturur."
+      "value": "Bir para çekme adresi gereklidir. Adres olmadan, Wagyu Key Gen ve ethstaker-deposit-cli v1.3.0 ve önceki sürümleri, Launchpad'in artık yeni doğrulayıcılar için kabul etmediği Tip 0 (BLS) para çekme kimlik bilgileri oluşturur."
     }
   ],
   "gsuLMm": [
@@ -7924,7 +7924,7 @@
   "l4sDVJ": [
     {
       "type": 0,
-      "value": "sıradan çık"
+      "value": "çıkış kuyruğu"
     }
   ],
   "l5XCJW": [
@@ -8708,7 +8708,7 @@
     },
     {
       "type": 0,
-      "value": "'e kadar birleşir. "
+      "value": " değerine kadar birleşir. "
     },
     {
       "type": 1,
@@ -8724,7 +8724,7 @@
     },
     {
       "type": 0,
-      "value": "'i aşarsa otomatik olarak gerçekleşir."
+      "value": " değerini aşarsa otomatik olarak gerçekleşir."
     }
   ],
   "pqC+qt": [
@@ -8812,7 +8812,7 @@
     },
     {
       "type": 0,
-      "value": " çıkarma bakiyesine yakınsa, bunu yükseltmek için de kullanabilirsiniz."
+      "value": " çıkarma bakiyesine yakınsa, bunu bakiye yüklemesi yapmak için de kullanabilirsiniz."
     }
   ],
   "q0thwm": [
@@ -9238,7 +9238,7 @@
     },
     {
       "type": 0,
-      "value": "'dir. Bu hesaplar "
+      "value": " olarak belirlenmiştir. Bu hesaplar "
     },
     {
       "type": 1,
@@ -9254,7 +9254,7 @@
     },
     {
       "type": 0,
-      "value": " artırılmış maksimum EB'yi desteklemek için Tip 2 birleştirme hesabına yükseltilebilir."
+      "value": " değerine artırılmış maksimum EB'yi desteklemek için Tip 2 birleştirme hesabına yükseltilebilir."
     }
   ],
   "sgn0wo": [
@@ -9828,7 +9828,7 @@
   "wr4Sn6": [
     {
       "type": 0,
-      "value": "Tip 0 doğrulayıcıların para çekme adresi yoktur. Kısmi para çekme işlemlerini, birleştirmeyi veya bir cüzdandan tetiklenen çıkışları kullanamazlar. Ayrıca, yalnızca Tip 2 ("
+      "value": "Tip 0 doğrulayıcıların para çekme adresi yoktur. Kısmi para çekme işlemlerini, konsolidasyonu veya bir cüzdandan tetiklenen çıkışları kullanamazlar. Ayrıca, yalnızca Tip 2 ("
     },
     {
       "type": 1,
@@ -10114,7 +10114,7 @@
     },
     {
       "type": 0,
-      "value": "'e kadar)"
+      "value": " değerine kadar)"
     }
   ],
   "xrCRnH": [

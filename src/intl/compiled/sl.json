@@ -120,7 +120,7 @@
     },
     {
       "type": 0,
-      "value": "). Obstoječi validatorji tipa 0 bodo še naprej delovali, vendar toplo priporočamo pretvorbo v tip 1 in nato nadgradnjo v tip 2 za maksimalno zaščito in kvantno pripravljenost. Predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+      "value": "). Obstoječi validatorji tipa 0 bodo še naprej delovali, vendar toplo priporočamo pretvorbo v tip 1 in nato nadgradnjo v tip 2 za maksimalno zaščito in kvantno pripravljenost. Predlog za ukinitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
     },
     {
       "type": 1,
@@ -1150,7 +1150,7 @@
     },
     {
       "type": 0,
-      "value": " ostane v pogodbi za polog brez vračila. To vključuje pologe, opravljene pred nadgradnjo, ki ob njeni aktivaciji še vedno čakajo v čakalni vrsti za polog. Launchpad že zavrača podatke o pogodbi s poverilnicami tipa 0. Če imate podatke o pogodbi, ustvarjene brez naslova za dvig, na primer s starejšo različico orodja, jih ne uporabite: ustvarite nove podatke o pogodbi z naslovom za dvig."
+      "value": " ostane v pogodbi za polog brez vračila. To vključuje pologe, opravljene pred nadgradnjo, ki ob njeni aktivaciji še vedno čakajo v čakalni vrsti za polog. Launchpad že zavrača podatke o pologu s poverilnicami tipa 0. Če imate podatke o pologu, ustvarjene brez naslova za dvig, na primer s starejšo različico orodja, jih ne uporabite: ustvarite nove podatke o pologu z naslovom za dvig."
     }
   ],
   "3a5wL8": [
@@ -1526,7 +1526,7 @@
   "6NndcB": [
     {
       "type": 0,
-      "value": "zapri"
+      "value": "zapustijo"
     }
   ],
   "6NyPVb": [
@@ -1594,7 +1594,7 @@
     },
     {
       "type": 0,
-      "value": " kot naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali označiti »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pogodbi tipa 0, ki jih Launchpad ne sprejema."
+      "value": " kot naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali označiti »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pologu tipa 0, ki jih Launchpad ne sprejema."
     }
   ],
   "6z/+77": [
@@ -1990,7 +1990,7 @@
   "9BCAly": [
     {
       "type": 0,
-      "value": "Podatki o pogodbi, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
+      "value": "Podatki o pologu, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
     },
     {
       "type": 1,
@@ -2006,7 +2006,7 @@
     },
     {
       "type": 0,
-      "value": " bo trajno izgubljen, zato Launchpad teh datotek ne sprejema. Ne pozabite na "
+      "value": " bo trajno izgubljen, zato Launchpad teh datotek ne sprejema. Ne pozabite: "
     },
     {
       "type": 1,
@@ -2404,7 +2404,7 @@
   "BkmH9h": [
     {
       "type": 0,
-      "value": "Če se pripravljate na polog za aktivacijo novega validatorja, morate ob začetnem pologu navesti naslov za dvig. To se izvede v času ustvarjanja ključev in se nato vključi v vašo json datoteko s podatki o pogodbi "
+      "value": "Če se pripravljate na polog za aktivacijo novega validatorja, morate ob začetnem pologu navesti naslov za dvig. To se izvede v času ustvarjanja ključev in se nato vključi v vašo json datoteko s podatki o pologu "
     },
     {
       "type": 1,
@@ -2412,7 +2412,7 @@
     },
     {
       "type": 0,
-      "value": ", ki se predloži z vašo transakcijo pologa ETH. Podatki o pogodbi brez naslova za dvig uporabljajo poverilnice tipa 0, ki jih Launchpad ne sprejema več. Po nadgradnji omrežja Hegotá omrežje preskoči pologe, ki bi ustvarili nov validator tipa 0, in "
+      "value": ", ki se predloži z vašo transakcijo pologa ETH. Podatki o pologu brez naslova za dvig uporabljajo poverilnice tipa 0, ki jih Launchpad ne sprejema več. Po nadgradnji omrežja Hegotá omrežje preskoči pologe, ki bi ustvarili nov validator tipa 0, in "
     },
     {
       "type": 1,
@@ -2528,7 +2528,7 @@
     },
     {
       "type": 0,
-      "value": " omrežje. To je iz varnostnih razlogov. Čakalna vrsta za izhod preprečuje, da bi se veliki deli ETH potencialno uporabili v napadu in nato hitro naenkrat zapustili omrežje."
+      "value": " omrežje. To je iz varnostnih razlogov. Čakalna vrsta za izstop preprečuje, da bi se veliki deli ETH potencialno uporabili v napadu in nato hitro naenkrat zapustili omrežje."
     }
   ],
   "CT+gEC": [
@@ -2726,7 +2726,7 @@
   "DpM63B": [
     {
       "type": 0,
-      "value": "Ustvari nove podatke o pogodbi"
+      "value": "Ustvari nove podatke o pologu"
     }
   ],
   "DsJ/Mk": [
@@ -3256,7 +3256,7 @@
     },
     {
       "type": 0,
-      "value": "), predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+      "value": "), predlog za ukinitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
     },
     {
       "type": 1,
@@ -4488,7 +4488,7 @@
   "O4Gc28": [
     {
       "type": 0,
-      "value": "Podatki o pogodbi, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
+      "value": "Podatki o pologu, ustvarjeni brez naslova za dvig, uporabljajo poverilnice tipa 0 ("
     },
     {
       "type": 1,
@@ -4838,7 +4838,7 @@
     },
     {
       "type": 0,
-      "value": ": Med ustvarjanjem ključev vnesite naslov za dvig. Trenutne različice vam še vedno omogočajo, da ga pustite praznega, kar ustvari podatke o pogodbi tipa 0. Morda boste morali med nastavitvijo označiti »Napredno«, da boste videli polje."
+      "value": ": Med ustvarjanjem ključev vnesite naslov za dvig. Trenutne različice vam še vedno omogočajo, da ga pustite praznega, kar ustvari podatke o pologu tipa 0. Morda boste morali med nastavitvijo označiti »Napredno«, da boste videli polje."
     }
   ],
   "QKFeMq": [
@@ -6104,13 +6104,13 @@
   "Zazlz4": [
     {
       "type": 0,
-      "value": "EIP-7251 - Največje dejansko stanje / konsolidacije"
+      "value": "EIP-7251 - Največje učinkovito stanje / konsolidacije"
     }
   ],
   "Zrhg0r": [
     {
       "type": 0,
-      "value": "Z dodajanjem sredstev na račun, ki še ni dosegel svojega največjega dejanskega stanja (EB), lahko povečate dejansko stanje zastavljanja vašega validatorja, ki se uporablja za izračun nagrad in kazni. Vaše dejansko stanje se določi na podlagi vašega pravega stanja in se povečuje/zmanjšuje v celih številih."
+      "value": "Z dodajanjem sredstev na račun, ki še ni dosegel svojega največjega učinkovitega stanja (EB), lahko povečate učinkovito stanje zastavljanja vašega validatorja, ki se uporablja za izračun nagrad in kazni. Vaše učinkovito stanje se določi na podlagi vašega pravega stanja in se povečuje/zmanjšuje v celih številih."
     }
   ],
   "ZsXdlw": [
@@ -6490,7 +6490,7 @@
     },
     {
       "type": 0,
-      "value": ". Od različice v1.3.1 naprej CLI zahteva naslov za dvig in teh ne more več ustvariti. Ta format ni združljiv z dvigi na oddajniški verigi in ga je treba posodobiti na poverilnice z Ethereum naslovom, da se omogočijo dvigi. Zagonska platforma ne sprejema več podatkov o pogodbi s poverilnicami tipa 0 in po nadgradnji Hegotá omrežje ne bo več ustvarjalo novih validatorjev tipa 0."
+      "value": ". Od različice v1.3.1 naprej CLI zahteva naslov za dvig in teh ne more več ustvariti. Ta format ni združljiv z dvigi na Beacon Chain in ga je treba posodobiti na poverilnice z Ethereum naslovom, da se omogočijo dvigi. Launchpad ne sprejema več podatkov o pologu s poverilnicami tipa 0 in po nadgradnji Hegotá omrežje ne bo več ustvarjalo novih validatorjev tipa 0."
     }
   ],
   "cZHvCU": [
@@ -7106,7 +7106,7 @@
   "g5GkLr": [
     {
       "type": 0,
-      "value": "Zgoraj vnesite veljaven naslov za dvig, da vidite ukaz. Brez njega ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo podatke o pogodbi tipa 0, ki jih zagonska platforma ne sprejema."
+      "value": "Zgoraj vnesite veljaven naslov za dvig, da vidite ukaz. Brez njega ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo podatke o pologu tipa 0, ki jih Launchpad ne sprejema."
     }
   ],
   "g8+DBf": [
@@ -7166,7 +7166,7 @@
   "ge+D0/": [
     {
       "type": 0,
-      "value": "Predlog za upokojitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
+      "value": "Predlog za ukinitev preostalih validatorjev tipa 0 v prihodnji nadgradnji ("
     },
     {
       "type": 1,
@@ -7198,7 +7198,7 @@
   "glkIvx": [
     {
       "type": 0,
-      "value": "Naslov za dvig je obvezen. Brez njega Wagyu Key Gen in ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo poverilnice za dvig tipa 0 (BLS), ki jih zagonska platforma ne sprejema več za nove validatorje."
+      "value": "Naslov za dvig je obvezen. Brez njega Wagyu Key Gen in ethstaker-deposit-cli v1.3.0 in starejše različice ustvarijo poverilnice za dvig tipa 0 (BLS), ki jih Launchpad ne sprejema več za nove validatorje."
     }
   ],
   "gsuLMm": [
@@ -7928,7 +7928,7 @@
   "l4sDVJ": [
     {
       "type": 0,
-      "value": "izstop iz čakalne vrste"
+      "value": "čakalna vrsta za izstop"
     }
   ],
   "l5XCJW": [
@@ -8440,7 +8440,7 @@
   "o3L/x6": [
     {
       "type": 0,
-      "value": "Novo v nadgradnji Pectra: Naslov za dvig lahko pokliče partialWithdraw(amount), da potegne poljuben znesek iz validatorja tipa 2, ne da bi ga zapustil."
+      "value": "Novo v nadgradnji Pectra: Naslov za dvig lahko pokliče partialWithdraw(amount), da potegne poljuben znesek iz validatorja tipa 2 brez izstopa validatorja."
     }
   ],
   "o9QvTP": [
@@ -9082,7 +9082,7 @@
   "ro67qt": [
     {
       "type": 0,
-      "value": "Vnesite naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali obkljukati »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pogodbi tipa 0, ki jih zagonska platforma ne sprejema."
+      "value": "Vnesite naslov za dvig, ko vas aplikacija zanj prosi. Morda boste morali obkljukati »Napredno«, da boste videli polje. Ne pustite ga praznega: Wagyu Key Gen bi ustvaril podatke o pologu tipa 0, ki jih Launchpad ne sprejema."
     }
   ],
   "rswUPu": [
@@ -9173,6 +9173,17 @@
     {
       "offset": 0,
       "options": {
+        "few": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatorji uporabljajo"
+            }
+          ]
+        },
         "one": {
           "value": [
             {
@@ -9192,6 +9203,17 @@
             {
               "type": 0,
               "value": " validatorjev uporablja"
+            }
+          ]
+        },
+        "two": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " validatorja uporabljata"
             }
           ]
         }
@@ -9584,7 +9606,7 @@
     },
     {
       "type": 0,
-      "value": ") nimajo naslova za dvig, zato jih tukaj ni mogoče najti. Najprej "
+      "value": ") nimajo naslova za dvig, zato jih tukaj ni mogoče najti. Najprej storite to: "
     },
     {
       "type": 1,
@@ -9810,7 +9832,7 @@
   "wlo2bs": [
     {
       "type": 0,
-      "value": "Ti pologi ne vključujejo naslova za dvig in jih ni mogoče uporabiti. Pojdite nazaj in naložite podatke o pogodbi, ustvarjene z naslovom za dvig."
+      "value": "Ti pologi ne vključujejo naslova za dvig in jih ni mogoče uporabiti. Pojdite nazaj in naložite podatke o pologu, ustvarjene z naslovom za dvig."
     }
   ],
   "wm04oC": [
@@ -9836,7 +9858,7 @@
   "wr4Sn6": [
     {
       "type": 0,
-      "value": "Validatorji tipa 0 nimajo naslova za dvig. Ne morejo uporabljati delnih dvigov, konsolidacije ali izhodov, sproženih iz denarnice. Prav tako ne morejo registrirati post-kvantnega ključa v okviru "
+      "value": "Validatorji tipa 0 nimajo naslova za dvig. Ne morejo uporabljati delnih dvigov, konsolidacije ali izhodov, sproženih iz denarnice. Prav tako ne morejo registrirati postkvantnega ključa v okviru "
     },
     {
       "type": 1,

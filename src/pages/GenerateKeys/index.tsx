@@ -279,9 +279,8 @@ const _GenerateKeysPage = ({
             />
           ) : (
             <FormattedMessage
-              defaultMessage="Setting a withdrawal address is considered best security practice.
-                If this is not provided now, your deposited funds will remain locked on the Beacon Chain until an address is provided.
-                Unlocking will require signing a message with your BLS withdrawal keys, generated from your mnemonic seed phrase (so keep it safe)."
+              defaultMessage="A withdrawal address is required. Without one, the deposit tool generates
+                Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
             />
           )}
         </Alert>

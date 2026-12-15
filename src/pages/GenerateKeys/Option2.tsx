@@ -33,7 +33,7 @@ export const Option2 = ({ os }: { os: string }) => {
       </Text>
       <Link
         isTextLink={false}
-        to="https://github.com/stake-house/wagyu-key-gen/releases"
+        to="https://github.com/stake-house/wagyu-key-gen/releases/latest"
         className="my40"
       >
         <Button

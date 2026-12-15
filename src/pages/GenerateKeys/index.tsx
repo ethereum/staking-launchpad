@@ -6,7 +6,7 @@ import styled from 'styled-components';
 import BigNumber from 'bignumber.js';
 import { CheckBox } from 'grommet';
 import { FormattedMessage, useIntl } from 'react-intl';
-import { toChecksumAddress } from 'ethereumjs-util';
+import { isValidChecksumAddress, toChecksumAddress } from 'ethereumjs-util';
 // Components
 import { Instructions } from './Instructions';
 import { NumberInput } from '../../components/NumberInput';
@@ -167,13 +167,23 @@ const _GenerateKeysPage = ({
   const handleAddressChange = (e: any) => {
     // Only allow hexadecimal characters and 'x' (for 0x prefix)
     const re = /[^0-9a-fx]/gi;
-    const value = e.target.value.replace(re, '');
+    // Normalize an uppercase "0X" prefix: the checksum helpers throw on it.
+    const value = e.target.value.replace(re, '').replace(/^0X/, '0x');
     setWithdrawalAddress(value);
   };
 
+  // Mixed-case input carries an EIP-55 checksum; a mismatch means a typo, so
+  // reject it instead of re-checksumming it into a different valid address.
+  const hasInvalidChecksum = useMemo<boolean>(() => {
+    if (!/^0x[0-9a-f]{40}$/i.test(withdrawalAddress)) return false;
+    const hex = withdrawalAddress.slice(2);
+    if (hex === hex.toLowerCase() || hex === hex.toUpperCase()) return false;
+    return !isValidChecksumAddress(withdrawalAddress);
+  }, [withdrawalAddress]);
+
   const isValidWithdrawalAddress = useMemo<boolean>(
-    () => /^0x[0-9a-f]{40}$/i.test(withdrawalAddress),
-    [withdrawalAddress]
+    () => /^0x[0-9a-f]{40}$/i.test(withdrawalAddress) && !hasInvalidChecksum,
+    [withdrawalAddress, hasInvalidChecksum]
   );
 
   useEffect(() => {
@@ -272,14 +282,18 @@ const _GenerateKeysPage = ({
           <AddressIndicator>{addressIndicatorEmoji}</AddressIndicator>
         </AddressInputContainer>
         <Alert variant="error">
-          {isValidWithdrawalAddress ? (
+          {hasInvalidChecksum && (
+            <FormattedMessage defaultMessage="This address fails its checksum, which usually means a typo. Check it, or copy it again from your wallet." />
+          )}
+          {!hasInvalidChecksum && isValidWithdrawalAddress && (
             <FormattedMessage
               defaultMessage="Make sure you have control over this address as this cannot be changed.
               Providing an account from a centralized exchange is not recommended. Cold storage is strongly recommended."
             />
-          ) : (
+          )}
+          {!hasInvalidChecksum && !isValidWithdrawalAddress && (
             <FormattedMessage
-              defaultMessage="A withdrawal address is required. Without one, the deposit tool generates
+              defaultMessage="A withdrawal address is required. Without one, Wagyu Key Gen and ethstaker-deposit-cli v1.3.0 and earlier generate
                 Type 0 (BLS) withdrawal credentials, which the Launchpad no longer accepts for new validators."
             />
           )}

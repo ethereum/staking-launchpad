@@ -43,6 +43,7 @@ import {
 } from '../../utils/withdrawalCredentials';
 import { routeToCorrectWorkflowStep } from '../../utils/RouteToCorrectWorkflowStep';
 import useIntlNetworkName from '../../hooks/useIntlNetworkName';
+import { getDepositedPubkeys, isAlreadyDeposited } from './existingDeposits';
 
 const Container = styled(Paper)`
   margin: auto;
@@ -283,11 +284,11 @@ const _UploadValidatorPage = ({
                 const existingDeposits = await getExistingDepositsForPubkeys(
                   fileData
                 );
-                const existingDepositPubkeys = existingDeposits.data.flatMap(
-                  x => x.publickey.substring(2)
+                const depositedPubkeys = getDepositedPubkeys(
+                  existingDeposits.data
                 );
                 (fileData as DepositKeyInterface[]).forEach(async file => {
-                  if (existingDepositPubkeys.includes(file.pubkey)) {
+                  if (isAlreadyDeposited(file.pubkey, depositedPubkeys)) {
                     dispatchDepositStatusUpdate(
                       file.pubkey,
                       DepositStatus.ALREADY_DEPOSITED

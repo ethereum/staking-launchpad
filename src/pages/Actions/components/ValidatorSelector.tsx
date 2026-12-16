@@ -8,6 +8,7 @@ import Select from '../../../components/Select';
 
 import { ETHER_TO_GWEI, TICKER_NAME } from '../../../utils/envVars';
 import { fetchValidatorsByPubkeys } from '../utils';
+import { hasValidatorExited } from '../../../utils/validators';
 
 const AccountType = styled.p`
   font-size: 0.875rem;
@@ -76,6 +77,7 @@ const ValidatorSelector = ({
         allowSearch ? searchablePlaceholder : defaultPlaceholder
       }
       options={validators.map(v => {
+        const isExited = hasValidatorExited(v);
         return {
           value: v.pubkey,
           searchContext: `${v.validatorindex.toString()}:${v.pubkey}`,
@@ -85,10 +87,7 @@ const ValidatorSelector = ({
                 display: 'grid',
                 gridTemplateColumns: 'subgrid',
                 gridColumn: 'span 3',
-                color:
-                  v.status.includes('exit') || v.status.includes('slash')
-                    ? '#808080'
-                    : '#202020',
+                color: isExited ? '#808080' : '#202020',
               }}
             >
               <p style={{ margin: 0, textAlign: 'start' }}>
@@ -101,10 +100,7 @@ const ValidatorSelector = ({
                   textAlign: 'end',
                   marginInlineStart: 'auto',
                   fontSize: '0.75em',
-                  color:
-                    v.status.includes('exit') || v.status.includes('slash')
-                      ? '#808080'
-                      : '#404040',
+                  color: isExited ? '#808080' : '#404040',
                 }}
               >
                 {(v.balance / ETHER_TO_GWEI).toFixed(9)} {TICKER_NAME}

@@ -24,7 +24,11 @@ import {
   TICKER_NAME,
   ETHER_TO_GWEI,
 } from '../../../utils/envVars';
-import { getCredentialType, getMaxEB } from '../../../utils/validators';
+import {
+  getCredentialType,
+  getMaxEB,
+  hasValidatorExited,
+} from '../../../utils/validators';
 import { ValidatorType } from '../../Actions/types';
 import { BlsCredentialsNotice } from '../../../components/BlsCredentialsNotice';
 
@@ -198,9 +202,8 @@ const ValidatorTable: React.FC<{
 
   const validatorRows = React.useMemo(() => {
     return validators.map(validator => {
-      // No top-ups for exited or slashed validators:
-      const statusIneligible =
-        validator.status === 'slashed' || validator.status === 'exited';
+      // No top-ups once an exit is initiated (exiting, exited or slashed):
+      const statusIneligible = hasValidatorExited(validator);
 
       const maxEffectiveBalanceEther = statusIneligible
         ? 0

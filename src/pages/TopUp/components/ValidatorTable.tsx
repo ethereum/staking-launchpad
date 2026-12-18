@@ -28,6 +28,17 @@ import { getCredentialType, getMaxEB } from '../../../utils/validators';
 import { ValidatorType } from '../../Actions/types';
 import { BlsCredentialsNotice } from '../../../components/BlsCredentialsNotice';
 
+// Statuses of validators that have exited, in both beaconcha.in's vocabulary
+// ('slashed', 'exited') and the beacon API's (exited_* and withdrawal_*).
+const TOPUP_INELIGIBLE_STATUSES = [
+  'slashed',
+  'exited',
+  'exited_unslashed',
+  'exited_slashed',
+  'withdrawal_possible',
+  'withdrawal_done',
+];
+
 const FakeLink = styled.span`
   color: blue;
   text-decoration: underline;
@@ -199,8 +210,9 @@ const ValidatorTable: React.FC<{
   const validatorRows = React.useMemo(() => {
     return validators.map(validator => {
       // No top-ups for exited or slashed validators:
-      const statusIneligible =
-        validator.status === 'slashed' || validator.status === 'exited';
+      const statusIneligible = TOPUP_INELIGIBLE_STATUSES.includes(
+        validator.status
+      );
 
       const maxEffectiveBalanceEther = statusIneligible
         ? 0

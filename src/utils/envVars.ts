@@ -12,6 +12,9 @@ export const NETWORK_NAME               = IS_MAINNET ? 'Mainnet' : TESTNET_LAUNC
 export const TICKER_NAME                = IS_MAINNET ? 'ETH' : `${NETWORK_NAME}ETH`;
 export const ETHERSCAN_URL              = IS_MAINNET ? 'https://etherscan.io/tx' : `https://${TESTNET_LAUNCHPAD_NAME.toLowerCase()}.etherscan.io/tx`;
 export const BEACONCHAIN_URL            = (IS_NON_INFURA_TESTNET && process.env.REACT_APP_BEACONCHAIN_URL) ||  `https://${NETWORK_NAME.toLowerCase()}.beaconcha.in`;
+// Origin of a beaconcha.in v1-compatible API (paths under /api/v1/). If set, it replaces beaconcha.in for API calls
+// on any network, through the Netlify proxy in production. Explorer links keep using BEACONCHAIN_URL.
+export const LAUNCHPAD_API_URL          = (process.env.REACT_APP_LAUNCHPAD_API_URL || '').replace(/\/+$/, '');
 export const IS_DEV                     = process.env.NODE_ENV !== 'production';
 export const FORTMATIC_KEY              = process.env.REACT_APP_FORTMATIC_KEY       || 'pk_test_D113D979E0D3508F';
 export const DEPOSIT_CONTRACT_ADDRESS   = IS_MAINNET ? '0x00000000219ab540356cBB839Cbe05303d7705Fa' : process.env.REACT_APP_CONTRACT_ADDRESS;

@@ -1,6 +1,9 @@
 import BigNumber from 'bignumber.js';
 import { ValidatorType } from '../pages/Actions/types';
-import { BeaconChainValidator } from '../pages/TopUp/types';
+import {
+  BeaconChainValidator,
+  BeaconChainValidatorResponse,
+} from '../pages/TopUp/types';
 import {
   ETHER_TO_GWEI,
   MAX_EFFECTIVE_BALANCE,
@@ -14,6 +17,10 @@ export const hasExitEpochBeenSet = (exitEpoch: BigNumber | number) =>
 
 export const hasValidatorExited = (validator: BeaconChainValidator) =>
   hasExitEpochBeenSet(validator.exitepoch);
+
+export const getResponsePubkey = (
+  validator: BeaconChainValidatorResponse
+): string => validator.publickey ?? validator.public_key ?? '';
 
 export const getCredentialType = (
   validator: BeaconChainValidator

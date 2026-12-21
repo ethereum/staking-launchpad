@@ -24,6 +24,7 @@ import {
   TICKER_NAME,
 } from '../../utils/envVars';
 import { getBeaconchainV1ApiUrl } from '../../utils/getBeaconchainV1ApiUrl';
+import { getResponsePubkey } from '../../utils/validators';
 import { AllowedELNetworks, NetworkChainId } from '../ConnectWallet/web3Utils';
 import { Alert } from '../../components/Alert';
 import { Link } from '../../components/Link';
@@ -125,7 +126,7 @@ const _TopUpPage: React.FC<Props> = () => {
               // query by public keys
               const pubKeysCommaDelineated = `${response
                 .slice(0, 50)
-                .map(validator => validator.publickey)
+                .map(getResponsePubkey)
                 .join(',')}`;
 
               const validatorUrl = getBeaconchainV1ApiUrl(

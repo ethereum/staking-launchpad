@@ -23,10 +23,15 @@ export interface BeaconChainValidatorTransaction {
   withdrawal_credentials: string;
 }
 
+// beaconcha.in returns `publickey` and `validatorindex`. Some compatible APIs
+// (e.g. Dora's validator/eth1 endpoint) return `public_key` and
+// `validator_index` instead: read the pubkey with getResponsePubkey.
 export interface BeaconChainValidatorResponse {
-  publickey: string;
+  publickey?: string;
+  public_key?: string;
   valid_signature: boolean;
-  validatorindex: number;
+  validatorindex?: number;
+  validator_index?: number;
 }
 
 export interface BeaconChainValidator {

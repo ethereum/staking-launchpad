@@ -2,14 +2,7 @@
 import { useEffect, useState } from 'react';
 import { useIntl } from 'react-intl';
 // Utilities + types
-import {
-  fetchTotalStakeAndAPR,
-  FetchTotalStakeAndAPRResponse,
-} from '../utils/fetchTotalStakeAndAPR';
-import {
-  fetchTotalValidators,
-  FetchTotalValidatorsResponse,
-} from '../utils/fetchTotalValidators';
+import { fetchNetworkStats } from '../utils/fetchNetworkStats';
 import { NetworkState } from '../pages/Landing/NetworkStatus';
 import { formatPercent, formatNumber } from '../utils/numberFormatters';
 
@@ -23,32 +16,18 @@ export const useBeaconchainData = () => {
   });
 
   useEffect(() => {
-    // Fetch Total Stake and APR
     (async () => {
       const {
-        body: { amountEth, apr },
+        body: { amountEth, apr, totalValidators },
         statusCode,
-      }: FetchTotalStakeAndAPRResponse = await fetchTotalStakeAndAPR();
-      setState(prev => ({
-        ...prev,
+      } = await fetchNetworkStats();
+      setState({
         amountEth: formatNumber(amountEth, locale),
         apr: formatPercent(apr, locale),
-        // Status Code: 0 default, bumps to 200 if successful, 500 if error
-        // This approach accounts for an error on either endpoint
-        status: Math.max(statusCode, prev.status),
-      }));
-    })();
-    // Fetch Total Validators
-    (async () => {
-      const {
-        body: { totalValidators },
-        statusCode,
-      }: FetchTotalValidatorsResponse = await fetchTotalValidators();
-      setState(prev => ({
-        ...prev,
         totalValidators: formatNumber(totalValidators, locale),
-        status: Math.max(statusCode, prev.status),
-      }));
+        // Status Code: 0 default, 200 if successful, 500 if error
+        status: statusCode,
+      });
     })();
   }, [locale]);
   return state;

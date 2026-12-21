@@ -33,7 +33,7 @@ import {
   IS_MAINNET,
 } from '../../utils/envVars';
 import { getBeaconchainV1ApiUrl } from '../../utils/getBeaconchainV1ApiUrl';
-import { hasValidatorExited } from '../../utils/validators';
+import { getResponsePubkey, hasValidatorExited } from '../../utils/validators';
 import { BlsCredentialsHint } from '../../components/BlsCredentialsNotice';
 import { fetchValidatorsByPubkeys } from './utils';
 
@@ -128,7 +128,7 @@ const fetchPubkeysByWithdrawalAddress = async (
       ? json.data
       : [json.data];
 
-    return data.map(v => v.publickey);
+    return data.map(getResponsePubkey);
   } catch (error) {
     console.warn(
       `Error fetching pubkeys (address ${address}, limit ${limit}, offset ${offset}):`,

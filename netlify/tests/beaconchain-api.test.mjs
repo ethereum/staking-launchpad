@@ -188,3 +188,24 @@ test('cache rule follows the normalized upstream path', async () => {
   assert.equal(calls[0].url, 'https://hoodi.beaconcha.in/api/v1/epoch/latest');
   assert.match(res.headers.get('Netlify-CDN-Cache-Control'), /s-maxage=120/);
 });
+
+test('sends each upstream only its own key', async () => {
+  process.env.REACT_APP_LAUNCHPAD_API_URL = 'https://launchpad-api.example';
+  process.env.LAUNCHPAD_API_KEY = 'launchpad-key';
+  process.env.BEACONCHAIN_API_KEY = 'beaconchain-key';
+  try {
+    responses = [ok([]), ok([])];
+    await invoke('epoch/latest', { url: 'https://launchpad-api.example' });
+    await invoke('epoch/latest');
+    assert.equal(
+      calls[0].url,
+      'https://launchpad-api.example/api/v1/epoch/latest'
+    );
+    assert.equal(calls[0].init.headers.Authorization, 'Bearer launchpad-key');
+    assert.equal(calls[1].init.headers.Authorization, 'Bearer beaconchain-key');
+  } finally {
+    delete process.env.REACT_APP_LAUNCHPAD_API_URL;
+    delete process.env.LAUNCHPAD_API_KEY;
+    delete process.env.BEACONCHAIN_API_KEY;
+  }
+});

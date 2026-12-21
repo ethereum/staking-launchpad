@@ -2,9 +2,15 @@
 // Uses the Netlify Functions API (ES module default export); Lambda
 // compatibility mode (exports.handler) is deprecated by Netlify.
 
-// The API key is attached to every request, so only forward to beaconcha.in or the configured explorer.
+const launchpadApiHost = () => {
+  const custom = process.env.REACT_APP_LAUNCHPAD_API_URL;
+  return custom ? new URL(custom).host : null;
+};
+
+// API keys are attached per host, so only forward to known hosts.
 const isAllowedHost = target => {
   if (target.protocol !== 'https:') return false;
+  if (target.host === launchpadApiHost()) return true;
   if (/^[a-z0-9-]+\.beaconcha\.in$/.test(target.hostname)) return true;
   const custom = process.env.REACT_APP_BEACONCHAIN_URL;
   return !!custom && new URL(custom).host === target.host;
@@ -114,7 +120,11 @@ export default async req => {
     }
   });
 
-  const apiKey = process.env.BEACONCHAIN_API_KEY || '';
+  // Each upstream gets only its own key; never send BEACONCHAIN_API_KEY elsewhere.
+  const apiKey =
+    requestUrl.host === launchpadApiHost()
+      ? process.env.LAUNCHPAD_API_KEY || ''
+      : process.env.BEACONCHAIN_API_KEY || '';
 
   let response;
   try {

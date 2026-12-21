@@ -5,7 +5,7 @@ import { BEACONCHAIN_URL, IS_DEV } from './envVars';
  * In development: calls API directly without key
  * In production: routes through Netlify function with server-side key
  *
- * @param path - The API path (e.g., 'validator/123', 'ethstore/latest')
+ * @param path - The API path (e.g., 'validator/123', 'epoch/latest')
  * @param queryParams - Optional query parameters to append
  * @returns The full URL to call
  */
